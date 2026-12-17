@@ -10,6 +10,8 @@ import {
 import type { PracticeQuestion } from "../types/curriculum";
 import { useAuth } from "../hooks/useAuth";
 import { useStudentStore } from "../hooks/useStudentStore";
+import { RichText } from "../components/ui/RichText";
+import { CodeBlock } from "../components/ui/CodeBlock";
 
 export function ExamCenterPage() {
   const { user } = useAuth();
@@ -112,7 +114,7 @@ export function ExamCenterPage() {
           <GraduationCap size={22} style={{ color: "var(--accent-primary)" }} /> Representative University Examination Center
         </h1>
         <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-          Timed 30-mark, 50-mark, and 70-mark representative university mock papers, practical labs, and viva sessions aligned with Textbook Chapters 22, 34, and 64 (not official SAU past papers).
+          Timed 30-mark, 50-mark, and 70-mark representative university mock papers, practical coding labs, and oral viva assessments across core web engineering topics.
         </p>
       </div>
 
@@ -212,8 +214,14 @@ export function ExamCenterPage() {
                   <span>Q{index + 1} &bull; {q.topic} ({q.type})</span>
                   <strong>[{q.marks} Marks]</strong>
                 </div>
-                <p style={{ fontWeight: 500 }}>{q.prompt}</p>
-                {q.codeSnippet && <pre className="lab-code"><code>{q.codeSnippet}</code></pre>}
+                <p style={{ fontWeight: 500 }}><RichText text={q.prompt} /></p>
+                {q.codeSnippet && (
+                  <CodeBlock
+                    code={q.codeSnippet}
+                    language={q.subject === "css" ? "css" : q.subject === "html" ? "html" : "javascript"}
+                    title={q.topic}
+                  />
+                )}
 
                 {q.options && (q.type === "mcq" || q.type === "true-false") ? (
                   <div style={{ display: "grid", gap: "0.35rem" }}>
@@ -279,7 +287,7 @@ export function ExamCenterPage() {
 
                 {submitted && graded && (
                   <div className={graded.isCorrect ? "badge-ok" : "badge-warn"}>
-                    <strong>Earned {graded.earnedMarks}/{q.marks}.</strong> Model: {String(q.correctAnswer)} &mdash; {q.explanation}
+                    <strong>Earned {graded.earnedMarks}/{q.marks}.</strong> Model: <RichText text={String(q.correctAnswer)} /> &mdash; <RichText text={q.explanation} />
                   </div>
                 )}
               </div>

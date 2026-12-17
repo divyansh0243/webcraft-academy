@@ -4,6 +4,8 @@ import { loadAllQuestions } from "../data/questions/loader";
 import type { PracticeQuestion, QuestionType, SubjectArea } from "../types/curriculum";
 import { gradeObjectiveQuestion } from "../lib/engines/examEngine";
 import { useStudentStore } from "../hooks/useStudentStore";
+import { RichText } from "../components/ui/RichText";
+import { CodeBlock } from "../components/ui/CodeBlock";
 
 const QUESTION_TYPES: ("all" | QuestionType)[] = [
   "all", "mcq", "multi-select", "true-false", "fill-blank", "match",
@@ -86,7 +88,7 @@ export function PracticeArenaPage() {
           <Target size={20} style={{ color: "var(--accent-primary)" }} /> Practice &amp; Question Arena ({questions.length} Drills)
         </h1>
         <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-          Representative drills spanning all 20 exam formats, textbook viva chapters (22 &amp; 34), and debugging traps.
+          Representative drills spanning all 20 exam formats, oral viva cards, output prediction, and interactive debugging traps.
         </p>
       </div>
 
@@ -124,19 +126,26 @@ export function PracticeArenaPage() {
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
               <span className="wc-badge wc-badge--accent">{active.type}</span>
+              <span className={`wc-badge wc-subj-${active.subject}`}>{active.subject.toUpperCase()}</span>
               <span className="wc-badge">{active.difficulty}</span>
               <span className="wc-badge">{active.marks} Marks</span>
-              <span className="wc-badge">{active.sourceRef}</span>
+              <span className="wc-badge">{active.topic}</span>
             </div>
             <span style={{ fontSize: "var(--text-xs)", color: "var(--text-muted)" }}>
               Question {idx + 1} of {filtered.length}
             </span>
           </div>
 
-          <h2 style={{ fontSize: "var(--text-md)" }}>{active.prompt}</h2>
+          <h2 style={{ fontSize: "var(--text-md)" }}><RichText text={active.prompt} /></h2>
 
           {active.diagramAscii && <pre className="lab-code"><code>{active.diagramAscii}</code></pre>}
-          {active.codeSnippet && <pre className="lab-code"><code>{active.codeSnippet}</code></pre>}
+          {active.codeSnippet && (
+            <CodeBlock
+              code={active.codeSnippet}
+              language={active.subject === "css" ? "css" : active.subject === "html" ? "html" : "javascript"}
+              title={active.topic}
+            />
+          )}
 
           {/* Question Input Modes */}
           {active.type === "mcq" && active.options && (
@@ -245,9 +254,9 @@ export function PracticeArenaPage() {
                     ? `Correct! (+${checked.earnedMarks} marks)`
                     : "Review Reference Answer:"}
               </strong>
-              <div><strong>Answer:</strong> {Array.isArray(active.correctAnswer) ? active.correctAnswer.join(", ") : String(active.correctAnswer)}</div>
+              <div><strong>Answer:</strong> <RichText text={Array.isArray(active.correctAnswer) ? active.correctAnswer.join(", ") : String(active.correctAnswer)} /></div>
               {active.rubric && <div><strong>Rubric:</strong> {active.rubric.join(" | ")}</div>}
-              <div>{active.explanation}</div>
+              <div><RichText text={active.explanation} /></div>
             </div>
           )}
         </div>

@@ -68,7 +68,7 @@ export function LabsPage() {
               }}
             >
               <strong style={{ fontSize: "var(--text-xs)" }}>{lab.title}</strong>
-              <span style={{ fontSize: "0.7rem", color: "var(--text-muted)" }}>{lab.category} &bull; {lab.bookRef}</span>
+              <span style={{ fontSize: "0.7rem", color: "var(--text-muted)" }}>{lab.category}</span>
             </button>
           ))}
         </aside>
@@ -77,7 +77,7 @@ export function LabsPage() {
           <div>
             <div style={{ display: "flex", gap: "0.4rem", marginBottom: "0.35rem" }}>
               <span className="wc-badge wc-badge--accent">{activeLab.category}</span>
-              <span className="wc-badge">Textbook {activeLab.bookRef}</span>
+              <span className="wc-badge">Interactive Engine Lab</span>
             </div>
             <h2 style={{ fontSize: "var(--text-lg)" }}>{activeLab.title}</h2>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>{activeLab.summary}</p>

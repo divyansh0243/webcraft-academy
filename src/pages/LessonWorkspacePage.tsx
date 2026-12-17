@@ -1,16 +1,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import {
+  AlertTriangle,
   Bookmark,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  Eye,
   Flag,
+  FlaskConical,
   HelpCircle,
   Lightbulb,
   StickyNote,
-  FlaskConical,
-  AlertTriangle,
 } from "lucide-react";
 import { ALL_LESSON_METAS, getModuleById } from "../data/curriculum";
 import { loadLessonDetail } from "../data/curriculum/loader";
@@ -20,9 +21,21 @@ import { useAuth } from "../hooks/useAuth";
 import { useStudentStore } from "../hooks/useStudentStore";
 import { submitContentCorrectionDoc } from "../lib/firebase/repositories";
 import { LabRenderer } from "../labs/LabRegistry";
+import { RichText } from "../components/ui/RichText";
+import { CodeBlock } from "../components/ui/CodeBlock";
 
 type StudioMode = "live" | "guided" | "independent";
 type MobilePane = "learn" | "code" | "outline";
+
+const SUBJECT_BADGE: Record<string, string> = {
+  web: "Web Architecture",
+  html: "HTML5 Standard",
+  css: "CSS3 Layout & Style",
+  javascript: "ECMAScript / JS",
+  browser: "Browser DOM API",
+  fullstack: "Full-Stack Engineering",
+  security: "Defensive Security",
+};
 
 export function LessonWorkspacePage() {
   const { lessonId } = useParams<{ lessonId: string }>();
@@ -46,6 +59,9 @@ export function LessonWorkspacePage() {
   const [hintLevel, setHintLevel] = useState(0);
   const [evalMessage, setEvalMessage] = useState<{ pass: boolean; details: { pass: boolean; msg: string }[] } | null>(null);
   const [mcqChoice, setMcqChoice] = useState<number | null>(null);
+  const [revealedAnswers, setRevealedAnswers] = useState<Record<string, boolean>>({});
+  const [customStudioOverride, setCustomStudioOverride] = useState<Record<string, string> | null>(null);
+  const [studioRev, setStudioRev] = useState(0);
   const [noteOpen, setNoteOpen] = useState(false);
   const [noteText, setNoteText] = useState("");
   const [noteSavedMsg, setNoteSavedMsg] = useState<string | null>(null);
@@ -62,6 +78,8 @@ export function LessonWorkspacePage() {
     setHintLevel(0);
     setEvalMessage(null);
     setMcqChoice(null);
+    setRevealedAnswers({});
+    setCustomStudioOverride(null);
     setNoteSavedMsg(null);
     setReportStatus(null);
     void loadLessonDetail(activeId).then((res) => {
@@ -88,6 +106,7 @@ export function LessonWorkspacePage() {
   const isCompleted = progress[activeId]?.status === "completed";
 
   const studioFiles = useMemo(() => {
+    if (customStudioOverride) return customStudioOverride;
     if (!lesson) return { "index.html": "", "styles.css": "", "app.js": "" };
     if (studioMode === "live") {
       return {
@@ -108,7 +127,7 @@ export function LessonWorkspacePage() {
       "styles.css": "body { font-family: system-ui; padding: 16px; }",
       "app.js": `// Write your independent solution for ${lesson.title}\n`,
     };
-  }, [lesson, studioMode]);
+  }, [lesson, studioMode, customStudioOverride]);
 
   const activeAssertions = useMemo(() => {
     if (!lesson) return undefined;
@@ -123,7 +142,7 @@ export function LessonWorkspacePage() {
   }, [lesson, studioMode, activeStepIdx]);
 
   if (loading) {
-    return <div className="wc-card">Loading lesson workspace...</div>;
+    return <div className="wc-card">Loading interactive lesson workspace...</div>;
   }
 
   if (!lesson) {
@@ -137,6 +156,17 @@ export function LessonWorkspacePage() {
   }
 
   const currentStep = lesson.guidedCoding.steps[activeStepIdx];
+
+  const handleLoadIntoStudio = (snippet: string, lang: string) => {
+    setStudioMode("live");
+    setCustomStudioOverride({
+      "index.html": lang === "html" ? snippet : lesson.liveExample.html,
+      "styles.css": lang === "css" ? snippet : lesson.liveExample.css,
+      "app.js": lang === "javascript" ? snippet : lesson.liveExample.js,
+    });
+    setStudioRev((r) => r + 1);
+    setMobilePane("code");
+  };
 
   const handleMarkComplete = async () => {
     const score = mcqChoice === lesson.masteryCheck.correctIndex ? 100 : 85;
@@ -169,40 +199,44 @@ export function LessonWorkspacePage() {
     try {
       await submitContentCorrectionDoc(user.uid, lesson.id, reportType, reportText);
       setReportText("");
-      setReportStatus("Thank you — correction report submitted.");
+      setReportStatus("Thank you — feedback submitted.");
     } catch (err) {
       setReportStatus(err instanceof Error ? err.message : "Could not submit report.");
     }
   };
 
+  const toggleReveal = (key: string) => {
+    setRevealedAnswers((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
+
   return (
     <div style={{ display: "grid", gap: "1rem" }}>
       {/* Lesson Top Control Bar */}
-      <div className="wc-card" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "0.75rem", padding: "0.75rem 1rem" }}>
+      <div className="wc-card" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "0.75rem", padding: "0.85rem 1rem", borderTop: "3px solid var(--accent-primary)" }}>
         <div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", alignItems: "center" }}>
             <span className="wc-badge wc-badge--accent">{lesson.moduleId.toUpperCase()}</span>
-            <span className="wc-badge">{lesson.track.toUpperCase()}</span>
-            <span className="wc-badge">Book Ch {lesson.bookRef.chapters.join(", ")} (pp. {lesson.bookRef.pages})</span>
+            <span className={`wc-badge wc-subj-${lesson.subject}`}>{SUBJECT_BADGE[lesson.subject] ?? lesson.subject.toUpperCase()}</span>
+            <span className="wc-badge">{lesson.priority}</span>
             <span className="wc-badge">~{lesson.estimatedMinutes} min</span>
             {isCompleted && <span className="wc-badge wc-badge--success"><CheckCircle2 size={12} /> Completed</span>}
           </div>
-          <h1 style={{ fontSize: "var(--text-lg)", marginTop: "0.3rem" }}>{lesson.order}. {lesson.title}</h1>
+          <h1 style={{ fontSize: "var(--text-lg)", marginTop: "0.35rem" }}>{lesson.order}. {lesson.title}</h1>
         </div>
 
         <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
           <button
             type="button"
             className={`wc-btn wc-btn--sm ${isBookmarked ? "wc-btn--primary" : ""}`}
-            onClick={() => void toggleBookmark({ itemId: lesson.id, itemType: "lesson", title: lesson.title, subtitle: `Ch ${lesson.bookRef.chapters.join(", ")}`, route: `/learn/${lesson.id}` })}
+            onClick={() => void toggleBookmark({ itemId: lesson.id, itemType: "lesson", title: lesson.title, subtitle: SUBJECT_BADGE[lesson.subject] ?? lesson.moduleId.toUpperCase(), route: `/learn/${lesson.id}` })}
           >
             <Bookmark size={14} /> {isBookmarked ? "Saved" : "Bookmark"}
           </button>
           <button type="button" className="wc-btn wc-btn--sm" onClick={() => setNoteOpen((v) => !v)}>
-            <StickyNote size={14} /> Add Note
+            <StickyNote size={14} /> Note
           </button>
           <button type="button" className="wc-btn wc-btn--sm" onClick={() => setReportOpen((v) => !v)}>
-            <Flag size={14} /> Report Issue
+            <Flag size={14} /> Feedback
           </button>
           <button type="button" className="wc-btn wc-btn--sm wc-btn--primary" onClick={() => void handleMarkComplete()}>
             <CheckCircle2 size={14} /> {isCompleted ? "Completed" : "Mark Complete"}
@@ -210,11 +244,10 @@ export function LessonWorkspacePage() {
         </div>
       </div>
 
-      {/* Inline Note / Report Drawers */}
       {noteOpen && (
         <div className="wc-card" style={{ display: "grid", gap: "0.5rem" }}>
-          <strong>Add Note for `{lesson.title}`</strong>
-          <textarea className="wc-textarea" rows={3} value={noteText} onChange={(e) => setNoteText(e.target.value)} placeholder="Write key takeaways, edge cases, or viva reminders..." />
+          <strong>Add Note for {lesson.title}</strong>
+          <textarea className="wc-textarea" rows={3} value={noteText} onChange={(e) => setNoteText(e.target.value)} placeholder="Write key takeaways, edge cases, or revision prompts..." />
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             <span style={{ fontSize: "var(--text-xs)", color: "var(--status-success)" }}>{noteSavedMsg ?? ""}</span>
             <div style={{ display: "flex", gap: "0.4rem" }}>
@@ -227,9 +260,9 @@ export function LessonWorkspacePage() {
 
       {reportOpen && (
         <div className="wc-card" style={{ display: "grid", gap: "0.5rem" }}>
-          <strong>Submit Content Correction Report</strong>
+          <strong>Submit Lesson Feedback</strong>
           {!user ? (
-            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>Please sign in first to submit feedback to Firestore.</p>
+            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>Sign in first to submit feedback.</p>
           ) : (
             <>
               <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
@@ -258,7 +291,6 @@ export function LessonWorkspacePage() {
 
       {/* Main Split Workspace */}
       <div className="lesson-workspace-grid">
-        {/* Left Module Outline */}
         <aside className={`wc-card lesson-outline ${mobilePane === "outline" ? "mobile-show" : ""}`} style={{ alignSelf: "start", position: "sticky", top: 72, maxHeight: "calc(100vh - 96px)", overflowY: "auto", padding: "0.75rem" }}>
           <div style={{ fontSize: "var(--text-xs)", fontWeight: 700, color: "var(--text-muted)", marginBottom: "0.5rem" }}>
             {modDef?.title ?? lesson.moduleId.toUpperCase()}
@@ -292,64 +324,70 @@ export function LessonWorkspacePage() {
           </div>
         </aside>
 
-        {/* Center 16-Section Lesson Reader */}
+        {/* Center 16-Section Lesson Reader with RichText + Syntax Highlighted CodeBlock */}
         <article className={`wc-card lesson-reader ${mobilePane === "learn" ? "mobile-show" : ""}`} style={{ display: "grid", gap: "1.35rem", alignContent: "start" }}>
-          {/* Sections 1-3: Intro, Definition, Why It Exists */}
-          <section style={{ display: "grid", gap: "0.5rem" }}>
+          <section style={{ display: "grid", gap: "0.55rem" }}>
             <h2 style={{ fontSize: "var(--text-md)" }}>1. Overview &amp; Definition</h2>
-            <p>{lesson.introduction}</p>
-            <div className="wc-callout"><strong>Definition:</strong> {lesson.definition}</div>
-            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}><strong>Why it exists:</strong> {lesson.whyItExists}</p>
+            <p><RichText text={lesson.introduction} /></p>
+            <div className="wc-callout"><strong>Definition:</strong> <RichText text={lesson.definition} /></div>
+            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
+              <strong>Why it matters:</strong> <RichText text={lesson.whyItExists} />
+            </p>
             {lesson.standardClarification && (
               <div className="wc-callout wc-callout--warning">
                 <AlertTriangle size={14} style={{ verticalAlign: "text-bottom", marginRight: 6 }} />
-                <strong>Standard Clarification:</strong> {lesson.standardClarification}
+                <strong>Standards Clarification:</strong>{" "}
+                <RichText text={lesson.standardClarification.replace(/^Chapter\s+\d+(?:\.\d+)?\s+note:\s*/i, "")} />
               </div>
             )}
           </section>
 
-          {/* Sections 4-5: Syntax & Line-by-Line */}
-          <section style={{ display: "grid", gap: "0.5rem" }}>
+          <section style={{ display: "grid", gap: "0.6rem" }}>
             <h2 style={{ fontSize: "var(--text-md)" }}>2. Syntax &amp; Line-by-Line Breakdown</h2>
-            <pre className="lab-code"><code>{lesson.syntax.code}</code></pre>
-            <ul style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "0.35rem", fontSize: "var(--text-sm)" }}>
+            <CodeBlock
+              code={lesson.syntax.code}
+              language={lesson.syntax.language}
+              title={lesson.title}
+              onTryInStudio={handleLoadIntoStudio}
+            />
+            <ul style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "0.4rem", fontSize: "var(--text-sm)" }}>
               {lesson.lineByLine.map((lbl, idx) => (
-                <li key={idx}><code>{lbl.line}</code> &mdash; {lbl.explanation}</li>
+                <li key={idx}>
+                  <code className="wc-inline-code">{lbl.line}</code> &mdash; <RichText text={lbl.explanation} />
+                </li>
               ))}
             </ul>
           </section>
 
-          {/* Sections 6-8: When, When Not, How It Works */}
           <section style={{ display: "grid", gap: "0.65rem" }}>
-            <h2 style={{ fontSize: "var(--text-md)" }}>3. Usage Boundaries &amp; Browser Mechanics</h2>
+            <h2 style={{ fontSize: "var(--text-md)" }}>3. Usage Boundaries &amp; Execution Flow</h2>
             <div className="lab-grid">
-              <div className="kv-item">
+              <div className="kv-item" style={{ borderLeft: "3px solid var(--status-success)" }}>
                 <strong style={{ color: "var(--status-success)" }}>When &amp; Where to Use</strong>
                 <ul style={{ margin: "4px 0 0", paddingLeft: "1.1rem" }}>
-                  {lesson.whenAndWhere.map((item) => <li key={item}>{item}</li>)}
+                  {lesson.whenAndWhere.map((item) => <li key={item}><RichText text={item} /></li>)}
                 </ul>
               </div>
-              <div className="kv-item">
+              <div className="kv-item" style={{ borderLeft: "3px solid var(--status-warning)" }}>
                 <strong style={{ color: "var(--status-warning)" }}>When NOT to Use</strong>
                 <ul style={{ margin: "4px 0 0", paddingLeft: "1.1rem" }}>
-                  {lesson.whenNotToUse.map((item) => <li key={item}>{item}</li>)}
+                  {lesson.whenNotToUse.map((item) => <li key={item}><RichText text={item} /></li>)}
                 </ul>
               </div>
             </div>
-            <p style={{ fontSize: "var(--text-sm)" }}>{lesson.howItWorks.explanation}</p>
+            <p style={{ fontSize: "var(--text-sm)" }}><RichText text={lesson.howItWorks.explanation} /></p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
               {lesson.howItWorks.flowSteps.map((fs, i) => (
-                <span key={fs} className="wc-badge">{i + 1}. {fs}</span>
+                <span key={fs} className="wc-badge wc-badge--accent">{i + 1}. {fs}</span>
               ))}
             </div>
           </section>
 
-          {/* Optional Embedded Interactive Visual Lab */}
           {lesson.labId && (
             <section style={{ display: "grid", gap: "0.6rem", borderTop: "1px solid var(--border-subtle)", paddingTop: "1rem" }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                 <h2 style={{ fontSize: "var(--text-md)", display: "flex", alignItems: "center", gap: "0.4rem" }}>
-                  <FlaskConical size={16} style={{ color: "var(--accent-primary)" }} /> Interactive Visual Laboratory
+                  <FlaskConical size={16} style={{ color: "var(--track-css)" }} /> Interactive Visual Simulator
                 </h2>
                 <Link to={`/labs?lab=${lesson.labId}`} style={{ fontSize: "var(--text-xs)", fontWeight: 600 }}>Open full lab &rarr;</Link>
               </div>
@@ -357,24 +395,23 @@ export function LessonWorkspacePage() {
             </section>
           )}
 
-          {/* Sections 10-11: Comparison & Common Mistakes */}
-          <section style={{ display: "grid", gap: "0.6rem" }}>
-            <h2 style={{ fontSize: "var(--text-md)" }}>4. Comparison &amp; Common Mistakes</h2>
+          <section style={{ display: "grid", gap: "0.65rem" }}>
+            <h2 style={{ fontSize: "var(--text-md)" }}>4. Comparison &amp; Common Pitfalls</h2>
             <div className="wc-table-wrap">
               <table className="wc-table">
                 <thead>
                   <tr>
                     <th>Dimension</th>
-                    <th>{lesson.comparison.leftTitle}</th>
-                    <th>{lesson.comparison.rightTitle}</th>
+                    <th><RichText text={lesson.comparison.leftTitle} /></th>
+                    <th><RichText text={lesson.comparison.rightTitle} /></th>
                   </tr>
                 </thead>
                 <tbody>
                   {lesson.comparison.rows.map((r) => (
                     <tr key={r.feature}>
                       <td><strong>{r.feature}</strong></td>
-                      <td>{r.leftConcept}</td>
-                      <td>{r.rightConcept}</td>
+                      <td><RichText text={r.leftConcept} /></td>
+                      <td><RichText text={r.rightConcept} /></td>
                     </tr>
                   ))}
                 </tbody>
@@ -382,61 +419,82 @@ export function LessonWorkspacePage() {
             </div>
 
             {lesson.commonMistakes.map((cm, idx) => (
-              <div key={idx} className="wc-callout wc-callout--danger" style={{ display: "grid", gap: "0.35rem" }}>
-                <strong>Common Mistake:</strong>
-                <pre className="lab-code"><code>{cm.wrongCode}</code></pre>
-                <span><strong>Why it fails:</strong> {cm.whyItFails}</span>
-                <strong>Corrected Fix:</strong>
-                <pre className="lab-code"><code>{cm.correctedCode}</code></pre>
+              <div key={idx} className="wc-callout wc-callout--danger" style={{ display: "grid", gap: "0.45rem" }}>
+                <strong>Avoid This Bug:</strong>
+                <CodeBlock code={cm.wrongCode} language={lesson.syntax.language} title="Broken / Anti-Pattern" />
+                <span><strong>Why it fails:</strong> <RichText text={cm.whyItFails} /></span>
+                <strong>Production Fix:</strong>
+                <CodeBlock code={cm.correctedCode} language={lesson.syntax.language} title="Recommended Fix" onTryInStudio={handleLoadIntoStudio} />
               </div>
             ))}
           </section>
 
-          {/* Sections 12-15: Guided Instructions, Exam, Viva & Revision */}
           <section style={{ display: "grid", gap: "0.65rem" }}>
-            <h2 style={{ fontSize: "var(--text-md)" }}>5. Exam, Viva &amp; Active Recall</h2>
-            <details className="card" open>
-              <summary style={{ cursor: "pointer", fontWeight: 600 }}>University Exam &amp; Viva Preparation (Theory + Practical + Viva)</summary>
-              <div style={{ display: "grid", gap: "0.6rem", marginTop: "0.6rem", fontSize: "var(--text-sm)" }}>
-                {lesson.examQuestions.theory.map((tq, i) => (
-                  <div key={i} className="kv-item">
-                    <strong>[{tq.marks} Marks] {tq.question}</strong>
-                    <span style={{ color: "var(--text-secondary)" }}>Model Answer: {tq.modelAnswer}</span>
+            <h2 style={{ fontSize: "var(--text-md)" }}>5. Interactive Exam, Viva &amp; Active Recall</h2>
+            <div style={{ display: "grid", gap: "0.6rem" }}>
+              {lesson.examQuestions.theory.map((tq, i) => {
+                const key = `th-${i}`;
+                return (
+                  <div key={i} className="kv-item" style={{ gap: "0.45rem" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
+                      <strong>[{tq.marks} Marks] <RichText text={tq.question} /></strong>
+                      <button type="button" className="wc-btn wc-btn--sm" onClick={() => toggleReveal(key)}>
+                        <Eye size={12} /> {revealedAnswers[key] ? "Hide" : "Reveal"}
+                      </button>
+                    </div>
+                    {revealedAnswers[key] && (
+                      <div className="wc-callout wc-callout--success" style={{ fontSize: "var(--text-xs)" }}>
+                        <RichText text={tq.modelAnswer} />
+                      </div>
+                    )}
                   </div>
-                ))}
-                <div className="kv-item">
-                  <strong>[Practical {lesson.examQuestions.practical.marks} Marks] {lesson.examQuestions.practical.prompt}</strong>
-                  <span>Rubric: {lesson.examQuestions.practical.rubric.join(" | ")}</span>
-                </div>
-                {lesson.examQuestions.viva.map((vq, i) => (
-                  <div key={i} className="kv-item">
-                    <strong>Viva: {vq.question}</strong>
-                    <span>Answer: {vq.answer}</span>
-                  </div>
-                ))}
+                );
+              })}
+
+              <div className="kv-item" style={{ gap: "0.35rem" }}>
+                <strong>[Practical {lesson.examQuestions.practical.marks} Marks] <RichText text={lesson.examQuestions.practical.prompt} /></strong>
+                <span style={{ color: "var(--text-secondary)" }}>Rubric: {lesson.examQuestions.practical.rubric.join(" | ")}</span>
               </div>
-            </details>
+
+              {lesson.examQuestions.viva.map((vq, i) => {
+                const key = `vv-${i}`;
+                return (
+                  <div key={i} className="kv-item" style={{ gap: "0.45rem" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
+                      <strong>Viva: <RichText text={vq.question} /></strong>
+                      <button type="button" className="wc-btn wc-btn--sm" onClick={() => toggleReveal(key)}>
+                        <Eye size={12} /> {revealedAnswers[key] ? "Hide" : "Answer"}
+                      </button>
+                    </div>
+                    {revealedAnswers[key] && (
+                      <div className="wc-callout" style={{ fontSize: "var(--text-xs)" }}>
+                        <RichText text={vq.answer} />
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
 
             <details className="card">
-              <summary style={{ cursor: "pointer", fontWeight: 600 }}>Quick Revision Bullets &amp; Recall Cards</summary>
-              <ul style={{ marginTop: "0.5rem", paddingLeft: "1.2rem", fontSize: "var(--text-sm)" }}>
-                {lesson.revision.summaryBullets.map((b) => <li key={b}>{b}</li>)}
+              <summary style={{ cursor: "pointer", fontWeight: 600 }}>Quick Revision Bullets &amp; Flashcard Prompts</summary>
+              <ul style={{ marginTop: "0.5rem", paddingLeft: "1.2rem", fontSize: "var(--text-sm)", display: "grid", gap: "0.3rem" }}>
+                {lesson.revision.summaryBullets.map((b) => <li key={b}><RichText text={b} /></li>)}
               </ul>
               <div style={{ display: "grid", gap: "0.4rem", marginTop: "0.5rem" }}>
                 {lesson.revision.recallPrompts.map((rp, i) => (
                   <div key={i} className="kv-item">
-                    <strong>{rp.prompt}</strong>
-                    <span>{rp.answer}</span>
+                    <strong><RichText text={rp.prompt} /></strong>
+                    <span><RichText text={rp.answer} /></span>
                   </div>
                 ))}
               </div>
             </details>
           </section>
 
-          {/* Section 16: Mastery Check */}
-          <section className="card" style={{ display: "grid", gap: "0.65rem", borderColor: "var(--accent-primary)" }}>
+          <section className="card" style={{ display: "grid", gap: "0.65rem", borderColor: "var(--accent-primary)", borderLeftWidth: "3px" }}>
             <h2 style={{ fontSize: "var(--text-md)" }}>6. Lesson Mastery Check</h2>
-            <p style={{ fontWeight: 500 }}>{lesson.masteryCheck.question}</p>
+            <p style={{ fontWeight: 500 }}><RichText text={lesson.masteryCheck.question} /></p>
             <div style={{ display: "grid", gap: "0.4rem" }}>
               {lesson.masteryCheck.options.map((opt, idx) => {
                 const chosen = mcqChoice === idx;
@@ -456,19 +514,18 @@ export function LessonWorkspacePage() {
                     }}
                     onClick={() => setMcqChoice(idx)}
                   >
-                    {String.fromCharCode(65 + idx)}. {opt}
+                    <span><strong>{String.fromCharCode(65 + idx)}.</strong> <RichText text={opt} /></span>
                   </button>
                 );
               })}
             </div>
             {mcqChoice !== null && (
               <div className={mcqChoice === lesson.masteryCheck.correctIndex ? "badge-ok" : "badge-warn"}>
-                {lesson.masteryCheck.explanation}
+                <RichText text={lesson.masteryCheck.explanation} />
               </div>
             )}
           </section>
 
-          {/* Prev / Next Navigation */}
           <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem", borderTop: "1px solid var(--border-subtle)", paddingTop: "1rem" }}>
             {prevMeta ? (
               <Link to={`/learn/${prevMeta.id}`} className="wc-btn">
@@ -486,13 +543,13 @@ export function LessonWorkspacePage() {
         {/* Right Interactive Code Studio & Evaluator */}
         <aside className={`lesson-studio-pane ${mobilePane === "code" ? "mobile-show" : ""}`} style={{ display: "grid", gap: "0.75rem", alignContent: "start" }}>
           <div className="wc-card" style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", padding: "0.6rem" }}>
-            <button type="button" className={`wc-btn wc-btn--sm ${studioMode === "live" ? "wc-btn--primary" : ""}`} onClick={() => { setStudioMode("live"); setEvalMessage(null); }}>
+            <button type="button" className={`wc-btn wc-btn--sm ${studioMode === "live" ? "wc-btn--primary" : ""}`} onClick={() => { setStudioMode("live"); setCustomStudioOverride(null); setEvalMessage(null); }}>
               Live Example
             </button>
-            <button type="button" className={`wc-btn wc-btn--sm ${studioMode === "guided" ? "wc-btn--primary" : ""}`} onClick={() => { setStudioMode("guided"); setEvalMessage(null); }}>
+            <button type="button" className={`wc-btn wc-btn--sm ${studioMode === "guided" ? "wc-btn--primary" : ""}`} onClick={() => { setStudioMode("guided"); setCustomStudioOverride(null); setEvalMessage(null); }}>
               Guided Coding ({lesson.guidedCoding.steps.length} Steps)
             </button>
-            <button type="button" className={`wc-btn wc-btn--sm ${studioMode === "independent" ? "wc-btn--primary" : ""}`} onClick={() => { setStudioMode("independent"); setEvalMessage(null); }}>
+            <button type="button" className={`wc-btn wc-btn--sm ${studioMode === "independent" ? "wc-btn--primary" : ""}`} onClick={() => { setStudioMode("independent"); setCustomStudioOverride(null); setEvalMessage(null); }}>
               Independent Practice
             </button>
           </div>
@@ -509,7 +566,7 @@ export function LessonWorkspacePage() {
                   ))}
                 </div>
               </div>
-              <p style={{ fontSize: "var(--text-sm)" }}>{currentStep.instruction}</p>
+              <p style={{ fontSize: "var(--text-sm)" }}><RichText text={currentStep.instruction} /></p>
               <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
                 <button type="button" className="wc-btn wc-btn--sm" onClick={() => setHintLevel((h) => Math.min(4, h + 1))}>
                   <Lightbulb size={13} /> Hint ({hintLevel}/4)
@@ -519,15 +576,15 @@ export function LessonWorkspacePage() {
                 )}
               </div>
               {hintLevel > 0 && (
-                <div className="wc-callout" style={{ display: "grid", gap: "0.3rem" }}>
+                <div className="wc-callout" style={{ display: "grid", gap: "0.35rem" }}>
                   {currentStep.hints.slice(0, hintLevel).map((h, i) => (
-                    <div key={i} style={{ whiteSpace: "pre-wrap" }}><strong>Hint {i + 1}:</strong> {h}</div>
+                    <div key={i} style={{ whiteSpace: "pre-wrap" }}><strong>Hint {i + 1}:</strong> <RichText text={h} /></div>
                   ))}
                 </div>
               )}
               {evalMessage && (
                 <div className={evalMessage.pass ? "badge-ok" : "badge-warn"}>
-                  {evalMessage.details.map((d, i) => <div key={i}>{d.pass ? "PASS" : "CHECK"}: {d.msg}</div>)}
+                  {evalMessage.details.map((d, i) => <div key={i}>{d.pass ? "PASS" : "CHECK"}: <RichText text={d.msg} /></div>)}
                 </div>
               )}
             </div>
@@ -536,20 +593,20 @@ export function LessonWorkspacePage() {
           {studioMode === "independent" && (
             <div className="wc-card" style={{ display: "grid", gap: "0.45rem" }}>
               <strong style={{ display: "flex", alignItems: "center", gap: "0.4rem" }}><HelpCircle size={15} /> Independent Practice Brief</strong>
-              <p style={{ fontSize: "var(--text-sm)" }}>{lesson.independentPractice.prompt}</p>
+              <p style={{ fontSize: "var(--text-sm)" }}><RichText text={lesson.independentPractice.prompt} /></p>
               <ul style={{ margin: 0, paddingLeft: "1.1rem", fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>
-                {lesson.independentPractice.requirements.map((r) => <li key={r}>{r}</li>)}
+                {lesson.independentPractice.requirements.map((r) => <li key={r}><RichText text={r} /></li>)}
               </ul>
               {evalMessage && (
                 <div className={evalMessage.pass ? "badge-ok" : "badge-warn"}>
-                  {evalMessage.details.map((d, i) => <div key={i}>{d.pass ? "PASS" : "CHECK"}: {d.msg}</div>)}
+                  {evalMessage.details.map((d, i) => <div key={i}>{d.pass ? "PASS" : "CHECK"}: <RichText text={d.msg} /></div>)}
                 </div>
               )}
             </div>
           )}
 
           <CodeStudio
-            key={`${lesson.id}-${studioMode}`}
+            key={`${lesson.id}-${studioMode}-${studioRev}`}
             title={`${lesson.title} — ${studioMode === "live" ? "Live Example" : studioMode === "guided" ? "Guided Lab" : "Independent Sandbox"}`}
             initialFiles={studioFiles}
             assertions={activeAssertions}

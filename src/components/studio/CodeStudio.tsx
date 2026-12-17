@@ -83,6 +83,10 @@ export function CodeStudio({
   const runIdRef = useRef<string>("");
   const filesRef = useRef(files);
   filesRef.current = files;
+  const onFilesChangeRef = useRef(onFilesChange);
+  onFilesChangeRef.current = onFilesChange;
+  const themeRef = useRef(theme);
+  themeRef.current = theme;
 
   // Sync when caller switches lesson/project
   useEffect(() => {
@@ -159,7 +163,10 @@ export function CodeStudio({
     return () => window.removeEventListener("message", onMessage);
   }, [onAssertionResult]);
 
-  // Initialize CodeMirror instance once
+  const runPreviewRef = useRef(runPreview);
+  runPreviewRef.current = runPreview;
+
+  // Initialize CodeMirror instance per activeFile
   useEffect(() => {
     if (!editorHostRef.current) return;
 
@@ -169,21 +176,21 @@ export function CodeStudio({
       const updated = { ...filesRef.current, [activeFile]: nextText };
       filesRef.current = updated;
       setFiles(updated);
-      onFilesChange?.(updated, activeFile);
+      onFilesChangeRef.current?.(updated, activeFile);
     });
 
     const runShortcut = keymap.of([
       {
         key: "Mod-Enter",
         run: () => {
-          runPreview(filesRef.current);
+          runPreviewRef.current(filesRef.current);
           return true;
         },
       },
     ]);
 
     const state = EditorState.create({
-      doc: files[activeFile] ?? "",
+      doc: filesRef.current[activeFile] ?? "",
       extensions: [
         lineNumbers(),
         highlightActiveLineGutter(),
@@ -196,7 +203,7 @@ export function CodeStudio({
         keymap.of([...defaultKeymap, ...historyKeymap, ...searchKeymap]),
         runShortcut,
         langCompartment.of(langExtension(activeFile)),
-        themeCompartment.of(theme === "dark" ? oneDark : []),
+        themeCompartment.of(themeRef.current === "dark" ? oneDark : []),
         updateListener,
       ],
     });
@@ -208,8 +215,7 @@ export function CodeStudio({
       view.destroy();
       editorViewRef.current = null;
     };
-    // Re-create when activeFile changes so history & language stay crisp per file
-  }, [activeFile]);
+  }, [activeFile, langCompartment, themeCompartment]);
 
   // Sync theme changes live
   useEffect(() => {

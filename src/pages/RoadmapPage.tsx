@@ -3,6 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { CheckCircle2, Circle, Clock, Search } from "lucide-react";
 import { ALL_MODULES, LEARNING_TRACKS } from "../data/curriculum";
 import { useStudentStore } from "../hooks/useStudentStore";
+import { RichText } from "../components/ui/RichText";
 import type { TrackId } from "../types/curriculum";
 
 export function RoadmapPage() {
@@ -40,7 +41,7 @@ export function RoadmapPage() {
       <div style={{ display: "grid", gap: "0.5rem" }}>
         <h1 style={{ fontSize: "var(--text-xl)" }}>Curriculum Roadmap (Tracks A–E &bull; 24 Modules &bull; 276 Lessons)</h1>
         <p style={{ color: "var(--text-secondary)", fontSize: "var(--text-sm)" }}>
-          Every textbook chapter (1–65) is mapped sequentially. Complete Track A cleanly for University Web Design without being forced into optional Backend (Track C) or Security (Track D).
+          Modular progressive engineering curriculum across Core Web Design, Modern Frontend, Full-Stack Systems, Optional Security, and Exam Preparation.
         </p>
       </div>
 
@@ -83,12 +84,12 @@ export function RoadmapPage() {
                 <div>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", marginBottom: "0.3rem" }}>
                     <span className="wc-badge wc-badge--accent">Module {String(mod.number).padStart(2, "0")}</span>
+                    <span className={`wc-badge wc-subj-${mod.subject}`}>{mod.subject.toUpperCase()}</span>
                     <span className="wc-badge">{mod.track.toUpperCase()}</span>
-                    <span className="wc-badge">Book Ch {mod.bookChapters.join(", ")} (pp. {mod.bookPages})</span>
                     <span className="wc-badge"><Clock size={11} /> ~{mod.estimatedHours}h</span>
                   </div>
                   <h2 style={{ fontSize: "var(--text-lg)" }}>{mod.title}</h2>
-                  <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)", marginTop: "0.2rem" }}>{mod.summary}</p>
+                  <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)", marginTop: "0.2rem" }}><RichText text={mod.summary} /></p>
                 </div>
                 <div style={{ fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--accent-primary)" }}>
                   {doneCount} / {mod.lessons.length} done

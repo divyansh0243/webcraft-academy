@@ -2,6 +2,7 @@
   color-scheme: light dark;
 
   /* Typography */
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", "Fira Code", Menlo, Consolas, monospace;
 
@@ -52,12 +53,22 @@
   --shadow-popover: 0 8px 24px rgb(20 20 19 / 0.08);
 
   /* Subject Track Accents */
-  --track-html: #C2410C;
-  --track-css: #0F766E;
-  --track-js: #B45309;
-  --track-browser: #4338CA;
-  --track-security: #B91C1C;
-  --track-exam: #6D28D9;
+  --track-html: #EA580C;
+  --track-css: #0D9488;
+  --track-js: #D97706;
+  --track-browser: #4F46E5;
+  --track-fullstack: #0284C7;
+  --track-security: #E11D48;
+  --track-exam: #7C3AED;
+
+  /* Syntax Token Colors (Light Paper) */
+  --tok-tag: #C2410C;
+  --tok-attr: #7C3AED;
+  --tok-str: #047857;
+  --tok-kw: #1D4ED8;
+  --tok-prop: #0F766E;
+  --tok-num: #B45309;
+  --tok-comment: #6B7280;
 
   /* Semantic Status */
   --status-success: #15803D;
@@ -94,8 +105,18 @@
   --track-css: #2DD4BF;
   --track-js: #FBBF24;
   --track-browser: #818CF8;
+  --track-fullstack: #38BDF8;
   --track-security: #F87171;
   --track-exam: #C084FC;
+
+  /* Syntax Token Colors (Deep Graphite) */
+  --tok-tag: #FB923C;
+  --tok-attr: #C084FC;
+  --tok-str: #34D399;
+  --tok-kw: #60A5FA;
+  --tok-prop: #2DD4BF;
+  --tok-num: #FBBF24;
+  --tok-comment: #6B7280;
 
   --status-success: #4ADE80;
   --status-success-bg: rgb(34 197 94 / 0.14);

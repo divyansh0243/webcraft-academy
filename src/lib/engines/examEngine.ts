@@ -18,7 +18,7 @@ export const EXAM_BLUEPRINTS: ExamBlueprint[] = [
     totalMarks: 30,
     durationMinutes: 60,
     description: "Section A: 5 x 2-mark foundational questions; Section B: 2 x 5-mark applied explanations; Section C: 1 x 10-mark practical construction.",
-    disclaimer: "Representative university practice paper inspired by Chapter 64 — not an official SAU paper.",
+    disclaimer: "Representative university practice paper structured for mid-semester web engineering readiness.",
   },
   {
     id: "50-mark",
@@ -26,7 +26,7 @@ export const EXAM_BLUEPRINTS: ExamBlueprint[] = [
     totalMarks: 50,
     durationMinutes: 90,
     description: "Balanced objective, code-tracing, debugging, and 10-mark system design questions across HTML, CSS, and JavaScript.",
-    disclaimer: "Representative university practice paper — not an official institutional examination.",
+    disclaimer: "Representative university practice paper covering core web architecture.",
   },
   {
     id: "70-mark",
@@ -34,7 +34,7 @@ export const EXAM_BLUEPRINTS: ExamBlueprint[] = [
     totalMarks: 70,
     durationMinutes: 150,
     description: "Full-breadth theory + practical coding + output prediction covering Track A core modules.",
-    disclaimer: "Representative university practice paper — not an official institutional examination.",
+    disclaimer: "Representative full-syllabus university mock examination.",
   },
   {
     id: "practical",
@@ -49,7 +49,7 @@ export const EXAM_BLUEPRINTS: ExamBlueprint[] = [
     title: "Oral Viva Voce Simulator",
     totalMarks: 20,
     durationMinutes: 25,
-    description: "Rapid conceptual + example-first viva cards modeled on textbook Chapters 22 and 34.",
+    description: "Rapid conceptual and example-first viva cards covering HTML, CSS, JavaScript, and Web Security fundamentals.",
     disclaimer: "Representative oral examination preparation session.",
   },
 ];

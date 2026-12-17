@@ -135,7 +135,7 @@ export function DashboardPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
             <div>
               <div style={{ fontSize: "var(--text-xs)", color: "var(--text-muted)" }}>
-                Module {rec.nextLesson.moduleId.toUpperCase()} &bull; Ch {rec.nextLesson.bookRef.chapters.join(", ")} (pp. {rec.nextLesson.bookRef.pages}) &bull; ~{rec.nextLesson.estimatedMinutes} min
+                Module {rec.nextLesson.moduleId.toUpperCase()} &bull; {rec.nextLesson.subject.toUpperCase()} &bull; ~{rec.nextLesson.estimatedMinutes} min
               </div>
               <h2 style={{ fontSize: "var(--text-lg)", marginTop: "0.2rem" }}>{rec.nextLesson.title}</h2>
             </div>
@@ -202,7 +202,7 @@ export function DashboardPage() {
             const done = m.lessons.filter((l) => progress[l.id]?.status === "completed").length;
             return (
               <Link key={m.id} to={`/learn/${m.lessons[0]?.id ?? "m01-l01"}`} className="kv-item" style={{ textDecoration: "none", color: "inherit" }}>
-                <span>{m.id.toUpperCase()} &bull; Ch {m.bookChapters.join(", ")}</span>
+                <span>{m.id.toUpperCase()} &bull; {m.subject.toUpperCase()}</span>
                 <strong>{m.title}</strong>
                 <span style={{ color: "var(--accent-primary)" }}>{done} / {m.lessons.length} complete</span>
               </Link>

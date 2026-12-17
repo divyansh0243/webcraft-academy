@@ -2,6 +2,7 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Plus, Repeat, RotateCw } from "lucide-react";
 import { useStudentStore } from "../hooks/useStudentStore";
 import { getDueFlashcards, scheduleNextFlashcardReview, type ReviewRating } from "../lib/engines/spacedRepetition";
+import { RichText } from "../components/ui/RichText";
 
 const STARTER_DECK = [
   { lessonId: "m02-l01", topic: "HTML5 Standards Mode", front: "Why does `<!doctype html>` prevent layout bugs?", back: "Triggers Standards Mode rather than legacy Quirks Mode box calculations." },
@@ -89,7 +90,7 @@ export function RevisionCenterPage() {
             <span className="wc-badge wc-badge--accent">{activeCard.topic}</span>
             <span>Interval: {activeCard.intervalDays}d &bull; Reps: {activeCard.repetitions}</span>
           </div>
-          <h2 style={{ fontSize: "var(--text-lg)" }}>{activeCard.front}</h2>
+          <h2 style={{ fontSize: "var(--text-lg)" }}><RichText text={activeCard.front} /></h2>
 
           {!revealed ? (
             <button type="button" className="wc-btn wc-btn--primary" style={{ width: "fit-content" }} onClick={() => setRevealed(true)}>
@@ -97,7 +98,7 @@ export function RevisionCenterPage() {
             </button>
           ) : (
             <div style={{ display: "grid", gap: "0.85rem" }}>
-              <div className="wc-callout">{activeCard.back}</div>
+              <div className="wc-callout"><RichText text={activeCard.back} /></div>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
                 <button type="button" className="wc-btn wc-btn--danger wc-btn--sm" onClick={() => void rateCard("again")}>Again (1d)</button>
                 <button type="button" className="wc-btn wc-btn--sm" onClick={() => void rateCard("hard")}>Hard</button>

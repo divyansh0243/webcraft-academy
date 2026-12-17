@@ -5,6 +5,7 @@ import { ALL_PROJECTS } from "../data/projects/projects";
 import { CodeStudio } from "../components/studio/CodeStudio";
 import { useAuth } from "../hooks/useAuth";
 import { useStudentStore } from "../hooks/useStudentStore";
+import { RichText } from "../components/ui/RichText";
 
 export function ProjectsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -115,7 +116,7 @@ export function ProjectsPage() {
               <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
                 <span className="wc-badge wc-badge--accent">{project.level}</span>
                 <span className="wc-badge">{project.track.toUpperCase()}</span>
-                {project.bookRef && <span className="wc-badge">{project.bookRef}</span>}
+                <span className="wc-badge">~{project.estimatedHours}h Build</span>
               </div>
               <div style={{ display: "flex", gap: "0.4rem" }}>
                 <button type="button" className="wc-btn wc-btn--sm" onClick={() => setShowSolution((s) => !s)}>
@@ -128,21 +129,21 @@ export function ProjectsPage() {
             </div>
 
             <h2 style={{ fontSize: "var(--text-lg)" }}>Project {project.number}: {project.title}</h2>
-            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>{project.brief}</p>
+            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}><RichText text={project.brief} /></p>
 
             <div className="lab-grid">
               <div className="kv-item">
                 <strong>Milestones Evaluated in Studio</strong>
                 <ul style={{ margin: "4px 0 0", paddingLeft: "1.1rem" }}>
                   {project.milestones.map((m) => (
-                    <li key={m.id}><strong>{m.title}:</strong> {m.checkDescription}</li>
+                    <li key={m.id}><strong>{m.title}:</strong> <RichText text={m.checkDescription} /></li>
                   ))}
                 </ul>
               </div>
               <div className="kv-item">
                 <strong>Quality &amp; Accessibility Checklist</strong>
                 <ul style={{ margin: "4px 0 0", paddingLeft: "1.1rem" }}>
-                  {project.accessibilityChecklist.map((c) => <li key={c}>{c}</li>)}
+                  {project.accessibilityChecklist.map((c) => <li key={c}><RichText text={c} /></li>)}
                 </ul>
               </div>
             </div>

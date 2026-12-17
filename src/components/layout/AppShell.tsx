@@ -258,8 +258,8 @@ export function AppShell({
               lineHeight: 1.45,
             }}
           >
-            <div>Textbook Aligned: Ch 1–65</div>
-            <div>Representative University Prep</div>
+            <div>Tracks A–E &bull; 24 Modules</div>
+            <div>Live Sandbox &amp; Simulators</div>
             <div className="mono" style={{ marginTop: "4px" }}>
               Route: {location.pathname}
             </div>

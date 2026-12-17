@@ -31,7 +31,7 @@ export const LEARNING_TRACKS: TrackDefinition[] = [
     title: "Backend & Full-Stack Development",
     subtitle: "Node.js, Express 5, REST Contracts, PostgreSQL, MongoDB & DevOps",
     description:
-      "Optional full-stack track synthesizing textbook Chapters 48–59 & 63: streams, HTTP servers, Express middleware, SQL transactions, document stores, authentication, and Docker CI.",
+      "Optional full-stack engineering pathway covering Node streams, HTTP servers, Express middleware pipelines, SQL transactions, document databases, authentication, and Docker CI.",
     priority: "Extension",
     moduleIds: ["m23"],
   },
@@ -41,7 +41,7 @@ export const LEARNING_TRACKS: TrackDefinition[] = [
     title: "Web Security (Optional)",
     subtitle: "Defensive Frontend Engineering & Isolated Lab Practice",
     description:
-      "Chapters 23–34 & 60–61 organized strictly as optional educational material using isolated synthetic browser demonstrations—never directed at unauthorized live systems.",
+      "Dedicated defensive application-security module organized strictly as optional educational material using isolated synthetic browser demonstrations—never directed at unauthorized live systems.",
     priority: "Optional Security",
     moduleIds: ["m24"],
   },
@@ -51,7 +51,7 @@ export const LEARNING_TRACKS: TrackDefinition[] = [
     title: "Examination & Revision",
     subtitle: "Mock Papers, Viva Cards, Output Prediction & Spaced Repetition",
     description:
-      "Timed 30/50/70-mark university practice examinations, practical labs, 150+ textbook viva prompts, 1,050+ question drills, and automated flashcard scheduling.",
+      "Timed 30/50/70-mark representative university practice examinations, practical coding labs, 150+ interactive viva cards, 1,132 question drills, and automated flashcard scheduling.",
     priority: "Exam Prep",
     moduleIds: ["m01", "m02", "m05", "m07", "m09", "m12", "m13", "m17", "m18", "m20", "m21"],
   },
