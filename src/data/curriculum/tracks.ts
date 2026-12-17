@@ -1,0 +1,58 @@
+import type { TrackDefinition } from "../../types/curriculum";
+
+export const LEARNING_TRACKS: TrackDefinition[] = [
+  {
+    id: "track-a",
+    code: "A",
+    title: "University Web Design",
+    subtitle: "Primary B.Tech CSE Core Pathway (Representative Preparation)",
+    description:
+      "Complete HTML, CSS, JavaScript, browser fundamentals, responsive design, DOM events, forms, and practical exam readiness. Completable cleanly without backend or security extensions.",
+    priority: "Core University",
+    moduleIds: [
+      "m01", "m02", "m03", "m04", "m05", "m06",
+      "m07", "m08", "m09", "m10", "m11", "m12",
+      "m13", "m14", "m15", "m17", "m18", "m20", "m21",
+    ],
+  },
+  {
+    id: "track-b",
+    code: "B",
+    title: "Professional Frontend Development",
+    subtitle: "Modern CSS Architecture, Async Internals & Browser Engineering",
+    description:
+      "Advanced HTML content models, @layer, @scope, subgrid, component galleries, execution contexts, event loop, Canvas, Workers, Core Web Vitals, TypeScript, and UI architecture.",
+    priority: "Professional",
+    moduleIds: ["m06", "m10", "m13", "m14", "m15", "m16", "m18", "m19", "m22"],
+  },
+  {
+    id: "track-c",
+    code: "C",
+    title: "Backend & Full-Stack Development",
+    subtitle: "Node.js, Express 5, REST Contracts, PostgreSQL, MongoDB & DevOps",
+    description:
+      "Optional full-stack track synthesizing textbook Chapters 48–59 & 63: streams, HTTP servers, Express middleware, SQL transactions, document stores, authentication, and Docker CI.",
+    priority: "Extension",
+    moduleIds: ["m23"],
+  },
+  {
+    id: "track-d",
+    code: "D",
+    title: "Web Security (Optional)",
+    subtitle: "Defensive Frontend Engineering & Isolated Lab Practice",
+    description:
+      "Chapters 23–34 & 60–61 organized strictly as optional educational material using isolated synthetic browser demonstrations—never directed at unauthorized live systems.",
+    priority: "Optional Security",
+    moduleIds: ["m24"],
+  },
+  {
+    id: "track-e",
+    code: "E",
+    title: "Examination & Revision",
+    subtitle: "Mock Papers, Viva Cards, Output Prediction & Spaced Repetition",
+    description:
+      "Timed 30/50/70-mark university practice examinations, practical labs, 150+ textbook viva prompts, 1,050+ question drills, and automated flashcard scheduling.",
+    priority: "Exam Prep",
+    moduleIds: ["m01", "m02", "m05", "m07", "m09", "m12", "m13", "m17", "m18", "m20", "m21"],
+  },
+];

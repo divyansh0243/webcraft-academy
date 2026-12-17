@@ -1,0 +1,624 @@
+rules_version = '2';
+
+// =============================================================================
+// WebCraft Academy — Cloud Firestore Security Rules (Prototype)
+// Target Database: (default) — Firestore Standard Edition
+// =============================================================================
+//
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// 1. Public Catalog & Educational Content (Admin-managed, Publicly Readable)
+//    Collections: courses, modules, lessons, exercises, questions,
+//                 examinations, projects, referenceLibrary
+//    Note: `questions` stores public prompt fields only; secret grading
+//          answers/rubrics are isolated in `examAnswerKeys/{examId}`.
+//
+// 2. Exam Answer Keys (Strictly Admin-only)
+//    Collection: examAnswerKeys/{examId}
+//    Access: Admin read/write only. Never readable or writable by students.
+//
+// 3. User Profiles (PII-protected; Owner & Admin only)
+//    Collection: users/{uid}
+//    Fields:
+//      - uid: string (required, immutable, must equal {uid})
+//      - displayName: string (required, 1..100 chars)
+//      - email: string (required, immutable for owner, valid email, <= 200 chars)
+//      - institution: string (optional, <= 160 chars)
+//      - semester: string (<= 60 chars) | int (1..20) (optional)
+//      - role: string (required, must be 'student' on owner create; immutable for owner)
+//      - learningMode: string (required, in ['crash', 'complete', 'advanced', 'exam'])
+//      - dailyGoalMinutes: int (required, 5..480)
+//      - preferredTheme: string (optional, 1..40 chars)
+//      - editorFontSize: int (optional, 10..32)
+//      - createdAt: timestamp (required, immutable)
+//      - updatedAt: timestamp (required)
+//
+// 4. Private Student Subcollections under users/{uid}
+//    - users/{uid}/progress/{lessonId}:
+//        status (required enum), masteryScore (required number 0..100),
+//        timeSpentSeconds (required int >= 0), optional lessonId/moduleId/courseId,
+//        optional completedExercises (list <= 100), optional timestamps.
+//    - users/{uid}/notes/{noteId}:
+//        lessonId (required string), title (required <= 160),
+//        content (required <= 20000), tags (optional list <= 10 strings <= 40),
+//        optional noteId/pinned/timestamps.
+//    - users/{uid}/bookmarks/{bookmarkId}:
+//        itemId (required string), itemType (required enum),
+//        title (required <= 160), optional subtitle/route/createdAt.
+//    - users/{uid}/flashcards/{cardId}:
+//        front (required <= 1000), back (required <= 4000),
+//        intervalDays (required int 1..365), easeFactor (required number 1.0..5.0),
+//        repetitions (required int >= 0), nextReviewAt (required timestamp),
+//        optional cardId/lessonId/topic/lastReviewedAt/createdAt/updatedAt.
+//    - users/{uid}/revision/{topicId}:
+//        bounded spaced-repetition topic metadata & review counters.
+//    - users/{uid}/examAttempts/{attemptId}:
+//        uid (required == {uid}, immutable), examId (required string, immutable),
+//        score (required number 0..100), totalMarks (required number 0..500),
+//        earnedMarks (required number 0..totalMarks), optional answers/results/timestamps.
+//    - users/{uid}/savedProjects/{projectId}:
+//        title (required <= 120), files (required map <= 30 entries),
+//        completedMilestones (required list <= 50 strings), optional metadata.
+//    - users/{uid}/workspaces/{workspaceId}:
+//        bounded playground code buffers (html/css/js <= 50000 each, files map <= 20).
+//    - users/{uid}/activity/{dateKey}:
+//        minutesStudied (required int 0..1440), lessonsCompleted (required int 0..500),
+//        exercisesSolved (required int 0..1000), optional xpEarned/streakCount/updatedAt.
+//
+// 5. Content Correction Reports
+//    Collection: contentCorrections/{reportId}
+//    Fields:
+//      - lessonId: string (required, 1..120 chars)
+//      - description: string (required, 1..2000 chars)
+//      - status: string (required, 'open' on student create; enum on admin update)
+//      - reporterUid: string (required, == request.auth.uid on create, immutable)
+//      - createdAt: timestamp (required, immutable)
+//      - section: string (optional, <= 160 chars)
+//      - reportType: string (optional, enum)
+//      - adminNotes: string (admin-only on update, <= 2000 chars)
+//      - resolvedAt: timestamp (admin-only on update)
+//      - updatedAt: timestamp (optional)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Core Auth & Authority Helpers
+    // ===============================================================
+
+    // Checks whether the request comes from an authenticated Firebase Auth user.
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Checks whether the authenticated user owns the target {uid} path.
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Checks admin authority strictly from Firebase Auth custom claims.
+    // NEVER derives admin privileges from user-writable Firestore documents.
+    function isAdmin() {
+      return isSignedIn() &&
+             ('admin' in request.auth.token) &&
+             request.auth.token.admin == true;
+    }
+
+    // ===============================================================
+    // Schema & Field Validation Helpers
+    // ===============================================================
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) || isValidString(data[field], minLen, maxLen);
+    }
+
+    function isValidOptionalBool(data, field) {
+      return !(field in data) || data[field] is bool;
+    }
+
+    function isValidOptionalTimestamp(data, field) {
+      return !(field in data) || data[field] is timestamp;
+    }
+
+    function isValidOptionalIntRange(data, field, minVal, maxVal) {
+      return !(field in data) || (data[field] is int && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    function isIntInRange(val, minVal, maxVal) {
+      return val is int && val >= minVal && val <= maxVal;
+    }
+
+    function isNumberInRange(val, minVal, maxVal) {
+      return val is number && val >= minVal && val <= maxVal;
+    }
+
+    function isValidEmail(email) {
+      return email is string &&
+             email.size() >= 3 &&
+             email.size() <= 200 &&
+             email.matches("^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$");
+    }
+
+    // Preserves an immutable field across updates if it already existed on the resource.
+    function isImmutableIfPresent(field) {
+      return !(field in resource.data) ||
+             ((field in request.resource.data) && request.resource.data[field] == resource.data[field]);
+    }
+
+    // Deep inspection for small string lists (<= 10 items, e.g. note tags).
+    function isStringAtOrAbsent(listVal, idx, minLen, maxLen) {
+      return listVal.size() <= idx || isValidString(listVal[idx], minLen, maxLen);
+    }
+
+    function isValidSmallStringList(listVal, maxItems, minLen, maxLen) {
+      return listVal is list &&
+             listVal.size() <= maxItems &&
+             isStringAtOrAbsent(listVal, 0, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 1, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 2, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 3, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 4, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 5, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 6, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 7, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 8, minLen, maxLen) &&
+             isStringAtOrAbsent(listVal, 9, minLen, maxLen);
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in BOTH create and update)
+    // ===============================================================
+
+    function isValidUserProfile(data, uid) {
+      return hasOnlyAllowedFields(data, [
+               'uid', 'displayName', 'email', 'institution', 'semester',
+               'role', 'learningMode', 'dailyGoalMinutes', 'preferredTheme',
+               'editorFontSize', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, [
+               'uid', 'displayName', 'email', 'role',
+               'learningMode', 'dailyGoalMinutes', 'createdAt', 'updatedAt'
+             ]) &&
+             data.uid == uid &&
+             isValidString(data.displayName, 1, 100) &&
+             isValidEmail(data.email) &&
+             data.role in ['student', 'admin'] &&
+             data.learningMode in ['crash', 'complete', 'advanced', 'exam'] &&
+             isIntInRange(data.dailyGoalMinutes, 5, 480) &&
+             isValidOptionalString(data, 'institution', 0, 160) &&
+             (!('semester' in data) ||
+               isValidString(data.semester, 1, 60) ||
+               isIntInRange(data.semester, 1, 20)) &&
+             isValidOptionalString(data, 'preferredTheme', 1, 40) &&
+             isValidOptionalIntRange(data, 'editorFontSize', 10, 32) &&
+             data.createdAt is timestamp &&
+             data.updatedAt is timestamp;
+    }
+
+    function isValidProgress(data) {
+      return hasOnlyAllowedFields(data, [
+               'lessonId', 'moduleId', 'courseId', 'status',
+               'masteryScore', 'timeSpentSeconds', 'completedExercises',
+               'lastVisitedAt', 'completedAt', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['status', 'masteryScore', 'timeSpentSeconds']) &&
+             data.status in ['not_started', 'in_progress', 'completed'] &&
+             isNumberInRange(data.masteryScore, 0, 100) &&
+             isIntInRange(data.timeSpentSeconds, 0, 315360000) &&
+             isValidOptionalString(data, 'lessonId', 1, 120) &&
+             isValidOptionalString(data, 'moduleId', 1, 120) &&
+             isValidOptionalString(data, 'courseId', 1, 120) &&
+             (!('completedExercises' in data) ||
+               (data.completedExercises is list && data.completedExercises.size() <= 100)) &&
+             isValidOptionalTimestamp(data, 'lastVisitedAt') &&
+             isValidOptionalTimestamp(data, 'completedAt') &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidNote(data) {
+      return hasOnlyAllowedFields(data, [
+               'noteId', 'lessonId', 'title', 'content', 'tags',
+               'pinned', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['lessonId', 'title', 'content']) &&
+             isValidOptionalString(data, 'noteId', 1, 120) &&
+             isValidString(data.lessonId, 1, 120) &&
+             isValidString(data.title, 1, 160) &&
+             isValidString(data.content, 0, 20000) &&
+             (!('tags' in data) || isValidSmallStringList(data.tags, 10, 1, 40)) &&
+             isValidOptionalBool(data, 'pinned') &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidBookmark(data) {
+      return hasOnlyAllowedFields(data, [
+               'itemId', 'itemType', 'title', 'subtitle', 'route', 'createdAt'
+             ]) &&
+             hasRequiredFields(data, ['itemId', 'itemType', 'title']) &&
+             isValidString(data.itemId, 1, 120) &&
+             data.itemType in ['lesson', 'reference', 'lab', 'project'] &&
+             isValidString(data.title, 1, 160) &&
+             isValidOptionalString(data, 'subtitle', 0, 240) &&
+             isValidOptionalString(data, 'route', 1, 300) &&
+             isValidOptionalTimestamp(data, 'createdAt');
+    }
+
+    function isValidFlashcard(data) {
+      return hasOnlyAllowedFields(data, [
+               'cardId', 'lessonId', 'topic', 'front', 'back',
+               'intervalDays', 'easeFactor', 'repetitions',
+               'nextReviewAt', 'lastReviewedAt', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, [
+               'front', 'back', 'intervalDays', 'easeFactor', 'repetitions', 'nextReviewAt'
+             ]) &&
+             isValidOptionalString(data, 'cardId', 1, 120) &&
+             isValidOptionalString(data, 'lessonId', 1, 120) &&
+             isValidOptionalString(data, 'topic', 1, 120) &&
+             isValidString(data.front, 1, 1000) &&
+             isValidString(data.back, 1, 4000) &&
+             isIntInRange(data.intervalDays, 1, 365) &&
+             isNumberInRange(data.easeFactor, 1.0, 5.0) &&
+             isIntInRange(data.repetitions, 0, 10000) &&
+             data.nextReviewAt is timestamp &&
+             isValidOptionalTimestamp(data, 'lastReviewedAt') &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidRevision(data) {
+      return hasOnlyAllowedFields(data, [
+               'topicId', 'lessonId', 'title', 'confidence', 'status',
+               'mistakeCount', 'reviewCount', 'notes',
+               'nextReviewAt', 'lastReviewedAt', 'createdAt', 'updatedAt'
+             ]) &&
+             isValidOptionalString(data, 'topicId', 1, 120) &&
+             isValidOptionalString(data, 'lessonId', 1, 120) &&
+             isValidOptionalString(data, 'title', 1, 160) &&
+             (!('confidence' in data) || isNumberInRange(data.confidence, 0, 100)) &&
+             (!('status' in data) || data.status in ['due', 'reviewed', 'mastered', 'flagged']) &&
+             isValidOptionalIntRange(data, 'mistakeCount', 0, 10000) &&
+             isValidOptionalIntRange(data, 'reviewCount', 0, 10000) &&
+             isValidOptionalString(data, 'notes', 0, 4000) &&
+             isValidOptionalTimestamp(data, 'nextReviewAt') &&
+             isValidOptionalTimestamp(data, 'lastReviewedAt') &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidExamAttempt(data, uid) {
+      return hasOnlyAllowedFields(data, [
+               'attemptId', 'uid', 'examId', 'examTitle', 'mode', 'status',
+               'score', 'totalMarks', 'earnedMarks', 'answers', 'questionResults',
+               'durationSeconds', 'startedAt', 'submittedAt', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['uid', 'examId', 'score', 'totalMarks', 'earnedMarks']) &&
+             data.uid == uid &&
+             isValidString(data.examId, 1, 120) &&
+             isValidOptionalString(data, 'attemptId', 1, 120) &&
+             isValidOptionalString(data, 'examTitle', 1, 200) &&
+             (!('mode' in data) || data.mode in ['practice', 'timed', 'mock', 'exam']) &&
+             (!('status' in data) || data.status in ['in_progress', 'submitted', 'graded']) &&
+             isNumberInRange(data.score, 0, 100) &&
+             isNumberInRange(data.totalMarks, 0, 500) &&
+             isNumberInRange(data.earnedMarks, 0, data.totalMarks) &&
+             (!('answers' in data) || (data.answers is map && data.answers.size() <= 200)) &&
+             (!('questionResults' in data) ||
+               (data.questionResults is list && data.questionResults.size() <= 200)) &&
+             isValidOptionalIntRange(data, 'durationSeconds', 0, 86400) &&
+             isValidOptionalTimestamp(data, 'startedAt') &&
+             isValidOptionalTimestamp(data, 'submittedAt') &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidSavedProject(data) {
+      return hasOnlyAllowedFields(data, [
+               'projectId', 'templateId', 'title', 'description', 'files',
+               'completedMilestones', 'activeFile', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['title', 'files', 'completedMilestones']) &&
+             isValidOptionalString(data, 'projectId', 1, 120) &&
+             isValidOptionalString(data, 'templateId', 1, 120) &&
+             isValidString(data.title, 1, 120) &&
+             isValidOptionalString(data, 'description', 0, 1000) &&
+             isValidOptionalString(data, 'activeFile', 1, 120) &&
+             data.files is map &&
+             data.files.size() <= 30 &&
+             data.completedMilestones is list &&
+             data.completedMilestones.size() <= 50 &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidWorkspace(data) {
+      return hasOnlyAllowedFields(data, [
+               'workspaceId', 'lessonId', 'exerciseId', 'title',
+               'html', 'css', 'js', 'files', 'activeTab', 'consoleLogs',
+               'lastRunAt', 'createdAt', 'updatedAt'
+             ]) &&
+             isValidOptionalString(data, 'workspaceId', 1, 120) &&
+             isValidOptionalString(data, 'lessonId', 1, 120) &&
+             isValidOptionalString(data, 'exerciseId', 1, 120) &&
+             isValidOptionalString(data, 'title', 1, 160) &&
+             isValidOptionalString(data, 'html', 0, 50000) &&
+             isValidOptionalString(data, 'css', 0, 50000) &&
+             isValidOptionalString(data, 'js', 0, 50000) &&
+             (!('files' in data) || (data.files is map && data.files.size() <= 20)) &&
+             isValidOptionalString(data, 'activeTab', 1, 40) &&
+             (!('consoleLogs' in data) ||
+               (data.consoleLogs is list && data.consoleLogs.size() <= 50)) &&
+             isValidOptionalTimestamp(data, 'lastRunAt') &&
+             isValidOptionalTimestamp(data, 'createdAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidActivity(data) {
+      return hasOnlyAllowedFields(data, [
+               'dateKey', 'minutesStudied', 'lessonsCompleted', 'exercisesSolved',
+               'xpEarned', 'streakCount', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['minutesStudied', 'lessonsCompleted', 'exercisesSolved']) &&
+             isValidOptionalString(data, 'dateKey', 6, 20) &&
+             isIntInRange(data.minutesStudied, 0, 1440) &&
+             isIntInRange(data.lessonsCompleted, 0, 500) &&
+             isIntInRange(data.exercisesSolved, 0, 1000) &&
+             isValidOptionalIntRange(data, 'xpEarned', 0, 50000) &&
+             isValidOptionalIntRange(data, 'streakCount', 0, 10000) &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidContentCorrectionCreate(data) {
+      return hasOnlyAllowedFields(data, [
+               'lessonId', 'section', 'reportType', 'description',
+               'status', 'reporterUid', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['lessonId', 'description', 'status', 'reporterUid', 'createdAt']) &&
+             isValidString(data.lessonId, 1, 120) &&
+             isValidOptionalString(data, 'section', 1, 160) &&
+             (!('reportType' in data) ||
+               data.reportType in ['typo', 'bug', 'outdated', 'clarification', 'other']) &&
+             isValidString(data.description, 1, 2000) &&
+             data.status == 'open' &&
+             data.reporterUid == request.auth.uid &&
+             data.createdAt is timestamp &&
+             isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidContentCorrectionAdminUpdate(data) {
+      return hasOnlyAllowedFields(data, [
+               'lessonId', 'section', 'reportType', 'description',
+               'status', 'reporterUid', 'adminNotes', 'resolvedAt',
+               'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, ['lessonId', 'description', 'status', 'reporterUid', 'createdAt']) &&
+             isValidString(data.lessonId, 1, 120) &&
+             isValidOptionalString(data, 'section', 1, 160) &&
+             (!('reportType' in data) ||
+               data.reportType in ['typo', 'bug', 'outdated', 'clarification', 'other']) &&
+             isValidString(data.description, 1, 2000) &&
+             data.status in ['open', 'in_review', 'resolved', 'dismissed'] &&
+             isValidOptionalString(data, 'adminNotes', 0, 2000) &&
+             isValidOptionalTimestamp(data, 'resolvedAt') &&
+             isValidOptionalTimestamp(data, 'updatedAt') &&
+             data.reporterUid == resource.data.reporterUid &&
+             data.createdAt == resource.data.createdAt;
+    }
+
+    // ===============================================================
+    // Default Deny Everything
+    // ===============================================================
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ===============================================================
+    // Catalog & Educational Content Collections
+    // Publicly readable for curriculum preview, search, and paginated queries.
+    // Strictly writable by admins only.
+    // ===============================================================
+
+    match /courses/{courseId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /modules/{moduleId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /lessons/{lessonId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /exercises/{exerciseId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Public prompt fields only; secret answer keys live exclusively in examAnswerKeys.
+    match /questions/{questionId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /examinations/{examId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /projects/{projectId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /referenceLibrary/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Secret exam answer keys: students can NEVER read or modify.
+    match /examAnswerKeys/{examId} {
+      allow read, write: if isAdmin();
+    }
+
+    // ===============================================================
+    // User Profiles & Private Student Subcollections
+    // ===============================================================
+
+    match /users/{uid} {
+      // Strictly isolate PII (email, institution, profile) to owner and admins.
+      allow read: if isOwner(uid) || isAdmin();
+
+      // Owner can create their profile ONLY with role == 'student' (anti-escalation).
+      allow create: if isOwner(uid) &&
+                       isValidUserProfile(request.resource.data, uid) &&
+                       request.resource.data.role == 'student';
+
+      // Owner can update mutable preference/profile fields only; uid, email, role, createdAt are locked.
+      // Admin can update any valid profile state.
+      allow update: if (isOwner(uid) &&
+                        isValidUserProfile(request.resource.data, uid) &&
+                        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+                          'displayName', 'institution', 'semester', 'learningMode',
+                          'dailyGoalMinutes', 'preferredTheme', 'editorFontSize', 'updatedAt'
+                        ])) ||
+                       (isAdmin() &&
+                        isValidUserProfile(request.resource.data, uid) &&
+                        request.resource.data.uid == resource.data.uid &&
+                        request.resource.data.createdAt == resource.data.createdAt);
+
+      allow delete: if isOwner(uid) || isAdmin();
+
+      // --- Lesson Progress ---
+      match /progress/{lessonId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if isOwner(uid) && isValidProgress(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidProgress(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Personal Study Notes ---
+      match /notes/{noteId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid) && isValidNote(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidNote(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Bookmarks ---
+      match /bookmarks/{bookmarkId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid) && isValidBookmark(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidBookmark(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Spaced-Repetition Flashcards ---
+      match /flashcards/{cardId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid) && isValidFlashcard(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidFlashcard(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Revision Topics ---
+      match /revision/{topicId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid) && isValidRevision(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidRevision(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Exam Attempts ---
+      // Immutable uid, examId, createdAt, startedAt on update; students cannot delete exam audit history.
+      match /examAttempts/{attemptId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if isOwner(uid) && isValidExamAttempt(request.resource.data, uid);
+        allow update: if isOwner(uid) &&
+                         isValidExamAttempt(request.resource.data, uid) &&
+                         request.resource.data.uid == resource.data.uid &&
+                         request.resource.data.examId == resource.data.examId &&
+                         isImmutableIfPresent('createdAt') &&
+                         isImmutableIfPresent('startedAt');
+        allow delete: if false;
+      }
+
+      // --- Saved Sandbox Projects ---
+      match /savedProjects/{projectId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid) && isValidSavedProject(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidSavedProject(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Coding Lab Workspaces ---
+      match /workspaces/{workspaceId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid) && isValidWorkspace(request.resource.data);
+        allow update: if isOwner(uid) &&
+                         isValidWorkspace(request.resource.data) &&
+                         isImmutableIfPresent('createdAt');
+        allow delete: if isOwner(uid);
+      }
+
+      // --- Daily Study Activity ---
+      match /activity/{dateKey} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if isOwner(uid) &&
+                         isValidActivity(request.resource.data) &&
+                         isValidString(dateKey, 6, 20);
+        allow update: if isOwner(uid) &&
+                         isValidActivity(request.resource.data) &&
+                         isValidString(dateKey, 6, 20);
+        allow delete: if isOwner(uid);
+      }
+    }
+
+    // ===============================================================
+    // Content Correction Reports
+    // Signed-in students can submit reports ('open' status, own reporterUid)
+    // and read their own reports. Admins can read, triage, update, or delete.
+    // ===============================================================
+
+    match /contentCorrections/{reportId} {
+      allow create: if isSignedIn() && isValidContentCorrectionCreate(request.resource.data);
+      allow read: if isAdmin() || (isSignedIn() && resource.data.reporterUid == request.auth.uid);
+      allow update: if isAdmin() && isValidContentCorrectionAdminUpdate(request.resource.data);
+      allow delete: if isAdmin();
+    }
+  }
+}
