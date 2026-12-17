@@ -703,3 +703,99 @@ h1, h2, h3 {
     order: -1;
   }
 }
+
+/* Gamified Mission Room Tasks (HTB / TryHackMe Inspired Interactive Cards) */
+.wc-task-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  overflow: hidden;
+  transition: border-color var(--dur-fast) var(--ease-ui);
+}
+.wc-task-card.is-done {
+  border-color: color-mix(in srgb, var(--status-success) 55%, var(--border-subtle));
+}
+.wc-task-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1rem;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.wc-task-body {
+  padding: 1rem;
+  display: grid;
+  gap: 0.85rem;
+  color: var(--text-primary);
+  font-size: var(--text-base);
+  line-height: 1.65;
+}
+.wc-task-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+}
+.wc-task-card.is-done .wc-task-num {
+  background: var(--status-success-bg);
+  color: var(--status-success);
+}
+.wc-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 0.55rem;
+}
+.wc-flow-step {
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  display: grid;
+  gap: 0.25rem;
+  font-size: var(--text-xs);
+  border-top: 3px solid var(--accent-primary);
+}
+.wc-line-btn {
+  text-align: left;
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-code);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: grid;
+  gap: 0.25rem;
+  transition: border-color var(--dur-fast) var(--ease-ui), background var(--dur-fast) var(--ease-ui);
+}
+.wc-line-btn.active {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+}
+.wc-room-tile {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.85rem;
+  text-decoration: none;
+  color: var(--text-primary);
+  display: grid;
+  gap: 0.45rem;
+  transition: border-color var(--dur-fast) var(--ease-ui), transform var(--dur-fast) var(--ease-ui);
+  min-width: 0;
+}
+.wc-room-tile:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-1px);
+}

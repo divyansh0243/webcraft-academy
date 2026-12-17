@@ -1,7 +1,8 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, Clock, Flame, GraduationCap, Repeat, Target, AlertTriangle } from "lucide-react";
+import { ArrowRight, Award, BookOpen, Clock, Flame, GraduationCap, Repeat, Target, AlertTriangle, Zap } from "lucide-react";
 import { ALL_LESSON_METAS, ALL_MODULES } from "../data/curriculum";
+import { ALL_LABS } from "../labs/LabRegistry";
 import { useAuth } from "../hooks/useAuth";
 import { useStudentStore } from "../hooks/useStudentStore";
 import { computeDeterministicRecommendations } from "../lib/engines/recommender";
@@ -25,6 +26,17 @@ export function DashboardPage() {
     () => Object.values(progress).filter((p) => p.status === "completed").length,
     [progress]
   );
+  const xpEarned = completedCount * 150 + examAttempts.length * 100;
+  const rank =
+    completedCount >= 180
+      ? "Principal Full-Stack Architect"
+      : completedCount >= 90
+        ? "Full-Stack Engineer"
+        : completedCount >= 30
+          ? "Backend & UI Builder"
+          : completedCount >= 5
+            ? "Web Apprentice"
+            : "Academy Recruit";
 
   const trackACompleted = useMemo(() => {
     const trackAIds = new Set(ALL_LESSON_METAS.filter((l) => l.track === "track-a").map((l) => l.id));
@@ -53,6 +65,10 @@ export function DashboardPage() {
     <div style={{ display: "grid", gap: "1.5rem" }}>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "1rem" }}>
         <div>
+          <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap", marginBottom: "0.3rem" }}>
+            <span className="wc-badge wc-badge--accent"><Award size={12} /> {rank}</span>
+            <span className="wc-badge wc-badge--success"><Zap size={12} /> {xpEarned.toLocaleString()} XP</span>
+          </div>
           <h1 style={{ fontSize: "var(--text-xl)" }}>
             {profile?.displayName ? `Welcome back, ${profile.displayName}` : "Student Study Dashboard"}
           </h1>
@@ -155,10 +171,10 @@ export function DashboardPage() {
               <span>Open Multi-File Coding Studio</span><span>&rarr;</span>
             </Link>
             <Link to="/labs" className="wc-btn" style={{ justifyContent: "space-between" }}>
-              <span>Explore 34 Visual Laboratories</span><span>&rarr;</span>
+              <span>Explore {ALL_LABS.length} Visual Laboratories</span><span>&rarr;</span>
             </Link>
             <Link to="/practice" className="wc-btn" style={{ justifyContent: "space-between" }}>
-              <span><Target size={15} /> Solve 1,132 Practice Drills</span><span>&rarr;</span>
+              <span><Target size={15} /> Solve 1,212 Practice Drills</span><span>&rarr;</span>
             </Link>
             <Link to="/exams" className="wc-btn" style={{ justifyContent: "space-between" }}>
               <span><GraduationCap size={15} /> Take Timed Mock University Exam</span><span>&rarr;</span>
