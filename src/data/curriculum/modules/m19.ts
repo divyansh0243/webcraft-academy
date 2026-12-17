@@ -41,15 +41,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function inner() { return 'top frame'; }",
-        "explanation": "Executes or declares `function inner() { return 'top frame'; }` as part of `Execution Contexts, Call Stack & Lexical Environments`."
+        "explanation": "Declares or executes line 1 cleanly for Execution Contexts, Call Stack & Lexical Environments."
       },
       {
         "line": "function outer() { return inner(); }",
-        "explanation": "Executes or declares `function outer() { return inner(); }` as part of `Execution Contexts, Call Stack & Lexical Environments`."
+        "explanation": "Declares or executes line 2 cleanly for Execution Contexts, Call Stack & Lexical Environments."
       },
       {
         "line": "console.log(outer());",
-        "explanation": "Executes or declares `console.log(outer());` as part of `Execution Contexts, Call Stack & Lexical Environments`."
+        "explanation": "Declares or executes line 3 cleanly for Execution Contexts, Call Stack & Lexical Environments."
       }
     ],
     "whenAndWhere": [
@@ -226,7 +226,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Execution Contexts, Call Stack & Lexical Environments`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "The Call Stack tracks LIFO active function frames; each frame holds a Lexical Environment pairing local bindings wi",
+        "The Call Stack tracks LIFO active function frames; each frame holds a Lexical Environment pairing local bindings with an outer parent pointer forming the Scope Chain.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -277,19 +277,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function greet(prefix) { return `${prefix}, ${this.name}`; }",
-        "explanation": "Executes or declares `function greet(prefix) { return `${prefix}, ${this.n` as part of ``this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)`."
+        "explanation": "Declares or executes line 1 cleanly for `this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)."
       },
       {
         "line": "console.log(greet.call({ name: 'Aman' }, 'Hello'));",
-        "explanation": "Executes or declares `console.log(greet.call({ name: 'Aman' }, 'Hello'));` as part of ``this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)`."
+        "explanation": "Declares or executes line 2 cleanly for `this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)."
       },
       {
         "line": "const bound = greet.bind({ name: 'Asha' }, 'Hi');",
-        "explanation": "Executes or declares `const bound = greet.bind({ name: 'Asha' }, 'Hi');` as part of ``this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)`."
+        "explanation": "Declares or executes line 3 cleanly for `this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)."
       },
       {
         "line": "console.log(bound());",
-        "explanation": "Executes or declares `console.log(bound());` as part of ``this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)`."
+        "explanation": "Declares or executes line 4 cleanly for `this` Keyword Rules & Explicit Binding (`call`, `apply`, `bind`)."
       }
     ],
     "whenAndWhere": [
@@ -467,7 +467,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`fn.call(ctx, a, b)` invokes with explicit `this`; `fn.apply(ctx, [a, b])` passes array arguments; `fn.bind(ctx)` c",
+        "`fn.call(ctx, a, b)` invokes with explicit `this`; `fn.apply(ctx, [a, b])` passes array arguments; `fn.bind(ctx)` creates a permanently bound function; arrow functions inherit surrounding lexical `this`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -516,27 +516,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "class Course {",
-        "explanation": "Executes or declares `class Course {` as part of `Prototypes, Prototype Chains, Classes & Private `#Fields``."
+        "explanation": "Declares or executes line 1 cleanly for Prototypes, Prototype Chains, Classes & Private `#Fields`."
       },
       {
         "line": "constructor(name) { this.name = name; }",
-        "explanation": "Executes or declares `constructor(name) { this.name = name; }` as part of `Prototypes, Prototype Chains, Classes & Private `#Fields``."
+        "explanation": "Declares or executes line 2 cleanly for Prototypes, Prototype Chains, Classes & Private `#Fields`."
       },
       {
         "line": "set score(v) { if (v < 0 || v > 100) throw new RangeError('0..100'); this.#score = v; }",
-        "explanation": "Executes or declares `set score(v) { if (v < 0 || v > 100) throw new Range` as part of `Prototypes, Prototype Chains, Classes & Private `#Fields``."
+        "explanation": "Declares or executes line 3 cleanly for Prototypes, Prototype Chains, Classes & Private `#Fields`."
       },
       {
         "line": "get score() { return this.#score; }",
-        "explanation": "Executes or declares `get score() { return this.#score; }` as part of `Prototypes, Prototype Chains, Classes & Private `#Fields``."
+        "explanation": "Declares or executes line 4 cleanly for Prototypes, Prototype Chains, Classes & Private `#Fields`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Prototypes, Prototype Chains, Classes & Private `#Fields``."
+        "explanation": "Declares or executes line 5 cleanly for Prototypes, Prototype Chains, Classes & Private `#Fields`."
       },
       {
         "line": "const c = new Course('Web'); c.score = 94;",
-        "explanation": "Executes or declares `const c = new Course('Web'); c.score = 94;` as part of `Prototypes, Prototype Chains, Classes & Private `#Fields``."
+        "explanation": "Declares or executes line 6 cleanly for Prototypes, Prototype Chains, Classes & Private `#Fields`."
       }
     ],
     "whenAndWhere": [
@@ -715,7 +715,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Missing property lookups climb internal `[[Prototype]]` links up to `Object.prototype` -> `null`; ES classes define"
+        "Missing property lookups climb internal `[[Prototype]]` links up to `Object.prototype` -> `null`; ES classes define shared prototype methods and enforce `#private` encapsulation at language level."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Missing property lookups climb internal `[[Prototype]]` links up to `Object.prototype` -> `null`; ES classes define shared prototype methods and enforce `#private` encapsulation at language level. (`Object.hasOwn(inst, 'describe')` is `false` because methods reside on `Class.prototype`, saving memory.)"
@@ -763,11 +763,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const add = (a, b) => a + b;",
-        "explanation": "Executes or declares `const add = (a, b) => a + b;` as part of `ES Modules (`import` / `export`) & Encapsulation`."
+        "explanation": "Declares or executes line 1 cleanly for ES Modules (`import` / `export`) & Encapsulation."
       },
       {
         "line": "console.log('Module pattern sum:', add(4, 6));",
-        "explanation": "Executes or declares `console.log('Module pattern sum:', add(4, 6));` as part of `ES Modules (`import` / `export`) & Encapsulation`."
+        "explanation": "Declares or executes line 2 cleanly for ES Modules (`import` / `export`) & Encapsulation."
       }
     ],
     "whenAndWhere": [
@@ -943,7 +943,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `ES Modules (`import` / `export`) & Encapsulation`?",
       "options": [
-        "`export const x` creates named live exports; `export default` sets one default export; `import { x } from './mod.js",
+        "`export const x` creates named live exports; `export default` sets one default export; `import { x } from './mod.js'` imports explicitly; dynamic `import()` returns a lazy Promise.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -994,27 +994,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "class ValidationError extends Error {}",
-        "explanation": "Executes or declares `class ValidationError extends Error {}` as part of `Error Handling (`try / catch / finally`) & Custom Errors`."
+        "explanation": "Declares or executes line 1 cleanly for Error Handling (`try / catch / finally`) & Custom Errors."
       },
       {
         "line": "try {",
-        "explanation": "Executes or declares `try {` as part of `Error Handling (`try / catch / finally`) & Custom Errors`."
+        "explanation": "Declares or executes line 2 cleanly for Error Handling (`try / catch / finally`) & Custom Errors."
       },
       {
         "line": "throw new ValidationError('Score must be <= 100');",
-        "explanation": "Executes or declares `throw new ValidationError('Score must be <= 100');` as part of `Error Handling (`try / catch / finally`) & Custom Errors`."
+        "explanation": "Declares or executes line 3 cleanly for Error Handling (`try / catch / finally`) & Custom Errors."
       },
       {
         "line": "} catch (err) {",
-        "explanation": "Executes or declares `} catch (err) {` as part of `Error Handling (`try / catch / finally`) & Custom Errors`."
+        "explanation": "Declares or executes line 4 cleanly for Error Handling (`try / catch / finally`) & Custom Errors."
       },
       {
         "line": "console.log(err instanceof ValidationError, err.message);",
-        "explanation": "Executes or declares `console.log(err instanceof ValidationError, err.mess` as part of `Error Handling (`try / catch / finally`) & Custom Errors`."
+        "explanation": "Declares or executes line 5 cleanly for Error Handling (`try / catch / finally`) & Custom Errors."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Error Handling (`try / catch / finally`) & Custom Errors`."
+        "explanation": "Declares or executes line 6 cleanly for Error Handling (`try / catch / finally`) & Custom Errors."
       }
     ],
     "whenAndWhere": [
@@ -1191,7 +1191,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Error Handling (`try / catch / finally`) & Custom Errors`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`try/catch` intercepts thrown errors synchronously or in `await` continuations; `finally` runs cleanup deterministi",
+        "`try/catch` intercepts thrown errors synchronously or in `await` continuations; `finally` runs cleanup deterministically; custom classes extend `Error` for structured handling.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1241,19 +1241,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const idRe = /^(?<dept>[A-Z]{3})-(?<num>[0-9]{3})$/u;",
-        "explanation": "Executes or declares `const idRe = /^(?<dept>[A-Z]{3})-(?<num>[0-9]{3})$/u` as part of `Regular Expressions (`RegExp`), Iterators & Generators`."
+        "explanation": "Declares or executes line 1 cleanly for Regular Expressions (`RegExp`), Iterators & Generators."
       },
       {
         "line": "const m = idRe.exec('CSE-106');",
-        "explanation": "Executes or declares `const m = idRe.exec('CSE-106');` as part of `Regular Expressions (`RegExp`), Iterators & Generators`."
+        "explanation": "Declares or executes line 2 cleanly for Regular Expressions (`RegExp`), Iterators & Generators."
       },
       {
         "line": "function* seq() { yield 1; yield 2; yield 3; }",
-        "explanation": "Executes or declares `function* seq() { yield 1; yield 2; yield 3; }` as part of `Regular Expressions (`RegExp`), Iterators & Generators`."
+        "explanation": "Declares or executes line 3 cleanly for Regular Expressions (`RegExp`), Iterators & Generators."
       },
       {
         "line": "console.log(m?.groups, [...seq()]);",
-        "explanation": "Executes or declares `console.log(m?.groups, [...seq()]);` as part of `Regular Expressions (`RegExp`), Iterators & Generators`."
+        "explanation": "Declares or executes line 4 cleanly for Regular Expressions (`RegExp`), Iterators & Generators."
       }
     ],
     "whenAndWhere": [
@@ -1431,7 +1431,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Regular expressions match character patterns using anchors (`^`, `$`), classes (`[A-Z]`), quantifiers (`{3}`), and ",
+        "Regular expressions match character patterns using anchors (`^`, `$`), classes (`[A-Z]`), quantifiers (`{3}`), and Unicode flag `u`; generators expose `[Symbol.iterator]` yielding `{ value, done }`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1480,27 +1480,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const trace = [];",
-        "explanation": "Executes or declares `const trace = [];` as part of `Asynchronous Execution: Event Loop, Task Queue & Microtasks`."
+        "explanation": "Declares or executes line 1 cleanly for Asynchronous Execution: Event Loop, Task Queue & Microtasks."
       },
       {
         "line": "trace.push('1: Sync start');",
-        "explanation": "Executes or declares `trace.push('1: Sync start');` as part of `Asynchronous Execution: Event Loop, Task Queue & Microtasks`."
+        "explanation": "Declares or executes line 2 cleanly for Asynchronous Execution: Event Loop, Task Queue & Microtasks."
       },
       {
         "line": "setTimeout(() => trace.push('4: Timer task'), 0);",
-        "explanation": "Executes or declares `setTimeout(() => trace.push('4: Timer task'), 0);` as part of `Asynchronous Execution: Event Loop, Task Queue & Microtasks`."
+        "explanation": "Declares or executes line 3 cleanly for Asynchronous Execution: Event Loop, Task Queue & Microtasks."
       },
       {
         "line": "Promise.resolve().then(() => trace.push('3: Promise microtask'));",
-        "explanation": "Executes or declares `Promise.resolve().then(() => trace.push('3: Promise ` as part of `Asynchronous Execution: Event Loop, Task Queue & Microtasks`."
+        "explanation": "Declares or executes line 4 cleanly for Asynchronous Execution: Event Loop, Task Queue & Microtasks."
       },
       {
         "line": "trace.push('2: Sync end');",
-        "explanation": "Executes or declares `trace.push('2: Sync end');` as part of `Asynchronous Execution: Event Loop, Task Queue & Microtasks`."
+        "explanation": "Declares or executes line 5 cleanly for Asynchronous Execution: Event Loop, Task Queue & Microtasks."
       },
       {
         "line": "setTimeout(() => console.log(trace), 20);",
-        "explanation": "Executes or declares `setTimeout(() => console.log(trace), 20);` as part of `Asynchronous Execution: Event Loop, Task Queue & Microtasks`."
+        "explanation": "Declares or executes line 6 cleanly for Asynchronous Execution: Event Loop, Task Queue & Microtasks."
       }
     ],
     "whenAndWhere": [
@@ -1679,7 +1679,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "After each synchronous Call Stack finishes, the Event Loop drains ALL queued Microtasks (Promise callbacks, `queueM"
+        "After each synchronous Call Stack finishes, the Event Loop drains ALL queued Microtasks (Promise callbacks, `queueMicrotask`) completely before picking one Macrotask (`setTimeout`, DOM click) and painting."
       ],
       "correctIndex": 3,
       "explanation": "Correct: After each synchronous Call Stack finishes, the Event Loop drains ALL queued Microtasks (Promise callbacks, `queueMicrotask`) completely before picking one Macrotask (`setTimeout`, DOM click) and painting. (Endless recursive microtasks starve browser painting and timers indefinitely!)"
@@ -1728,11 +1728,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const wait = (ms, val) => new Promise(res => setTimeout(() => res(val), ms));",
-        "explanation": "Executes or declares `const wait = (ms, val) => new Promise(res => setTime` as part of `Promises & Chaining (Pending, Fulfilled, Rejected)`."
+        "explanation": "Declares or executes line 1 cleanly for Promises & Chaining (Pending, Fulfilled, Rejected)."
       },
       {
         "line": "wait(10, 'Resolved cleanly').then(v => console.log(v));",
-        "explanation": "Executes or declares `wait(10, 'Resolved cleanly').then(v => console.log(v` as part of `Promises & Chaining (Pending, Fulfilled, Rejected)`."
+        "explanation": "Declares or executes line 2 cleanly for Promises & Chaining (Pending, Fulfilled, Rejected)."
       }
     ],
     "whenAndWhere": [
@@ -1907,7 +1907,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Promises & Chaining (Pending, Fulfilled, Rejected)`?",
       "options": [
-        "Promises transition monotonically from `pending` to `fulfilled` or `rejected`; `.then()`, `.catch()`, and `.finally",
+        "Promises transition monotonically from `pending` to `fulfilled` or `rejected`; `.then()`, `.catch()`, and `.finally()` compose values and handle rejections cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1959,23 +1959,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "async function load() {",
-        "explanation": "Executes or declares `async function load() {` as part of ``async` / `await` & Sequential vs Parallel Pitfalls`."
+        "explanation": "Declares or executes line 1 cleanly for `async` / `await` & Sequential vs Parallel Pitfalls."
       },
       {
         "line": "const val = await Promise.resolve('Loaded cleanly');",
-        "explanation": "Executes or declares `const val = await Promise.resolve('Loaded cleanly');` as part of ``async` / `await` & Sequential vs Parallel Pitfalls`."
+        "explanation": "Declares or executes line 2 cleanly for `async` / `await` & Sequential vs Parallel Pitfalls."
       },
       {
         "line": "console.log(val);",
-        "explanation": "Executes or declares `console.log(val);` as part of ``async` / `await` & Sequential vs Parallel Pitfalls`."
+        "explanation": "Declares or executes line 3 cleanly for `async` / `await` & Sequential vs Parallel Pitfalls."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of ``async` / `await` & Sequential vs Parallel Pitfalls`."
+        "explanation": "Declares or executes line 4 cleanly for `async` / `await` & Sequential vs Parallel Pitfalls."
       },
       {
         "line": "void load();",
-        "explanation": "Executes or declares `void load();` as part of ``async` / `await` & Sequential vs Parallel Pitfalls`."
+        "explanation": "Declares or executes line 5 cleanly for `async` / `await` & Sequential vs Parallel Pitfalls."
       }
     ],
     "whenAndWhere": [
@@ -2152,7 +2152,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``async` / `await` & Sequential vs Parallel Pitfalls`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`async function` always returns a Promise; `await` pauses only that function's continuation via microtasks while le",
+        "`async function` always returns a Promise; `await` pauses only that function's continuation via microtasks while letting other UI events run.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2202,11 +2202,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "Promise.allSettled([Promise.resolve('OK'), Promise.reject(new Error('Fail'))])",
-        "explanation": "Executes or declares `Promise.allSettled([Promise.resolve('OK'), Promise.r` as part of `Promise Combinators (`all`, `allSettled`, `race`, `any`)`."
+        "explanation": "Declares or executes line 1 cleanly for Promise Combinators (`all`, `allSettled`, `race`, `any`)."
       },
       {
         "line": ".then(res => console.log(res.map(x => x.status)));",
-        "explanation": "Executes or declares `.then(res => console.log(res.map(x => x.status)));` as part of `Promise Combinators (`all`, `allSettled`, `race`, `any`)`."
+        "explanation": "Declares or executes line 2 cleanly for Promise Combinators (`all`, `allSettled`, `race`, `any`)."
       }
     ],
     "whenAndWhere": [
@@ -2383,7 +2383,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`Promise.all` fails fast on first rejection; `Promise.allSettled` returns `{ status, value|reason }` for every item",
+        "`Promise.all` fails fast on first rejection; `Promise.allSettled` returns `{ status, value|reason }` for every item; `Promise.race` takes first settled; `Promise.any` takes first fulfilled.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2433,11 +2433,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const bytes = new TextEncoder().encode('Web ✓');",
-        "explanation": "Executes or declares `const bytes = new TextEncoder().encode('Web ✓');` as part of `Typed Arrays (`ArrayBuffer`, `Uint8Array`, `DataView`) & TextEncoder`."
+        "explanation": "Declares or executes line 1 cleanly for Typed Arrays (`ArrayBuffer`, `Uint8Array`, `DataView`) & TextEncoder."
       },
       {
         "line": "console.log('UTF-8 byte length:', bytes.length, new TextDecoder().decode(bytes));",
-        "explanation": "Executes or declares `console.log('UTF-8 byte length:', bytes.length, new ` as part of `Typed Arrays (`ArrayBuffer`, `Uint8Array`, `DataView`) & TextEncoder`."
+        "explanation": "Declares or executes line 2 cleanly for Typed Arrays (`ArrayBuffer`, `Uint8Array`, `DataView`) & TextEncoder."
       }
     ],
     "whenAndWhere": [
@@ -2615,7 +2615,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`ArrayBuffer` allocates fixed bytes viewed through `Uint8Array` or `DataView` (explicit endianness); `TextEncoder`/"
+        "`ArrayBuffer` allocates fixed bytes viewed through `Uint8Array` or `DataView` (explicit endianness); `TextEncoder`/`TextDecoder` convert strings cleanly to/from UTF-8 bytes."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `ArrayBuffer` allocates fixed bytes viewed through `Uint8Array` or `DataView` (explicit endianness); `TextEncoder`/`TextDecoder` convert strings cleanly to/from UTF-8 bytes. (Distinguish byte count vs JS string UTF-16 `.length` when enforcing upload/packet limits.)"
@@ -2663,11 +2663,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const gradeExam = (earned, total) => total > 0 ? Math.round((earned / total) * 100) : 0;",
-        "explanation": "Executes or declares `const gradeExam = (earned, total) => total > 0 ? Mat` as part of `Functional Purity & Side-Effect Isolation`."
+        "explanation": "Declares or executes line 1 cleanly for Functional Purity & Side-Effect Isolation."
       },
       {
         "line": "console.log(gradeExam(24, 30), '%');",
-        "explanation": "Executes or declares `console.log(gradeExam(24, 30), '%');` as part of `Functional Purity & Side-Effect Isolation`."
+        "explanation": "Declares or executes line 2 cleanly for Functional Purity & Side-Effect Isolation."
       }
     ],
     "whenAndWhere": [
@@ -2842,7 +2842,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Functional Purity & Side-Effect Isolation`?",
       "options": [
-        "Separating pure domain calculations (grading, spaced repetition, layout math) from DOM/network I/O keeps modules pr",
+        "Separating pure domain calculations (grading, spaced repetition, layout math) from DOM/network I/O keeps modules predictable and testable under Vitest.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

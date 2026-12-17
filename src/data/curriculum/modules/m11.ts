@@ -38,7 +38,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".tag-ib { display: inline-block; width: 140px; padding: 8px; background: #ebf0fe; border: 1px solid #2451e6; }",
-        "explanation": "Executes or declares `.tag-ib { display: inline-block; width: 140px; paddi` as part of `Normal Document Flow & `display: block | inline | inline-block | none``."
+        "explanation": "Declares or executes line 1 cleanly for Normal Document Flow & `display: block | inline | inline-block | none`."
       }
     ],
     "whenAndWhere": [
@@ -213,7 +213,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Normal Document Flow & `display: block | inline | inline-block | none``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`block` stacks vertically full-width; `inline` wraps inside text ignoring width/height/top-bottom margin; `inline-b",
+        "`block` stacks vertically full-width; `inline` wraps inside text ignoring width/height/top-bottom margin; `inline-block` flows inline while honoring dimensions; `none` removes layout and accessibility presence.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -260,11 +260,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".keep-space { visibility: hidden; }",
-        "explanation": "Executes or declares `.keep-space { visibility: hidden; }` as part of ``display: none` vs `visibility: hidden` vs `opacity: 0``."
+        "explanation": "Declares or executes line 1 cleanly for `display: none` vs `visibility: hidden` vs `opacity: 0`."
       },
       {
         "line": ".sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }",
-        "explanation": "Executes or declares `.sr-only { position: absolute; width: 1px; height: 1` as part of ``display: none` vs `visibility: hidden` vs `opacity: 0``."
+        "explanation": "Declares or executes line 2 cleanly for `display: none` vs `visibility: hidden` vs `opacity: 0`."
       }
     ],
     "whenAndWhere": [
@@ -441,7 +441,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`display: none` strips box and a11y presence; `visibility: hidden` preserves layout space cleanly unclickable; `opa",
+        "`display: none` strips box and a11y presence; `visibility: hidden` preserves layout space cleanly unclickable; `opacity: 0` keeps element both clickable and focusable.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -487,11 +487,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".card { position: relative; border: 1px solid #cbd5e1; padding: 18px; width: 240px; }",
-        "explanation": "Executes or declares `.card { position: relative; border: 1px solid #cbd5e` as part of ``position: static` vs `position: relative``."
+        "explanation": "Declares or executes line 1 cleanly for `position: static` vs `position: relative`."
       },
       {
         "line": ".nudge { position: relative; top: 3px; color: #2451e6; }",
-        "explanation": "Executes or declares `.nudge { position: relative; top: 3px; color: #2451e` as part of ``position: static` vs `position: relative``."
+        "explanation": "Declares or executes line 2 cleanly for `position: static` vs `position: relative`."
       }
     ],
     "whenAndWhere": [
@@ -669,7 +669,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`position: static` (default) ignores offsets; `position: relative` shifts relative to normal position preserving fl"
+        "`position: static` (default) ignores offsets; `position: relative` shifts relative to normal position preserving flow space and acting as a containing block."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `position: static` (default) ignores offsets; `position: relative` shifts relative to normal position preserving flow space and acting as a containing block. (Most `absolute` badge overlays attach cleanly inside a `position: relative` card.)"
@@ -715,11 +715,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".rel-card { position: relative; padding: 16px; border: 1px solid #cbd5e1; width: 240px; margin-top: 10px; }",
-        "explanation": "Executes or declares `.rel-card { position: relative; padding: 16px; borde` as part of ``position: absolute` & Containing Blocks`."
+        "explanation": "Declares or executes line 1 cleanly for `position: absolute` & Containing Blocks."
       },
       {
         "line": ".corner-badge { position: absolute; top: -10px; right: 10px; background: #2451e6; color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 99px; }",
-        "explanation": "Executes or declares `.corner-badge { position: absolute; top: -10px; righ` as part of ``position: absolute` & Containing Blocks`."
+        "explanation": "Declares or executes line 2 cleanly for `position: absolute` & Containing Blocks."
       }
     ],
     "whenAndWhere": [
@@ -894,7 +894,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes ``position: absolute` & Containing Blocks`?",
       "options": [
-        "`position: absolute` removes the box from flow and resolves offsets (`top`, `right`, `bottom`, `left`, `inset`) aga",
+        "`position: absolute` removes the box from flow and resolves offsets (`top`, `right`, `bottom`, `left`, `inset`) against its nearest ancestor containing block.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -943,7 +943,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".sticky-head { position: sticky; top: 0; background: #ebf0fe; padding: 8px; border-bottom: 1px solid #2451e6; }",
-        "explanation": "Executes or declares `.sticky-head { position: sticky; top: 0; background:` as part of ``position: fixed`, `position: sticky` & `inset` Shorthand`."
+        "explanation": "Declares or executes line 1 cleanly for `position: fixed`, `position: sticky` & `inset` Shorthand."
       }
     ],
     "whenAndWhere": [
@@ -1118,7 +1118,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``position: fixed`, `position: sticky` & `inset` Shorthand`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`fixed` anchors to the viewport across scroll; `sticky` flows normally until reaching a threshold like `top: 0` ins",
+        "`fixed` anchors to the viewport across scroll; `sticky` flows normally until reaching a threshold like `top: 0` inside its parent; `inset: 0` sets all four physical edges to `0`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1165,15 +1165,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".ctx-a { position: relative; z-index: 1; background: #2451e6; color: #fff; padding: 12px; width: 160px; }",
-        "explanation": "Executes or declares `.ctx-a { position: relative; z-index: 1; background:` as part of ``z-index` & Stacking Contexts Explained`."
+        "explanation": "Declares or executes line 1 cleanly for `z-index` & Stacking Contexts Explained."
       },
       {
         "line": ".ctx-a .kid { position: relative; z-index: 9999; }",
-        "explanation": "Executes or declares `.ctx-a .kid { position: relative; z-index: 9999; }` as part of ``z-index` & Stacking Contexts Explained`."
+        "explanation": "Declares or executes line 2 cleanly for `z-index` & Stacking Contexts Explained."
       },
       {
         "line": ".ctx-b { position: relative; z-index: 2; margin-top: -12px; margin-left: 40px; background: #0f766e; color: #fff; padding: 12px; width: 160px; }",
-        "explanation": "Executes or declares `.ctx-b { position: relative; z-index: 2; margin-top:` as part of ``z-index` & Stacking Contexts Explained`."
+        "explanation": "Declares or executes line 3 cleanly for `z-index` & Stacking Contexts Explained."
       }
     ],
     "whenAndWhere": [
@@ -1351,7 +1351,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "A stacking context groups descendants into one paint layer (`position + z-index != auto`, `opacity < 1`, `transform",
+        "A stacking context groups descendants into one paint layer (`position + z-index != auto`, `opacity < 1`, `transform`, `filter`, `isolation: isolate`); children can never paint outside their parent's context order.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1398,11 +1398,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<button popovertarget=\"pop-demo\">Open Popover (Top Layer)</button>",
-        "explanation": "Executes or declares `<button popovertarget=\"pop-demo\">Open Popover (Top L` as part of `Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning`."
+        "explanation": "Declares or executes line 1 cleanly for Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning."
       },
       {
         "line": "<div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">No z-index needed!</div>",
-        "explanation": "Executes or declares `<div id=\"pop-demo\" popover style=\"padding:10px;borde` as part of `Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning`."
+        "explanation": "Declares or executes line 2 cleanly for Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning."
       }
     ],
     "whenAndWhere": [
@@ -1580,7 +1580,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Browsers place `dialog.showModal()` and `[popover]` in the dedicated Top Layer, ignoring ancestor `overflow: hidden"
+        "Browsers place `dialog.showModal()` and `[popover]` in the dedicated Top Layer, ignoring ancestor `overflow: hidden` and `z-index`; CSS Anchor Positioning (`anchor-name`, `position-anchor`) tethers tooltips natively."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Browsers place `dialog.showModal()` and `[popover]` in the dedicated Top Layer, ignoring ancestor `overflow: hidden` and `z-index`; CSS Anchor Positioning (`anchor-name`, `position-anchor`) tethers tooltips natively. (Check `caniuse` / `@supports (anchor-name: --x)` before shipping anchor positioning broadly.)"
@@ -1626,11 +1626,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".wrap { display: flow-root; }",
-        "explanation": "Executes or declares `.wrap { display: flow-root; }` as part of `Floats (`float`), `clear` & Modern Layout Role`."
+        "explanation": "Declares or executes line 1 cleanly for Floats (`float`), `clear` & Modern Layout Role."
       },
       {
         "line": ".badge-fl { float: left; width: 48px; height: 48px; background: #2451e6; color: #fff; margin: 0 12px 6px 0; display: grid; place-items: center; }",
-        "explanation": "Executes or declares `.badge-fl { float: left; width: 48px; height: 48px; ` as part of `Floats (`float`), `clear` & Modern Layout Role`."
+        "explanation": "Declares or executes line 2 cleanly for Floats (`float`), `clear` & Modern Layout Role."
       }
     ],
     "whenAndWhere": [
@@ -1805,7 +1805,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Floats (`float`), `clear` & Modern Layout Role`?",
       "options": [
-        "`float: left|right` shifts an element aside so inline text wraps; `clear: both` drops below floats, and `display: f",
+        "`float: left|right` shifts an element aside so inline text wraps; `clear: both` drops below floats, and `display: flow-root` keeps parents from collapsing.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1853,7 +1853,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".center-stage { display: grid; place-items: center; min-height: 120px; background: #f1f5f9; border-radius: 8px; }",
-        "explanation": "Executes or declares `.center-stage { display: grid; place-items: center; ` as part of `Centering Techniques Comparison`."
+        "explanation": "Declares or executes line 1 cleanly for Centering Techniques Comparison."
       }
     ],
     "whenAndWhere": [
@@ -2028,7 +2028,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Centering Techniques Comparison`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Block centering uses `margin-inline: auto` on a constrained width; 2D center uses `display: grid; place-items: cent",
+        "Block centering uses `margin-inline: auto` on a constrained width; 2D center uses `display: grid; place-items: center;` or `display: flex; justify-content: center; align-items: center;`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2075,11 +2075,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".item-card { position: relative; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; }",
-        "explanation": "Executes or declares `.item-card { position: relative; border: 1px solid #` as part of `Positioning Lab: Sticky Nav + Badge Card`."
+        "explanation": "Declares or executes line 1 cleanly for Positioning Lab: Sticky Nav + Badge Card."
       },
       {
         "line": ".item-badge { position: absolute; inset: -8px 12px auto auto; background: #b91c1c; color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 99px; }",
-        "explanation": "Executes or declares `.item-badge { position: absolute; inset: -8px 12px a` as part of `Positioning Lab: Sticky Nav + Badge Card`."
+        "explanation": "Declares or executes line 2 cleanly for Positioning Lab: Sticky Nav + Badge Card."
       }
     ],
     "whenAndWhere": [
@@ -2256,7 +2256,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Combining `sticky` headers with `relative`/`absolute` badge anchors creates modern interfaces with zero layout inte",
+        "Combining `sticky` headers with `relative`/`absolute` badge anchors creates modern interfaces with zero layout interference.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

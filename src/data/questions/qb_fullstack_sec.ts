@@ -74,7 +74,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Node is a JS server runtime—single-threaded for normal JS callbacks while offloading disk/network I/O to libuv and ",
+      "Node is a JS server runtime—single-threaded for normal JS callbacks while offloading disk/network I/O to libuv and OS facilities; CPU-heavy JS still blocks the loop unless moved to `worker_threads`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -151,7 +151,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`npm ci` installs exact reproducible trees from lockfiles cleanly in CI pipelines without altering versions or comm",
+      "`npm ci` installs exact reproducible trees from lockfiles cleanly in CI pipelines without altering versions or committing `node_modules`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -228,7 +228,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "ESM uses static asynchronous `import`/`export` syntax matching browser modules; CommonJS loads synchronously via `r"
+      "ESM uses static asynchronous `import`/`export` syntax matching browser modules; CommonJS loads synchronously via `require()`; use `node:` built-in prefixes cleanly."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: ESM uses static asynchronous `import`/`export` syntax matching browser modules; CommonJS loads synchronously via `require()`; use `node:` built-in prefixes cleanly. (Pick one consistent module mode per project to avoid interop headaches.)"
@@ -305,7 +305,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention`?",
     "options": [
-      "`path.join`/`path.resolve` construct portable paths; `new URL('./data.json', import.meta.url)` locates module-relat",
+      "`path.join`/`path.resolve` construct portable paths; `new URL('./data.json', import.meta.url)` locates module-relative files cleanly; never pass raw user strings straight into `readFile`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -382,7 +382,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Processes, `EventEmitter` & Graceful Shutdown`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`bus.on` / `bus.once` / `bus.emit` invoke listeners synchronously; handle `'error'` events explicitly to prevent un",
+      "`bus.on` / `bus.once` / `bus.emit` invoke listeners synchronously; handle `'error'` events explicitly to prevent uncaught crashes; set `process.exitCode` cleanly rather than truncating I/O.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -459,7 +459,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`Buffer` wraps raw binary bytes; Readable/Writable/Transform streams chunk data; `stream/promises` `pipeline(src, t",
+      "`Buffer` wraps raw binary bytes; Readable/Writable/Transform streams chunk data; `stream/promises` `pipeline(src, tx, dst)` propagates errors cleanly and slows fast producers (`write() === false` -> `'drain'`).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -536,7 +536,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`createServer((req, res) => ...)` parses pathname/method, enforces request size caps, writes explicit status/header"
+      "`createServer((req, res) => ...)` parses pathname/method, enforces request size caps, writes explicit status/headers, and terminates responses cleanly—tested end-to-end with `node:test` + `assert/strict`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `createServer((req, res) => ...)` parses pathname/method, enforces request size caps, writes explicit status/headers, and terminates responses cleanly—tested end-to-end with `node:test` + `assert/strict`. (Always `return` immediately after sending responses so later fallback code doesn't write headers twice (`ERR_HTTP_HEADERS_SENT`).)"
@@ -613,7 +613,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Express.js 5 Routing, Ordered Middleware & Error Boundaries`?",
     "options": [
-      "Middleware inspects/transforms `req`/`res` and invokes `next()`; Express 5 forwards rejected async handler promises",
+      "Middleware inspects/transforms `req`/`res` and invokes `next()`; Express 5 forwards rejected async handler promises automatically to `(err, req, res, next)` without hiding stack traces to clients.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -690,7 +690,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `REST Contracts, Pagination, HTTP Semantics & Status Codes`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Use offset or cursor pagination (with unique tie-breakers and bounded `limit`), ETag/`If-Match` conditional checks ",
+      "Use offset or cursor pagination (with unique tie-breakers and bounded `limit`), ETag/`If-Match` conditional checks (412 Precondition Failed), and strict server ownership authorization on every object.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -767,7 +767,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Primary keys uniquely identify rows; foreign keys enforce referential integrity; ACID transactions group dependent ",
+      "Primary keys uniquely identify rows; foreign keys enforce referential integrity; ACID transactions group dependent mutations cleanly (`BEGIN`/`COMMIT`/`ROLLBACK`); `$1` bound parameters make SQL injection impossible.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -844,7 +844,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarati"
+      "Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarative security rules and compound indexes; avoid N+1 query loops and unbounded arrays."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarative security rules and compound indexes; avoid N+1 query loops and unbounded arrays. (Flexible schemas never mean skipping validation—enforce strict field allowlists (`hasOnly`) in rules/repositories.)"
@@ -921,7 +921,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`?",
     "options": [
-      "Prefer `unknown` over `any` for untrusted JSON, narrowing via runtime checks cleanly into discriminated unions (`{ ",
+      "Prefer `unknown` over `any` for untrusted JSON, narrowing via runtime checks cleanly into discriminated unions (`{ ok: true; value } | { ok: false; error }`).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -997,7 +997,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `React Component Architecture, State Immutability & Hooks (Ch 57.2)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Components update state immutably (`setItems(old => [...old, item])`) with stable database ID `key` props; reserve ",
+      "Components update state immutably (`setItems(old => [...old, item])`) with stable database ID `key` props; reserve `useEffect` strictly for external system sync with cleanup.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1074,7 +1074,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Compare server Sessions (opaque `Secure; HttpOnly; SameSite` cookie, instant revocation + CSRF tokens), JWTs (signe",
+      "Compare server Sessions (opaque `Secure; HttpOnly; SameSite` cookie, instant revocation + CSRF tokens), JWTs (signed Base64URL claims—readable by anyone, never put secrets inside!), and OAuth 2.0 + OIDC (PKCE).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1151,7 +1151,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines ga"
+      "Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines gating `main`, liveness/readiness probes, and tested backup restores."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines gating `main`, liveness/readiness probes, and tested backup restores. (WebCraft Academy itself ships via GitHub Actions -> Vitest + `tsc` + Content Audit -> Firebase Hosting!)"
@@ -1229,7 +1229,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `First Law of Web Security, Trust Boundaries & Ethics (Ch 23)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Trust boundaries separate untrusted client inputs from trusted server validation, authorization, and persistence; t",
+      "Trust boundaries separate untrusted client inputs from trusted server validation, authorization, and persistence; testing requires explicit written authorization on owned or local lab targets (India IT Act Sec 43/66 & DPDP Act 2023).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1306,7 +1306,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Confidentiality, Integrity, Availability guide defensive engineering; STRIDE classifies Spoofing, Tampering, Repudi",
+      "Confidentiality, Integrity, Availability guide defensive engineering; STRIDE classifies Spoofing, Tampering, Repudiation, Info Disclosure, DoS, Elevation of Privilege; OWASP Top 10 ranks A01 Broken Access Control through A10 Exception Handling.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1383,7 +1383,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Bind lab Docker targets strictly to `127.0.0.1:PORT`, run a dedicated test browser profile without real credentials"
+      "Bind lab Docker targets strictly to `127.0.0.1:PORT`, run a dedicated test browser profile without real credentials, and log reproduction notes consistently."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Bind lab Docker targets strictly to `127.0.0.1:PORT`, run a dedicated test browser profile without real credentials, and log reproduction notes consistently. (Omitting `127.0.0.1:` publishes deliberately vulnerable practice apps to everyone on Wi-Fi.)"
@@ -1456,7 +1456,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Front-End Recon & Defensive Hardening Checklist (Ch 25)`?",
     "options": [
-      "Passive recon inspects delivered source and certificate logs without probing; before deploying production apps, str",
+      "Passive recon inspects delivered source and certificate logs without probing; before deploying production apps, strip source maps/comments, remove default paths, and guard admin APIs explicitly.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1537,7 +1537,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Same-Origin Policy (SOP), CORS & Protected Sessions (Ch 26)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "SOP blocks cross-origin response reads by default; CORS headers (`Access-Control-Allow-Origin`) relax it explicitly",
+      "SOP blocks cross-origin response reads by default; CORS headers (`Access-Control-Allow-Origin`) relax it explicitly (NEVER wildcard `*` + credentials or blind `Origin` reflection!); protect cookies with `Secure; HttpOnly; SameSite=Lax` and `__Host-`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1614,7 +1614,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Reflected XSS echoes request inputs immediately; Stored XSS persists payloads in databases for future viewers; DOM ",
+      "Reflected XSS echoes request inputs immediately; Stored XSS persists payloads in databases for future viewers; DOM XSS routes client sources (`location.hash`, `postMessage`) directly into dangerous sinks (`innerHTML`, `eval`).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1691,7 +1691,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Layer 1 Context Encoding; Layer 2 Safe DOM APIs (`textContent`, URL scheme allowlist); Layer 3 Strict Allowlist San"
+      "Layer 1 Context Encoding; Layer 2 Safe DOM APIs (`textContent`, URL scheme allowlist); Layer 3 Strict Allowlist Sanitization (`DOMPurify`) when rich HTML is mandatory; Layer 4 Nonce CSP; Layer 5 `HttpOnly` cookies; Layer 6 Input Allowlist; Layer 7 Trusted Types."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Layer 1 Context Encoding; Layer 2 Safe DOM APIs (`textContent`, URL scheme allowlist); Layer 3 Strict Allowlist Sanitization (`DOMPurify`) when rich HTML is mandatory; Layer 4 Nonce CSP; Layer 5 `HttpOnly` cookies; Layer 6 Input Allowlist; Layer 7 Trusted Types. (Framework escape hatches (`dangerouslySetInnerHTML`, `v-html`, `|safe`) bypass default escaping—audit every occurrence explicitly!)"
@@ -1764,7 +1764,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `CSRF (Cross-Site Request Forgery) & Defenses (Ch 28.4)`?",
     "options": [
-      "CSRF exploits automatic credential attachment; defend using unpredictable per-session Anti-CSRF tokens, `SameSite=L",
+      "CSRF exploits automatic credential attachment; defend using unpredictable per-session Anti-CSRF tokens, `SameSite=Lax|Strict` cookies, `Origin` / `Sec-Fetch-Site` verification, and requiring `POST`+JSON with custom headers.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1845,7 +1845,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Stop Clickjacking with `Content-Security-Policy: frame-ancestors 'none'` (+ `X-Frame-Options: DENY`); stop Open Red",
+      "Stop Clickjacking with `Content-Security-Policy: frame-ancestors 'none'` (+ `X-Frame-Options: DENY`); stop Open Redirects by requiring relative `/` paths (not `//evil`); stop Reverse Tabnabbing with `rel=\"noopener noreferrer\"`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1921,7 +1921,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Enforce object ownership (`doc.owner === auth.uid`) on every read/write; verify `event.origin` exactly on `postMess",
+      "Enforce object ownership (`doc.owner === auth.uid`) on every read/write; verify `event.origin` exactly on `postMessage` handlers; block `__proto__`/`constructor`/`prototype` keys on merges; sandbox uploads off-origin with randomized filenames.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1998,7 +1998,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Essential headers include `Strict-Transport-Security`, `Content-Security-Policy` (`script-src 'nonce-...' 'strict-d"
+      "Essential headers include `Strict-Transport-Security`, `Content-Security-Policy` (`script-src 'nonce-...' 'strict-dynamic'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'`), `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `COOP`, and `Permissions-Policy`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Essential headers include `Strict-Transport-Security`, `Content-Security-Policy` (`script-src 'nonce-...' 'strict-dynamic'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'`), `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `COOP`, and `Permissions-Policy`. (Omit obsolete `X-XSS-Protection`; generate fresh cryptographically random 128-bit CSP nonces per non-cached response, or use safe static policies + SRI.)"
@@ -2071,7 +2071,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Analysing Suspicious & Phishing Pages Safely (Ch 30)`?",
     "options": [
-      "Safe incident analysis dissects hostnames right-to-left (checking Punycode `xn--`, `@` credentials, newly registere",
+      "Safe incident analysis dissects hostnames right-to-left (checking Punycode `xn--`, `@` credentials, newly registered domains), fetches as raw text in an isolated VM, hashes evidence (`SHA-256`), checks SPF/DKIM/DMARC headers, and **defangs** URLs (`hxxps://evil[.]example`) in reports.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2152,7 +2152,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Read-only defensive auditing parses target HTML/headers cleanly (enforcing explicit permission confirmation, timeou",
+      "Read-only defensive auditing parses target HTML/headers cleanly (enforcing explicit permission confirmation, timeouts, crawl depth/page caps, and severity scoring) to spot missing CSP/HSTS/cookie flags and dangerous sinks.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2229,7 +2229,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Defense-in-depth combines schema validation, explicit field allowlists (blocking `{ ...req.body }` mass assignment)",
+      "Defense-in-depth combines schema validation, explicit field allowlists (blocking `{ ...req.body }` mass assignment), atomic ownership checks, and negative regression tests verified against every endpoint.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2306,7 +2306,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Structured reports specify Authorized Scope, Environment, Severity (impact × likelihood / CVSS), Reproduction Steps"
+      "Structured reports specify Authorized Scope, Environment, Severity (impact × likelihood / CVSS), Reproduction Steps, Synthetic Evidence, Root Cause, Concrete Fix, and Retest Confirmation."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Structured reports specify Authorized Scope, Environment, Severity (impact × likelihood / CVSS), Reproduction Steps, Synthetic Evidence, Root Cause, Concrete Fix, and Retest Confirmation. (Remember the one-page summary from Ch 34.8: Trust nothing from browser, Output = Encode, Cookie = Secure/HttpOnly/SameSite, Headers strict, Ethics first.)"

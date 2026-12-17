@@ -9,7 +9,7 @@ export interface UserProfile {
   role: "student" | "admin";
   learningMode: LearningMode;
   dailyGoalMinutes: number;
-  preferredTheme: "light" | "dark" | "system";
+  preferredTheme: "light" | "dark" | "midnight" | "sepia" | "emerald" | "system";
   editorFontSize: number;
   activeTrack?: TrackId;
   createdAt?: unknown;

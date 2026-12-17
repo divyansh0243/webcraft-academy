@@ -42,19 +42,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ":root { --accent: #2451e6; --r: 6px; }",
-        "explanation": "Executes or declares `:root { --accent: #2451e6; --r: 6px; }` as part of `Design Tokens First & Button State Architecture`."
+        "explanation": "Declares or executes line 1 cleanly for Design Tokens First & Button State Architecture."
       },
       {
         "line": ".wc-btn { background: var(--accent); color: #fff; border: 0; padding: 8px 16px; border-radius: var(--r); font-weight: 600; }",
-        "explanation": "Executes or declares `.wc-btn { background: var(--accent); color: #fff; bo` as part of `Design Tokens First & Button State Architecture`."
+        "explanation": "Declares or executes line 2 cleanly for Design Tokens First & Button State Architecture."
       },
       {
         "line": ".wc-btn:hover:not(:disabled) { filter: brightness(0.9); }",
-        "explanation": "Executes or declares `.wc-btn:hover:not(:disabled) { filter: brightness(0.` as part of `Design Tokens First & Button State Architecture`."
+        "explanation": "Declares or executes line 3 cleanly for Design Tokens First & Button State Architecture."
       },
       {
         "line": ".wc-btn:disabled { opacity: 0.5; cursor: not-allowed; }",
-        "explanation": "Executes or declares `.wc-btn:disabled { opacity: 0.5; cursor: not-allowed` as part of `Design Tokens First & Button State Architecture`."
+        "explanation": "Declares or executes line 4 cleanly for Design Tokens First & Button State Architecture."
       }
     ],
     "whenAndWhere": [
@@ -231,7 +231,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Design Tokens First & Button State Architecture`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Tokenized buttons define all interactive states (`default`, `hover`, `focus-visible`, `active`, `disabled`, `loadin",
+        "Tokenized buttons define all interactive states (`default`, `hover`, `focus-visible`, `active`, `disabled`, `loading`) using custom properties and prevent double-submission cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -282,15 +282,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".crumbs ol { display: flex; gap: 8px; list-style: none; padding: 0; font-size: 13px; }",
-        "explanation": "Executes or declares `.crumbs ol { display: flex; gap: 8px; list-style: no` as part of `Cards, Navbars, Sidebars, Breadcrumbs & Pagination`."
+        "explanation": "Declares or executes line 1 cleanly for Cards, Navbars, Sidebars, Breadcrumbs & Pagination."
       },
       {
         "line": ".crumbs li + li::before { content: \"/\"; margin-right: 8px; color: #64748b; }",
-        "explanation": "Executes or declares `.crumbs li + li::before { content: \"/\"; margin-right` as part of `Cards, Navbars, Sidebars, Breadcrumbs & Pagination`."
+        "explanation": "Declares or executes line 2 cleanly for Cards, Navbars, Sidebars, Breadcrumbs & Pagination."
       },
       {
         "line": "[aria-current=\"page\"] { font-weight: 700; color: #2451e6; }",
-        "explanation": "Executes or declares `[aria-current=\"page\"] { font-weight: 700; color: #24` as part of `Cards, Navbars, Sidebars, Breadcrumbs & Pagination`."
+        "explanation": "Declares or executes line 3 cleanly for Cards, Navbars, Sidebars, Breadcrumbs & Pagination."
       }
     ],
     "whenAndWhere": [
@@ -468,7 +468,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Semantic navigation primitives pair list/anchor landmarks with `aria-current=\"page\"` and crisp 1px borders (`--bord",
+        "Semantic navigation primitives pair list/anchor landmarks with `aria-current=\"page\"` and crisp 1px borders (`--border-subtle`) over noisy shadow stacks.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -518,7 +518,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".toast { padding: 10px 14px; border-left: 4px solid #15803d; background: #dcfce7; color: #14532d; border-radius: 6px; font-size: 13px; }",
-        "explanation": "Executes or declares `.toast { padding: 10px 14px; border-left: 4px solid ` as part of `Tabs, Accordions, Modals, Dropdowns, Tooltips & Toasts`."
+        "explanation": "Declares or executes line 1 cleanly for Tabs, Accordions, Modals, Dropdowns, Tooltips & Toasts."
       }
     ],
     "whenAndWhere": [
@@ -695,7 +695,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Tabs track `aria-selected`; accordions leverage `<details name>`; modals use `<dialog>.showModal()`; toasts announc"
+        "Tabs track `aria-selected`; accordions leverage `<details name>`; modals use `<dialog>.showModal()`; toasts announce status via `role=\"status\"` rather than trapping focus."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Tabs track `aria-selected`; accordions leverage `<details name>`; modals use `<dialog>.showModal()`; toasts announce status via `role=\"status\"` rather than trapping focus. (Note security rule from Ch 19: rendering user input into `data-tip=\"${user}\"` without attribute escaping permits attribute breakout XSS!)"
@@ -744,11 +744,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".skel { height: 18px; border-radius: 4px; background: #e2e8f0; margin-bottom: 8px; }",
-        "explanation": "Executes or declares `.skel { height: 18px; border-radius: 4px; background` as part of `Skeleton Loaders, Loading States, Tables & Dashboard Shells`."
+        "explanation": "Declares or executes line 1 cleanly for Skeleton Loaders, Loading States, Tables & Dashboard Shells."
       },
       {
         "line": ".skel.short { width: 55%; }",
-        "explanation": "Executes or declares `.skel.short { width: 55%; }` as part of `Skeleton Loaders, Loading States, Tables & Dashboard Shells`."
+        "explanation": "Declares or executes line 2 cleanly for Skeleton Loaders, Loading States, Tables & Dashboard Shells."
       }
     ],
     "whenAndWhere": [
@@ -923,7 +923,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Skeleton Loaders, Loading States, Tables & Dashboard Shells`?",
       "options": [
-        "Skeleton placeholders reserve exact expected component height (zero CLS) paired with subtle muted pulse frames and ",
+        "Skeleton placeholders reserve exact expected component height (zero CLS) paired with subtle muted pulse frames and `aria-busy=\"true\"` status.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -975,15 +975,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".course-card { border: 1px solid #cbd5e1; padding: 14px; border-radius: 8px; }",
-        "explanation": "Executes or declares `.course-card { border: 1px solid #cbd5e1; padding: 1` as part of `BEM Naming & CSS File Architecture`."
+        "explanation": "Declares or executes line 1 cleanly for BEM Naming & CSS File Architecture."
       },
       {
         "line": ".course-card__title { font-weight: 700; margin-bottom: 4px; }",
-        "explanation": "Executes or declares `.course-card__title { font-weight: 700; margin-botto` as part of `BEM Naming & CSS File Architecture`."
+        "explanation": "Declares or executes line 2 cleanly for BEM Naming & CSS File Architecture."
       },
       {
         "line": ".course-card--highlight { border-color: #2451e6; background: #ebf0fe; }",
-        "explanation": "Executes or declares `.course-card--highlight { border-color: #2451e6; bac` as part of `BEM Naming & CSS File Architecture`."
+        "explanation": "Declares or executes line 3 cleanly for BEM Naming & CSS File Architecture."
       }
     ],
     "whenAndWhere": [
@@ -1160,7 +1160,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `BEM Naming & CSS File Architecture`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "BEM (`Block__Element--Modifier`) encodes hierarchy flatly into single-class selectors (`0,1,0` specificity) rather ",
+        "BEM (`Block__Element--Modifier`) encodes hierarchy flatly into single-class selectors (`0,1,0` specificity) rather than fragile deep nesting.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1211,15 +1211,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@layer base, components, utilities;",
-        "explanation": "Executes or declares `@layer base, components, utilities;` as part of `Cascade Layers (`@layer`) for Clean Priority Control`."
+        "explanation": "Declares or executes line 1 cleanly for Cascade Layers (`@layer`) for Clean Priority Control."
       },
       {
         "line": "@layer components { .panel .btn-primary { background: #64748b; color: #fff; padding: 8px 14px; } }",
-        "explanation": "Executes or declares `@layer components { .panel .btn-primary { background` as part of `Cascade Layers (`@layer`) for Clean Priority Control`."
+        "explanation": "Declares or executes line 2 cleanly for Cascade Layers (`@layer`) for Clean Priority Control."
       },
       {
         "line": "@layer utilities { .is-cobalt { background: #2451e6; } }",
-        "explanation": "Executes or declares `@layer utilities { .is-cobalt { background: #2451e6;` as part of `Cascade Layers (`@layer`) for Clean Priority Control`."
+        "explanation": "Declares or executes line 3 cleanly for Cascade Layers (`@layer`) for Clean Priority Control."
       }
     ],
     "whenAndWhere": [
@@ -1397,7 +1397,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`@layer reset, base, components, utilities;` guarantees rules in later layers beat earlier layers regardless of sel",
+        "`@layer reset, base, components, utilities;` guarantees rules in later layers beat earlier layers regardless of selector complexity (`!important` reverses layer priority).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1447,19 +1447,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@scope (.card) to (.nested-slot) {",
-        "explanation": "Executes or declares `@scope (.card) to (.nested-slot) {` as part of `Scoped CSS (`@scope`) with Lower Boundaries`."
+        "explanation": "Declares or executes line 1 cleanly for Scoped CSS (`@scope`) with Lower Boundaries."
       },
       {
         "line": ":scope { border: 1px solid #2451e6; padding: 12px; border-radius: 8px; }",
-        "explanation": "Executes or declares `:scope { border: 1px solid #2451e6; padding: 12px; b` as part of `Scoped CSS (`@scope`) with Lower Boundaries`."
+        "explanation": "Declares or executes line 2 cleanly for Scoped CSS (`@scope`) with Lower Boundaries."
       },
       {
         "line": "p { color: #2451e6; font-weight: 600; }",
-        "explanation": "Executes or declares `p { color: #2451e6; font-weight: 600; }` as part of `Scoped CSS (`@scope`) with Lower Boundaries`."
+        "explanation": "Declares or executes line 3 cleanly for Scoped CSS (`@scope`) with Lower Boundaries."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Scoped CSS (`@scope`) with Lower Boundaries`."
+        "explanation": "Declares or executes line 4 cleanly for Scoped CSS (`@scope`) with Lower Boundaries."
       }
     ],
     "whenAndWhere": [
@@ -1638,7 +1638,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`@scope (.card) to (.card__slot)` applies styles inside `.card` while stopping strictly at `.card__slot` nested bou"
+        "`@scope (.card) to (.card__slot)` applies styles inside `.card` while stopping strictly at `.card__slot` nested boundaries."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `@scope (.card) to (.card__slot)` applies styles inside `.card` while stopping strictly at `.card__slot` nested boundaries. (Ideal for nested widgets or rich-text embeds where child modules must keep independent styles.)"
@@ -1687,15 +1687,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@property --hue { syntax: '<number>'; inherits: false; initial-value: 220; }",
-        "explanation": "Executes or declares `@property --hue { syntax: '<number>'; inherits: fals` as part of `Typed Variables (`@property`) & Animated Gradients`."
+        "explanation": "Declares or executes line 1 cleanly for Typed Variables (`@property`) & Animated Gradients."
       },
       {
         "line": ".hue-chip { padding: 10px 14px; color: #fff; border-radius: 8px; background: hsl(var(--hue) 80% 48%); transition: --hue 400ms; }",
-        "explanation": "Executes or declares `.hue-chip { padding: 10px 14px; color: #fff; border-` as part of `Typed Variables (`@property`) & Animated Gradients`."
+        "explanation": "Declares or executes line 2 cleanly for Typed Variables (`@property`) & Animated Gradients."
       },
       {
         "line": ".hue-chip:hover { --hue: 165; }",
-        "explanation": "Executes or declares `.hue-chip:hover { --hue: 165; }` as part of `Typed Variables (`@property`) & Animated Gradients`."
+        "explanation": "Declares or executes line 3 cleanly for Typed Variables (`@property`) & Animated Gradients."
       }
     ],
     "whenAndWhere": [
@@ -1871,7 +1871,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Typed Variables (`@property`) & Animated Gradients`?",
       "options": [
-        "`@property --pct { syntax: '<percentage>'; inherits: false; initial-value: 0%; }` teaches the CSS engine how to int",
+        "`@property --pct { syntax: '<percentage>'; inherits: false; initial-value: 0%; }` teaches the CSS engine how to interpolate custom properties seamlessly across `@keyframes` and transitions.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1923,11 +1923,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ":root { color-scheme: light dark; }",
-        "explanation": "Executes or declares `:root { color-scheme: light dark; }` as part of `Modern CSS (`light-dark()`, `field-sizing`, `interpolate-size`)`."
+        "explanation": "Declares or executes line 1 cleanly for Modern CSS (`light-dark()`, `field-sizing`, `interpolate-size`)."
       },
       {
         "line": ".auto-area { field-sizing: content; min-height: 44px; max-width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; }",
-        "explanation": "Executes or declares `.auto-area { field-sizing: content; min-height: 44px` as part of `Modern CSS (`light-dark()`, `field-sizing`, `interpolate-size`)`."
+        "explanation": "Declares or executes line 2 cleanly for Modern CSS (`light-dark()`, `field-sizing`, `interpolate-size`)."
       }
     ],
     "whenAndWhere": [
@@ -2103,7 +2103,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Modern CSS (`light-dark()`, `field-sizing`, `interpolate-size`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`light-dark(lightVal, darkVal)` switches colors automatically via `color-scheme`, `field-sizing: content` auto-grow",
+        "`light-dark(lightVal, darkVal)` switches colors automatically via `color-scheme`, `field-sizing: content` auto-grows inputs/textareas, and `interpolate-size: allow-keywords` animates smoothly to `height: auto`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2154,11 +2154,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Safe external CSS link pattern (pinned version + SRI) -->",
-        "explanation": "Executes or declares `<!-- Safe external CSS link pattern (pinned version ` as part of `CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)`."
+        "explanation": "Declares or executes line 1 cleanly for CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)."
       },
       {
         "line": "<link rel=\"stylesheet\" href=\"https://cdn.example/ui@1.2.0/core.css\" integrity=\"sha384-EXAMPLEHASH\" crossorigin=\"anonymous\">",
-        "explanation": "Executes or declares `<link rel=\"stylesheet\" href=\"https://cdn.example/ui@` as part of `CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)`."
+        "explanation": "Declares or executes line 2 cleanly for CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)."
       }
     ],
     "whenAndWhere": [
@@ -2335,7 +2335,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Compare Vanilla CSS tokens, Bootstrap, Tailwind CSS, and Sass by bundle/build trade-offs; self-host fonts/CSS or pi",
+        "Compare Vanilla CSS tokens, Bootstrap, Tailwind CSS, and Sass by bundle/build trade-offs; self-host fonts/CSS or pin exact versions with `integrity=\"sha384-...\" crossorigin=\"anonymous\"` plus CSP `style-src`/`font-src`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

@@ -39,19 +39,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<a class=\"skip\" href=\"#main\">Skip to content</a>",
-        "explanation": "Executes or declares `<a class=\"skip\" href=\"#main\">Skip to content</a>` as part of `Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)."
       },
       {
         "line": "<header><nav aria-label=\"Primary\"><a href=\"#main\">Courses</a></nav></header>",
-        "explanation": "Executes or declares `<header><nav aria-label=\"Primary\"><a href=\"#main\">Co` as part of `Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)."
       },
       {
         "line": "<main id=\"main\"><h1>Course Catalog</h1></main>",
-        "explanation": "Executes or declares `<main id=\"main\"><h1>Course Catalog</h1></main>` as part of `Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)."
       },
       {
         "line": "<footer><p>&copy; 2026 WebCraft Academy</p></footer>",
-        "explanation": "Executes or declares `<footer><p>&copy; 2026 WebCraft Academy</p></footer>` as part of `Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)."
       }
     ],
     "whenAndWhere": [
@@ -228,7 +228,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Landmark elements (`<header>`, `<nav>`, `<main>`, `<footer>`, `<aside>`, `<search>`) expose structural regions auto",
+        "Landmark elements (`<header>`, `<nav>`, `<main>`, `<footer>`, `<aside>`, `<search>`) expose structural regions automatically to assistive technology.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -277,27 +277,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<main>",
-        "explanation": "Executes or declares `<main>` as part of ``<article>` vs `<section>` vs `<aside>` vs `<div>``."
+        "explanation": "Declares or executes line 1 cleanly for `<article>` vs `<section>` vs `<aside>` vs `<div>`."
       },
       {
         "line": "<article>",
-        "explanation": "Executes or declares `<article>` as part of ``<article>` vs `<section>` vs `<aside>` vs `<div>``."
+        "explanation": "Declares or executes line 2 cleanly for `<article>` vs `<section>` vs `<aside>` vs `<div>`."
       },
       {
         "line": "<h2>CSS Specificity Explained</h2>",
-        "explanation": "Executes or declares `<h2>CSS Specificity Explained</h2>` as part of ``<article>` vs `<section>` vs `<aside>` vs `<div>``."
+        "explanation": "Declares or executes line 3 cleanly for `<article>` vs `<section>` vs `<aside>` vs `<div>`."
       },
       {
         "line": "<section><h3>Calculator Rules</h3><p>ID > Class > Type</p></section>",
-        "explanation": "Executes or declares `<section><h3>Calculator Rules</h3><p>ID > Class > Ty` as part of ``<article>` vs `<section>` vs `<aside>` vs `<div>``."
+        "explanation": "Declares or executes line 4 cleanly for `<article>` vs `<section>` vs `<aside>` vs `<div>`."
       },
       {
         "line": "</article>",
-        "explanation": "Executes or declares `</article>` as part of ``<article>` vs `<section>` vs `<aside>` vs `<div>``."
+        "explanation": "Declares or executes line 5 cleanly for `<article>` vs `<section>` vs `<aside>` vs `<div>`."
       },
       {
         "line": "<aside aria-label=\"Related\"><h3>Next Lesson</h3></aside>",
-        "explanation": "Executes or declares `<aside aria-label=\"Related\"><h3>Next Lesson</h3></as` as part of ``<article>` vs `<section>` vs `<aside>` vs `<div>``."
+        "explanation": "Declares or executes line 6 cleanly for `<article>` vs `<section>` vs `<aside>` vs `<div>`."
       }
     ],
     "whenAndWhere": [
@@ -475,7 +475,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<article>` represents self-contained syndicatable content (blog post, product card); `<section>` groups related th",
+        "`<article>` represents self-contained syndicatable content (blog post, product card); `<section>` groups related thematic content with a heading; `<aside>` holds tangential sidebar context; `<div>` serves purely for styling hooks.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -522,15 +522,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p>Module Progress: <progress value=\"7\" max=\"10\">70%</progress></p>",
-        "explanation": "Executes or declares `<p>Module Progress: <progress value=\"7\" max=\"10\">70%` as part of ``<figure>`, `<figcaption>`, `<address>`, `<progress>` & `<meter>``."
+        "explanation": "Declares or executes line 1 cleanly for `<figure>`, `<figcaption>`, `<address>`, `<progress>` & `<meter>`."
       },
       {
         "line": "<p>Quiz Mastery: <meter value=\"0.85\" low=\"0.4\" high=\"0.8\" optimum=\"1\">85%</meter></p>",
-        "explanation": "Executes or declares `<p>Quiz Mastery: <meter value=\"0.85\" low=\"0.4\" high=` as part of ``<figure>`, `<figcaption>`, `<address>`, `<progress>` & `<meter>``."
+        "explanation": "Declares or executes line 2 cleanly for `<figure>`, `<figcaption>`, `<address>`, `<progress>` & `<meter>`."
       },
       {
         "line": "<address>Author: <a href=\"mailto:faculty@example.edu\">faculty@example.edu</a></address>",
-        "explanation": "Executes or declares `<address>Author: <a href=\"mailto:faculty@example.edu` as part of ``<figure>`, `<figcaption>`, `<address>`, `<progress>` & `<meter>``."
+        "explanation": "Declares or executes line 3 cleanly for `<figure>`, `<figcaption>`, `<address>`, `<progress>` & `<meter>`."
       }
     ],
     "whenAndWhere": [
@@ -709,7 +709,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<figure>`/`<figcaption>` pair illustrations or code blocks with captions; `<address>` gives contact info; `<progre"
+        "`<figure>`/`<figcaption>` pair illustrations or code blocks with captions; `<address>` gives contact info; `<progress>` tracks completion while `<meter>` measures scalar ranges (like disk quota or mastery)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `<figure>`/`<figcaption>` pair illustrations or code blocks with captions; `<address>` gives contact info; `<progress>` tracks completion while `<meter>` measures scalar ranges (like disk quota or mastery). (Built-in widgets announce exact percentage values accessibly.)"
@@ -755,27 +755,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<details name=\"faq\" open>",
-        "explanation": "Executes or declares `<details name=\"faq\" open>` as part of `Native Interactive Widgets: `<details>` & `<summary>``."
+        "explanation": "Declares or executes line 1 cleanly for Native Interactive Widgets: `<details>` & `<summary>`."
       },
       {
         "line": "<summary>What does DOCTYPE do?</summary>",
-        "explanation": "Executes or declares `<summary>What does DOCTYPE do?</summary>` as part of `Native Interactive Widgets: `<details>` & `<summary>``."
+        "explanation": "Declares or executes line 2 cleanly for Native Interactive Widgets: `<details>` & `<summary>`."
       },
       {
         "line": "<p>Enables HTML5 standards mode.</p>",
-        "explanation": "Executes or declares `<p>Enables HTML5 standards mode.</p>` as part of `Native Interactive Widgets: `<details>` & `<summary>``."
+        "explanation": "Declares or executes line 3 cleanly for Native Interactive Widgets: `<details>` & `<summary>`."
       },
       {
         "line": "</details>",
-        "explanation": "Executes or declares `</details>` as part of `Native Interactive Widgets: `<details>` & `<summary>``."
+        "explanation": "Declares or executes line 4 cleanly for Native Interactive Widgets: `<details>` & `<summary>`."
       },
       {
         "line": "<details name=\"faq\">",
-        "explanation": "Executes or declares `<details name=\"faq\">` as part of `Native Interactive Widgets: `<details>` & `<summary>``."
+        "explanation": "Declares or executes line 5 cleanly for Native Interactive Widgets: `<details>` & `<summary>`."
       },
       {
         "line": "<summary>Why defer scripts?</summary>",
-        "explanation": "Executes or declares `<summary>Why defer scripts?</summary>` as part of `Native Interactive Widgets: `<details>` & `<summary>``."
+        "explanation": "Declares or executes line 6 cleanly for Native Interactive Widgets: `<details>` & `<summary>`."
       }
     ],
     "whenAndWhere": [
@@ -951,7 +951,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Native Interactive Widgets: `<details>` & `<summary>``?",
       "options": [
-        "`<details>` creates an accessible expandable disclosure panel toggled via `<summary>`; sharing a `name` attribute l",
+        "`<details>` creates an accessible expandable disclosure panel toggled via `<summary>`; sharing a `name` attribute links multiple `<details>` into a mutually exclusive accordion.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1000,15 +1000,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<button type=\"button\" popovertarget=\"help-pop\">Show Quick Hint</button>",
-        "explanation": "Executes or declares `<button type=\"button\" popovertarget=\"help-pop\">Show ` as part of `Native `<dialog>` Modals, `popover` & `<template>``."
+        "explanation": "Declares or executes line 1 cleanly for Native `<dialog>` Modals, `popover` & `<template>`."
       },
       {
         "line": "<div id=\"help-pop\" popover>Press Esc or click outside to close automatically.</div>",
-        "explanation": "Executes or declares `<div id=\"help-pop\" popover>Press Esc or click outsid` as part of `Native `<dialog>` Modals, `popover` & `<template>``."
+        "explanation": "Declares or executes line 2 cleanly for Native `<dialog>` Modals, `popover` & `<template>`."
       },
       {
         "line": "<template id=\"row-tpl\"><li>Item</li></template>",
-        "explanation": "Executes or declares `<template id=\"row-tpl\"><li>Item</li></template>` as part of `Native `<dialog>` Modals, `popover` & `<template>``."
+        "explanation": "Declares or executes line 3 cleanly for Native `<dialog>` Modals, `popover` & `<template>`."
       }
     ],
     "whenAndWhere": [
@@ -1185,7 +1185,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Native `<dialog>` Modals, `popover` & `<template>``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`dialog.showModal()` places the modal in the browser's top layer above every `z-index`, traps focus, marks backgrou",
+        "`dialog.showModal()` places the modal in the browser's top layer above every `z-index`, traps focus, marks background `inert`, and closes on `Esc`; `popover` builds auto-dismissing menus/tooltips declaratively.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1233,7 +1233,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<button type=\"button\" class=\"accessible-btn\">Submit Assignment</button>",
-        "explanation": "Executes or declares `<button type=\"button\" class=\"accessible-btn\">Submit ` as part of `WCAG 2.2 AA & The Four POUR Principles`."
+        "explanation": "Declares or executes line 1 cleanly for WCAG 2.2 AA & The Four POUR Principles."
       }
     ],
     "whenAndWhere": [
@@ -1409,7 +1409,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "WCAG organizes accessibility under four principles: Perceivable (alt text, 4.5:1 contrast), Operable (keyboard supp",
+        "WCAG organizes accessibility under four principles: Perceivable (alt text, 4.5:1 contrast), Operable (keyboard support, visible focus), Understandable (`lang`, clear errors), and Robust (valid HTML/ARIA).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1456,19 +1456,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<a class=\"skip\" href=\"#target\">Jump to result</a>",
-        "explanation": "Executes or declares `<a class=\"skip\" href=\"#target\">Jump to result</a>` as part of `Keyboard Navigation, Focus Management & `tabindex``."
+        "explanation": "Declares or executes line 1 cleanly for Keyboard Navigation, Focus Management & `tabindex`."
       },
       {
         "line": "<section id=\"target\" tabindex=\"-1\">",
-        "explanation": "Executes or declares `<section id=\"target\" tabindex=\"-1\">` as part of `Keyboard Navigation, Focus Management & `tabindex``."
+        "explanation": "Declares or executes line 2 cleanly for Keyboard Navigation, Focus Management & `tabindex`."
       },
       {
         "line": "<h2>Focused Target</h2>",
-        "explanation": "Executes or declares `<h2>Focused Target</h2>` as part of `Keyboard Navigation, Focus Management & `tabindex``."
+        "explanation": "Declares or executes line 3 cleanly for Keyboard Navigation, Focus Management & `tabindex`."
       },
       {
         "line": "</section>",
-        "explanation": "Executes or declares `</section>` as part of `Keyboard Navigation, Focus Management & `tabindex``."
+        "explanation": "Declares or executes line 4 cleanly for Keyboard Navigation, Focus Management & `tabindex`."
       }
     ],
     "whenAndWhere": [
@@ -1647,7 +1647,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Natural tab order matches DOM source order; `tabindex=\"0\"` inserts an element into tab flow, `tabindex=\"-1\"` permit"
+        "Natural tab order matches DOM source order; `tabindex=\"0\"` inserts an element into tab flow, `tabindex=\"-1\"` permits script focus (e.g."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Natural tab order matches DOM source order; `tabindex=\"0\"` inserts an element into tab flow, `tabindex=\"-1\"` permits script focus (e.g. skip-link targets), and positive `tabindex` should be avoided. (Visual CSS reordering (`order` or `flex-direction: row-reverse`) does not update keyboard navigation order.)"
@@ -1693,15 +1693,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<button type=\"button\" id=\"menuBtn\" aria-expanded=\"false\" aria-controls=\"nav-list\">Menu</button>",
-        "explanation": "Executes or declares `<button type=\"button\" id=\"menuBtn\" aria-expanded=\"fa` as part of `ARIA Fundamentals & First Rule of ARIA`."
+        "explanation": "Declares or executes line 1 cleanly for ARIA Fundamentals & First Rule of ARIA."
       },
       {
         "line": "<ul id=\"nav-list\" hidden><li><a href=\"#a\">Item A</a></li></ul>",
-        "explanation": "Executes or declares `<ul id=\"nav-list\" hidden><li><a href=\"#a\">Item A</a>` as part of `ARIA Fundamentals & First Rule of ARIA`."
+        "explanation": "Declares or executes line 2 cleanly for ARIA Fundamentals & First Rule of ARIA."
       },
       {
         "line": "<p id=\"live\" role=\"status\" aria-live=\"polite\"></p>",
-        "explanation": "Executes or declares `<p id=\"live\" role=\"status\" aria-live=\"polite\"></p>` as part of `ARIA Fundamentals & First Rule of ARIA`."
+        "explanation": "Declares or executes line 3 cleanly for ARIA Fundamentals & First Rule of ARIA."
       }
     ],
     "whenAndWhere": [
@@ -1877,7 +1877,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `ARIA Fundamentals & First Rule of ARIA`?",
       "options": [
-        "The First Rule of ARIA states: always prefer native HTML (`<button>`, `<details>`, `<dialog>`) before adding `role`",
+        "The First Rule of ARIA states: always prefer native HTML (`<button>`, `<details>`, `<dialog>`) before adding `role`, `aria-label`, `aria-expanded`, `aria-describedby`, or `aria-live`; wrong ARIA lies to screen readers.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1926,27 +1926,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<script type=\"application/ld+json\">",
-        "explanation": "Executes or declares `<script type=\"application/ld+json\">` as part of `HTML SEO, Open Graph & JSON-LD Structured Data`."
+        "explanation": "Declares or executes line 1 cleanly for HTML SEO, Open Graph & JSON-LD Structured Data."
       },
       {
         "line": "{",
-        "explanation": "Executes or declares `{` as part of `HTML SEO, Open Graph & JSON-LD Structured Data`."
+        "explanation": "Declares or executes line 2 cleanly for HTML SEO, Open Graph & JSON-LD Structured Data."
       },
       {
         "line": "\"@context\": \"https://schema.org\",",
-        "explanation": "Executes or declares `\"@context\": \"https://schema.org\",` as part of `HTML SEO, Open Graph & JSON-LD Structured Data`."
+        "explanation": "Declares or executes line 3 cleanly for HTML SEO, Open Graph & JSON-LD Structured Data."
       },
       {
         "line": "\"@type\": \"Course\",",
-        "explanation": "Executes or declares `\"@type\": \"Course\",` as part of `HTML SEO, Open Graph & JSON-LD Structured Data`."
+        "explanation": "Declares or executes line 4 cleanly for HTML SEO, Open Graph & JSON-LD Structured Data."
       },
       {
         "line": "\"name\": \"University Web Design\"",
-        "explanation": "Executes or declares `\"name\": \"University Web Design\"` as part of `HTML SEO, Open Graph & JSON-LD Structured Data`."
+        "explanation": "Declares or executes line 5 cleanly for HTML SEO, Open Graph & JSON-LD Structured Data."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `HTML SEO, Open Graph & JSON-LD Structured Data`."
+        "explanation": "Declares or executes line 6 cleanly for HTML SEO, Open Graph & JSON-LD Structured Data."
       }
     ],
     "whenAndWhere": [
@@ -2123,7 +2123,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `HTML SEO, Open Graph & JSON-LD Structured Data`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Structured data embeds `application/ld+json` schemas (`Article`, `Course`, `FAQPage`) paired with unique `<title>`,",
+        "Structured data embeds `application/ld+json` schemas (`Article`, `Course`, `FAQPage`) paired with unique `<title>`, `rel=\"canonical\"`, and `og:*` tags for rich search cards.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2171,23 +2171,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<main aria-labelledby=\"audit-title\">",
-        "explanation": "Executes or declares `<main aria-labelledby=\"audit-title\">` as part of `HTML Conformance & Accessibility Auditing Lab`."
+        "explanation": "Declares or executes line 1 cleanly for HTML Conformance & Accessibility Auditing Lab."
       },
       {
         "line": "<h1 id=\"audit-title\">Accessibility Ready Section</h1>",
-        "explanation": "Executes or declares `<h1 id=\"audit-title\">Accessibility Ready Section</h1` as part of `HTML Conformance & Accessibility Auditing Lab`."
+        "explanation": "Declares or executes line 2 cleanly for HTML Conformance & Accessibility Auditing Lab."
       },
       {
         "line": "<img src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='24'%3E%3Crect width='60' height='24' fill='%2315803d'/%3E%3C/svg%3E\" alt=\"Green pass status indicator\" width=\"60\" height=\"24\">",
-        "explanation": "Executes or declares `<img src=\"data:image/svg+xml,%3Csvg xmlns='http://ww` as part of `HTML Conformance & Accessibility Auditing Lab`."
+        "explanation": "Declares or executes line 3 cleanly for HTML Conformance & Accessibility Auditing Lab."
       },
       {
         "line": "<p><a href=\"#report\">Read accessibility audit summary</a></p>",
-        "explanation": "Executes or declares `<p><a href=\"#report\">Read accessibility audit summar` as part of `HTML Conformance & Accessibility Auditing Lab`."
+        "explanation": "Declares or executes line 4 cleanly for HTML Conformance & Accessibility Auditing Lab."
       },
       {
         "line": "</main>",
-        "explanation": "Executes or declares `</main>` as part of `HTML Conformance & Accessibility Auditing Lab`."
+        "explanation": "Declares or executes line 5 cleanly for HTML Conformance & Accessibility Auditing Lab."
       }
     ],
     "whenAndWhere": [
@@ -2365,7 +2365,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Verification combines W3C Nu HTML validation, Lighthouse/axe audits (which detect ~30–40% of issues), 400% browser ",
+        "Verification combines W3C Nu HTML validation, Lighthouse/axe audits (which detect ~30–40% of issues), 400% browser zoom checks, and real keyboard-only walkthroughs.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2412,23 +2412,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<div role=\"tablist\" aria-label=\"Code tabs\">",
-        "explanation": "Executes or declares `<div role=\"tablist\" aria-label=\"Code tabs\">` as part of `Accessible Interactive Widgets (Tabs & Status Live Regions)`."
+        "explanation": "Declares or executes line 1 cleanly for Accessible Interactive Widgets (Tabs & Status Live Regions)."
       },
       {
         "line": "<button role=\"tab\" aria-selected=\"true\" id=\"t1\">HTML</button>",
-        "explanation": "Executes or declares `<button role=\"tab\" aria-selected=\"true\" id=\"t1\">HTML` as part of `Accessible Interactive Widgets (Tabs & Status Live Regions)`."
+        "explanation": "Declares or executes line 2 cleanly for Accessible Interactive Widgets (Tabs & Status Live Regions)."
       },
       {
         "line": "<button role=\"tab\" aria-selected=\"false\" id=\"t2\">CSS</button>",
-        "explanation": "Executes or declares `<button role=\"tab\" aria-selected=\"false\" id=\"t2\">CSS` as part of `Accessible Interactive Widgets (Tabs & Status Live Regions)`."
+        "explanation": "Declares or executes line 3 cleanly for Accessible Interactive Widgets (Tabs & Status Live Regions)."
       },
       {
         "line": "</div>",
-        "explanation": "Executes or declares `</div>` as part of `Accessible Interactive Widgets (Tabs & Status Live Regions)`."
+        "explanation": "Declares or executes line 4 cleanly for Accessible Interactive Widgets (Tabs & Status Live Regions)."
       },
       {
         "line": "<p id=\"panel-msg\" role=\"status\">Showing HTML panel</p>",
-        "explanation": "Executes or declares `<p id=\"panel-msg\" role=\"status\">Showing HTML panel</` as part of `Accessible Interactive Widgets (Tabs & Status Live Regions)`."
+        "explanation": "Declares or executes line 5 cleanly for Accessible Interactive Widgets (Tabs & Status Live Regions)."
       }
     ],
     "whenAndWhere": [
@@ -2607,7 +2607,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Accessible widgets connect controls and panels via `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, and `role=\"stat"
+        "Accessible widgets connect controls and panels via `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, and `role=\"status\"` (`aria-live=\"polite\"`) for feedback."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Accessible widgets connect controls and panels via `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, and `role=\"status\"` (`aria-live=\"polite\"`) for feedback. (Visual highlighting of active tabs is invisible to screen readers without `aria-selected`.)"
@@ -2653,27 +2653,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Valid HTML5 Document with Explicit Close Tags -->",
-        "explanation": "Executes or declares `<!-- Valid HTML5 Document with Explicit Close Tags -` as part of `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`."
+        "explanation": "Declares or executes line 1 cleanly for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
       },
       {
         "line": "<!doctype html>",
-        "explanation": "Executes or declares `<!doctype html>` as part of `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`."
+        "explanation": "Declares or executes line 2 cleanly for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
       },
       {
         "line": "<html lang=\"en\">",
-        "explanation": "Executes or declares `<html lang=\"en\">` as part of `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`."
+        "explanation": "Declares or executes line 3 cleanly for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
       },
       {
         "line": "<head><meta charset=\"utf-8\"><title>Strict Check</title></head>",
-        "explanation": "Executes or declares `<head><meta charset=\"utf-8\"><title>Strict Check</tit` as part of `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`."
+        "explanation": "Declares or executes line 4 cleanly for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
       },
       {
         "line": "<body><main><p>Explicitly closed tags parse identically in every browser.</p></main></body>",
-        "explanation": "Executes or declares `<body><main><p>Explicitly closed tags parse identica` as part of `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`."
+        "explanation": "Declares or executes line 5 cleanly for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
       },
       {
         "line": "</html>",
-        "explanation": "Executes or declares `</html>` as part of `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`."
+        "explanation": "Declares or executes line 6 cleanly for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
       }
     ],
     "whenAndWhere": [
@@ -2849,7 +2849,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`?",
       "options": [
-        "XML requires a single root, quoted attributes, case-sensitive matching tags, and zero unclosed elements (rejecting ",
+        "XML requires a single root, quoted attributes, case-sensitive matching tags, and zero unclosed elements (rejecting malformed documents with fatal parse errors), whereas HTML5 applies standardized error recovery.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

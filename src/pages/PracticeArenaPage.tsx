@@ -154,18 +154,15 @@ export function PracticeArenaPage() {
                 <button
                   key={opt}
                   type="button"
-                  className="wc-btn"
+                  className="wc-btn wc-btn--wrap"
                   style={{
-                    justifyContent: "flex-start",
-                    textAlign: "left",
-                    height: "auto",
                     padding: "0.6rem 0.8rem",
                     borderColor: response === i ? "var(--accent-primary)" : undefined,
                     background: response === i ? "var(--accent-soft)" : undefined,
                   }}
                   onClick={() => setResponse(i)}
                 >
-                  {String.fromCharCode(65 + i)}. {opt}
+                  <span><strong>{String.fromCharCode(65 + i)}.</strong> <RichText text={opt} /></span>
                 </button>
               ))}
             </div>

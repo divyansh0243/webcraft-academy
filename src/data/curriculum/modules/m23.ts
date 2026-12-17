@@ -50,11 +50,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "import os from 'node:os';",
-        "explanation": "Executes or declares `import os from 'node:os';` as part of `Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)`."
+        "explanation": "Declares or executes line 1 cleanly for Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)."
       },
       {
         "line": "console.log('CPU count:', os.cpus().length, 'Platform:', os.platform());",
-        "explanation": "Executes or declares `console.log('CPU count:', os.cpus().length, 'Platfor` as part of `Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)`."
+        "explanation": "Declares or executes line 2 cleanly for Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)."
       }
     ],
     "whenAndWhere": [
@@ -231,7 +231,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Node is a JS server runtime—single-threaded for normal JS callbacks while offloading disk/network I/O to libuv and ",
+        "Node is a JS server runtime—single-threaded for normal JS callbacks while offloading disk/network I/O to libuv and OS facilities; CPU-heavy JS still blocks the loop unless moved to `worker_threads`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -290,23 +290,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "{",
-        "explanation": "Executes or declares `{` as part of `NPM, `package.json`, `package-lock.json` & Reproducible Builds`."
+        "explanation": "Declares or executes line 1 cleanly for NPM, `package.json`, `package-lock.json` & Reproducible Builds."
       },
       {
         "line": "\"name\": \"webcraft-api\",",
-        "explanation": "Executes or declares `\"name\": \"webcraft-api\",` as part of `NPM, `package.json`, `package-lock.json` & Reproducible Builds`."
+        "explanation": "Declares or executes line 2 cleanly for NPM, `package.json`, `package-lock.json` & Reproducible Builds."
       },
       {
         "line": "\"type\": \"module\",",
-        "explanation": "Executes or declares `\"type\": \"module\",` as part of `NPM, `package.json`, `package-lock.json` & Reproducible Builds`."
+        "explanation": "Declares or executes line 3 cleanly for NPM, `package.json`, `package-lock.json` & Reproducible Builds."
       },
       {
         "line": "\"scripts\": { \"start\": \"node src/server.mjs\", \"test\": \"node --test\" }",
-        "explanation": "Executes or declares `\"scripts\": { \"start\": \"node src/server.mjs\", \"test\":` as part of `NPM, `package.json`, `package-lock.json` & Reproducible Builds`."
+        "explanation": "Declares or executes line 4 cleanly for NPM, `package.json`, `package-lock.json` & Reproducible Builds."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `NPM, `package.json`, `package-lock.json` & Reproducible Builds`."
+        "explanation": "Declares or executes line 5 cleanly for NPM, `package.json`, `package-lock.json` & Reproducible Builds."
       }
     ],
     "whenAndWhere": [
@@ -484,7 +484,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`npm ci` installs exact reproducible trees from lockfiles cleanly in CI pipelines without altering versions or comm",
+        "`npm ci` installs exact reproducible trees from lockfiles cleanly in CI pipelines without altering versions or committing `node_modules`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -542,15 +542,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "import process from 'node:process';",
-        "explanation": "Executes or declares `import process from 'node:process';` as part of `ES Modules (`import`/`export`) vs CommonJS (`require`)`."
+        "explanation": "Declares or executes line 1 cleanly for ES Modules (`import`/`export`) vs CommonJS (`require`)."
       },
       {
         "line": "const port = Number(process.env.PORT ?? 3000);",
-        "explanation": "Executes or declares `const port = Number(process.env.PORT ?? 3000);` as part of `ES Modules (`import`/`export`) vs CommonJS (`require`)`."
+        "explanation": "Declares or executes line 2 cleanly for ES Modules (`import`/`export`) vs CommonJS (`require`)."
       },
       {
         "line": "console.log('Validated port:', port);",
-        "explanation": "Executes or declares `console.log('Validated port:', port);` as part of `ES Modules (`import`/`export`) vs CommonJS (`require`)`."
+        "explanation": "Declares or executes line 3 cleanly for ES Modules (`import`/`export`) vs CommonJS (`require`)."
       }
     ],
     "whenAndWhere": [
@@ -729,7 +729,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "ESM uses static asynchronous `import`/`export` syntax matching browser modules; CommonJS loads synchronously via `r"
+        "ESM uses static asynchronous `import`/`export` syntax matching browser modules; CommonJS loads synchronously via `require()`; use `node:` built-in prefixes cleanly."
       ],
       "correctIndex": 3,
       "explanation": "Correct: ESM uses static asynchronous `import`/`export` syntax matching browser modules; CommonJS loads synchronously via `require()`; use `node:` built-in prefixes cleanly. (Pick one consistent module mode per project to avoid interop headaches.)"
@@ -786,7 +786,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "import { readFile } from 'node:fs/promises';",
-        "explanation": "Executes or declares `import { readFile } from 'node:fs/promises';` as part of `Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention`."
+        "explanation": "Declares or executes line 1 cleanly for Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention."
       }
     ],
     "whenAndWhere": [
@@ -961,7 +961,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention`?",
       "options": [
-        "`path.join`/`path.resolve` construct portable paths; `new URL('./data.json', import.meta.url)` locates module-relat",
+        "`path.join`/`path.resolve` construct portable paths; `new URL('./data.json', import.meta.url)` locates module-relative files cleanly; never pass raw user strings straight into `readFile`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1021,15 +1021,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "import { EventEmitter } from 'node:events';",
-        "explanation": "Executes or declares `import { EventEmitter } from 'node:events';` as part of `Processes, `EventEmitter` & Graceful Shutdown`."
+        "explanation": "Declares or executes line 1 cleanly for Processes, `EventEmitter` & Graceful Shutdown."
       },
       {
         "line": "const bus = new EventEmitter();",
-        "explanation": "Executes or declares `const bus = new EventEmitter();` as part of `Processes, `EventEmitter` & Graceful Shutdown`."
+        "explanation": "Declares or executes line 2 cleanly for Processes, `EventEmitter` & Graceful Shutdown."
       },
       {
         "line": "bus.on('error', e => console.error(e.message));",
-        "explanation": "Executes or declares `bus.on('error', e => console.error(e.message));` as part of `Processes, `EventEmitter` & Graceful Shutdown`."
+        "explanation": "Declares or executes line 3 cleanly for Processes, `EventEmitter` & Graceful Shutdown."
       }
     ],
     "whenAndWhere": [
@@ -1206,7 +1206,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Processes, `EventEmitter` & Graceful Shutdown`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`bus.on` / `bus.once` / `bus.emit` invoke listeners synchronously; handle `'error'` events explicitly to prevent un",
+        "`bus.on` / `bus.once` / `bus.emit` invoke listeners synchronously; handle `'error'` events explicitly to prevent uncaught crashes; set `process.exitCode` cleanly rather than truncating I/O.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1265,7 +1265,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "import { pipeline } from 'node:stream/promises';",
-        "explanation": "Executes or declares `import { pipeline } from 'node:stream/promises';` as part of `Buffers, Streams, Backpressure & `pipeline()``."
+        "explanation": "Declares or executes line 1 cleanly for Buffers, Streams, Backpressure & `pipeline()`."
       }
     ],
     "whenAndWhere": [
@@ -1442,7 +1442,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`Buffer` wraps raw binary bytes; Readable/Writable/Transform streams chunk data; `stream/promises` `pipeline(src, t",
+        "`Buffer` wraps raw binary bytes; Readable/Writable/Transform streams chunk data; `stream/promises` `pipeline(src, tx, dst)` propagates errors cleanly and slows fast producers (`write() === false` -> `'drain'`).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1500,23 +1500,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "import { createServer } from 'node:http';",
-        "explanation": "Executes or declares `import { createServer } from 'node:http';` as part of `Native `node:http` Servers & Automated `node:test` Suites`."
+        "explanation": "Declares or executes line 1 cleanly for Native `node:http` Servers & Automated `node:test` Suites."
       },
       {
         "line": "export const buildServer = () => createServer((req, res) => {",
-        "explanation": "Executes or declares `export const buildServer = () => createServer((req, ` as part of `Native `node:http` Servers & Automated `node:test` Suites`."
+        "explanation": "Declares or executes line 2 cleanly for Native `node:http` Servers & Automated `node:test` Suites."
       },
       {
         "line": "res.writeHead(200, { 'Content-Type': 'application/json' });",
-        "explanation": "Executes or declares `res.writeHead(200, { 'Content-Type': 'application/js` as part of `Native `node:http` Servers & Automated `node:test` Suites`."
+        "explanation": "Declares or executes line 3 cleanly for Native `node:http` Servers & Automated `node:test` Suites."
       },
       {
         "line": "res.end(JSON.stringify({ ok: true }));",
-        "explanation": "Executes or declares `res.end(JSON.stringify({ ok: true }));` as part of `Native `node:http` Servers & Automated `node:test` Suites`."
+        "explanation": "Declares or executes line 4 cleanly for Native `node:http` Servers & Automated `node:test` Suites."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `Native `node:http` Servers & Automated `node:test` Suites`."
+        "explanation": "Declares or executes line 5 cleanly for Native `node:http` Servers & Automated `node:test` Suites."
       }
     ],
     "whenAndWhere": [
@@ -1695,7 +1695,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`createServer((req, res) => ...)` parses pathname/method, enforces request size caps, writes explicit status/header"
+        "`createServer((req, res) => ...)` parses pathname/method, enforces request size caps, writes explicit status/headers, and terminates responses cleanly—tested end-to-end with `node:test` + `assert/strict`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `createServer((req, res) => ...)` parses pathname/method, enforces request size caps, writes explicit status/headers, and terminates responses cleanly—tested end-to-end with `node:test` + `assert/strict`. (Always `return` immediately after sending responses so later fallback code doesn't write headers twice (`ERR_HTTP_HEADERS_SENT`).)"
@@ -1752,27 +1752,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "app.use(express.json({ limit: '8kb' }));",
-        "explanation": "Executes or declares `app.use(express.json({ limit: '8kb' }));` as part of `Express.js 5 Routing, Ordered Middleware & Error Boundaries`."
+        "explanation": "Declares or executes line 1 cleanly for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
       },
       {
         "line": "app.post('/api/courses', (req, res) => {",
-        "explanation": "Executes or declares `app.post('/api/courses', (req, res) => {` as part of `Express.js 5 Routing, Ordered Middleware & Error Boundaries`."
+        "explanation": "Declares or executes line 2 cleanly for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
       },
       {
         "line": "const name = req.body?.name;",
-        "explanation": "Executes or declares `const name = req.body?.name;` as part of `Express.js 5 Routing, Ordered Middleware & Error Boundaries`."
+        "explanation": "Declares or executes line 3 cleanly for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
       },
       {
         "line": "if (typeof name !== 'string' || !name.trim()) return res.status(400).json({ error: 'Invalid' });",
-        "explanation": "Executes or declares `if (typeof name !== 'string' || !name.trim()) return` as part of `Express.js 5 Routing, Ordered Middleware & Error Boundaries`."
+        "explanation": "Declares or executes line 4 cleanly for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
       },
       {
         "line": "return res.status(201).json({ name: name.trim() });",
-        "explanation": "Executes or declares `return res.status(201).json({ name: name.trim() });` as part of `Express.js 5 Routing, Ordered Middleware & Error Boundaries`."
+        "explanation": "Declares or executes line 5 cleanly for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `Express.js 5 Routing, Ordered Middleware & Error Boundaries`."
+        "explanation": "Declares or executes line 6 cleanly for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
       }
     ],
     "whenAndWhere": [
@@ -1948,7 +1948,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Express.js 5 Routing, Ordered Middleware & Error Boundaries`?",
       "options": [
-        "Middleware inspects/transforms `req`/`res` and invokes `next()`; Express 5 forwards rejected async handler promises",
+        "Middleware inspects/transforms `req`/`res` and invokes `next()`; Express 5 forwards rejected async handler promises automatically to `(err, req, res, next)` without hiding stack traces to clients.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -2008,19 +2008,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "GET /api/courses        -> 200 OK",
-        "explanation": "Executes or declares `GET /api/courses        -> 200 OK` as part of `REST Contracts, Pagination, HTTP Semantics & Status Codes`."
+        "explanation": "Declares or executes line 1 cleanly for REST Contracts, Pagination, HTTP Semantics & Status Codes."
       },
       {
         "line": "POST /api/courses       -> 201 Created + Location",
-        "explanation": "Executes or declares `POST /api/courses       -> 201 Created + Location` as part of `REST Contracts, Pagination, HTTP Semantics & Status Codes`."
+        "explanation": "Declares or executes line 2 cleanly for REST Contracts, Pagination, HTTP Semantics & Status Codes."
       },
       {
         "line": "PATCH /api/courses/17   -> 200 / 204",
-        "explanation": "Executes or declares `PATCH /api/courses/17   -> 200 / 204` as part of `REST Contracts, Pagination, HTTP Semantics & Status Codes`."
+        "explanation": "Declares or executes line 3 cleanly for REST Contracts, Pagination, HTTP Semantics & Status Codes."
       },
       {
         "line": "DELETE /api/courses/17  -> 204 No Content",
-        "explanation": "Executes or declares `DELETE /api/courses/17  -> 204 No Content` as part of `REST Contracts, Pagination, HTTP Semantics & Status Codes`."
+        "explanation": "Declares or executes line 4 cleanly for REST Contracts, Pagination, HTTP Semantics & Status Codes."
       }
     ],
     "whenAndWhere": [
@@ -2197,7 +2197,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `REST Contracts, Pagination, HTTP Semantics & Status Codes`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Use offset or cursor pagination (with unique tie-breakers and bounded `limit`), ETag/`If-Match` conditional checks ",
+        "Use offset or cursor pagination (with unique tie-breakers and bounded `limit`), ETag/`If-Match` conditional checks (412 Precondition Failed), and strict server ownership authorization on every object.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2256,7 +2256,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "SELECT c.name, a.title FROM course c JOIN assignment a ON a.course_id = c.id WHERE c.id = $1;",
-        "explanation": "Executes or declares `SELECT c.name, a.title FROM course c JOIN assignment` as part of `SQL, Relational Design (PostgreSQL), Constraints & Transactions`."
+        "explanation": "Declares or executes line 1 cleanly for SQL, Relational Design (PostgreSQL), Constraints & Transactions."
       }
     ],
     "whenAndWhere": [
@@ -2432,7 +2432,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Primary keys uniquely identify rows; foreign keys enforce referential integrity; ACID transactions group dependent ",
+        "Primary keys uniquely identify rows; foreign keys enforce referential integrity; ACID transactions group dependent mutations cleanly (`BEGIN`/`COMMIT`/`ROLLBACK`); `$1` bound parameters make SQL injection impossible.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2490,11 +2490,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// Firestore Repository Pattern:",
-        "explanation": "Documents `// Firestore Repository Pattern:` as part of `Document Databases (MongoDB & Cloud Firestore) & Repositories`."
+        "explanation": "Documents syntax step 1 for Document Databases (MongoDB & Cloud Firestore) & Repositories."
       },
       {
         "line": "// Keep user private state under users/{uid}/subcollection enforced by isOwner(uid)",
-        "explanation": "Documents `// Keep user private state under users/{uid}/subcollecti` as part of `Document Databases (MongoDB & Cloud Firestore) & Repositories`."
+        "explanation": "Documents syntax step 2 for Document Databases (MongoDB & Cloud Firestore) & Repositories."
       }
     ],
     "whenAndWhere": [
@@ -2672,7 +2672,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarati"
+        "Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarative security rules and compound indexes; avoid N+1 query loops and unbounded arrays."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarative security rules and compound indexes; avoid N+1 query loops and unbounded arrays. (Flexible schemas never mean skipping validation—enforce strict field allowlists (`hasOnly`) in rules/repositories.)"
@@ -2729,23 +2729,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "type Result = { ok: true; score: number } | { ok: false; error: string };",
-        "explanation": "Executes or declares `type Result = { ok: true; score: number } | { ok: fa` as part of `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`."
+        "explanation": "Declares or executes line 1 cleanly for TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)."
       },
       {
         "line": "function parse(raw: unknown): Result {",
-        "explanation": "Executes or declares `function parse(raw: unknown): Result {` as part of `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`."
+        "explanation": "Declares or executes line 2 cleanly for TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)."
       },
       {
         "line": "if (typeof raw !== 'number' || !Number.isFinite(raw)) return { ok: false, error: 'Bad' };",
-        "explanation": "Executes or declares `if (typeof raw !== 'number' || !Number.isFinite(raw)` as part of `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`."
+        "explanation": "Declares or executes line 3 cleanly for TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)."
       },
       {
         "line": "return { ok: true, score: raw };",
-        "explanation": "Executes or declares `return { ok: true, score: raw };` as part of `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`."
+        "explanation": "Declares or executes line 4 cleanly for TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`."
+        "explanation": "Declares or executes line 5 cleanly for TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)."
       }
     ],
     "whenAndWhere": [
@@ -2921,7 +2921,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)`?",
       "options": [
-        "Prefer `unknown` over `any` for untrusted JSON, narrowing via runtime checks cleanly into discriminated unions (`{ ",
+        "Prefer `unknown` over `any` for untrusted JSON, narrowing via runtime checks cleanly into discriminated unions (`{ ok: true; value } | { ok: false; error }`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -2981,11 +2981,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// React pattern:",
-        "explanation": "Documents `// React pattern:` as part of `React Component Architecture, State Immutability & Hooks (Ch 57.2)`."
+        "explanation": "Documents syntax step 1 for React Component Architecture, State Immutability & Hooks (Ch 57.2)."
       },
       {
         "line": "// setNotes(prev => prev.map(n => n.id === id ? { ...n, pinned: true } : n));",
-        "explanation": "Documents `// setNotes(prev => prev.map(n => n.id === id ? { ...n, ` as part of `React Component Architecture, State Immutability & Hooks (Ch 57.2)`."
+        "explanation": "Documents syntax step 2 for React Component Architecture, State Immutability & Hooks (Ch 57.2)."
       }
     ],
     "whenAndWhere": [
@@ -3161,7 +3161,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `React Component Architecture, State Immutability & Hooks (Ch 57.2)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Components update state immutably (`setItems(old => [...old, item])`) with stable database ID `key` props; reserve ",
+        "Components update state immutably (`setItems(old => [...old, item])`) with stable database ID `key` props; reserve `useEffect` strictly for external system sync with cleanup.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -3220,7 +3220,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// Verified JWT checks: signature + expected alg (reject none!) + exp + iss + aud",
-        "explanation": "Documents `// Verified JWT checks: signature + expected alg (reject` as part of `Application Architecture, Sessions, JWT & Authorization (Ch 58)`."
+        "explanation": "Documents syntax step 1 for Application Architecture, Sessions, JWT & Authorization (Ch 58)."
       }
     ],
     "whenAndWhere": [
@@ -3396,7 +3396,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Compare server Sessions (opaque `Secure; HttpOnly; SameSite` cookie, instant revocation + CSRF tokens), JWTs (signe",
+        "Compare server Sessions (opaque `Secure; HttpOnly; SameSite` cookie, instant revocation + CSRF tokens), JWTs (signed Base64URL claims—readable by anyone, never put secrets inside!), and OAuth 2.0 + OIDC (PKCE).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -3454,19 +3454,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "FROM node:22-bookworm-slim",
-        "explanation": "Executes or declares `FROM node:22-bookworm-slim` as part of `Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)`."
+        "explanation": "Declares or executes line 1 cleanly for Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)."
       },
       {
         "line": "WORKDIR /app",
-        "explanation": "Executes or declares `WORKDIR /app` as part of `Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)`."
+        "explanation": "Declares or executes line 2 cleanly for Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)."
       },
       {
         "line": "USER node",
-        "explanation": "Executes or declares `USER node` as part of `Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)`."
+        "explanation": "Declares or executes line 3 cleanly for Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)."
       },
       {
         "line": "CMD [\"node\", \"server.mjs\"]",
-        "explanation": "Executes or declares `CMD [\"node\", \"server.mjs\"]` as part of `Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)`."
+        "explanation": "Declares or executes line 4 cleanly for Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)."
       }
     ],
     "whenAndWhere": [
@@ -3645,7 +3645,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines ga"
+        "Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines gating `main`, liveness/readiness probes, and tested backup restores."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines gating `main`, liveness/readiness probes, and tested backup restores. (WebCraft Academy itself ships via GitHub Actions -> Vitest + `tsc` + Content Audit -> Firebase Hosting!)"

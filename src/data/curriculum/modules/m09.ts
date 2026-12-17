@@ -39,27 +39,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".box-demo {",
-        "explanation": "Executes or declares `.box-demo {` as part of `The Four Layers: Content, Padding, Border & Margin`."
+        "explanation": "Declares or executes line 1 cleanly for The Four Layers: Content, Padding, Border & Margin."
       },
       {
         "line": "width: 240px;",
-        "explanation": "Executes or declares `width: 240px;` as part of `The Four Layers: Content, Padding, Border & Margin`."
+        "explanation": "Declares or executes line 2 cleanly for The Four Layers: Content, Padding, Border & Margin."
       },
       {
         "line": "padding: 16px;",
-        "explanation": "Executes or declares `padding: 16px;` as part of `The Four Layers: Content, Padding, Border & Margin`."
+        "explanation": "Declares or executes line 3 cleanly for The Four Layers: Content, Padding, Border & Margin."
       },
       {
         "line": "border: 4px solid #2451e6;",
-        "explanation": "Executes or declares `border: 4px solid #2451e6;` as part of `The Four Layers: Content, Padding, Border & Margin`."
+        "explanation": "Declares or executes line 4 cleanly for The Four Layers: Content, Padding, Border & Margin."
       },
       {
         "line": "margin: 12px;",
-        "explanation": "Executes or declares `margin: 12px;` as part of `The Four Layers: Content, Padding, Border & Margin`."
+        "explanation": "Declares or executes line 5 cleanly for The Four Layers: Content, Padding, Border & Margin."
       },
       {
         "line": "background: #ebf0fe;",
-        "explanation": "Executes or declares `background: #ebf0fe;` as part of `The Four Layers: Content, Padding, Border & Margin`."
+        "explanation": "Declares or executes line 6 cleanly for The Four Layers: Content, Padding, Border & Margin."
       }
     ],
     "whenAndWhere": [
@@ -236,7 +236,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `The Four Layers: Content, Padding, Border & Margin`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "From inside out: Content (width/height), Padding (inner background spacing), Border (edge frame), and Margin (outer",
+        "From inside out: Content (width/height), Padding (inner background spacing), Border (edge frame), and Margin (outer transparent separation from neighbors).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -285,11 +285,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "*, *::before, *::after { box-sizing: border-box; }",
-        "explanation": "Executes or declares `*, *::before, *::after { box-sizing: border-box; }` as part of ``box-sizing: content-box` vs `border-box` & Dimension Math`."
+        "explanation": "Declares or executes line 1 cleanly for `box-sizing: content-box` vs `border-box` & Dimension Math."
       },
       {
         "line": ".panel { width: 300px; padding: 20px; border: 5px solid #0f766e; }",
-        "explanation": "Executes or declares `.panel { width: 300px; padding: 20px; border: 5px so` as part of ``box-sizing: content-box` vs `border-box` & Dimension Math`."
+        "explanation": "Declares or executes line 2 cleanly for `box-sizing: content-box` vs `border-box` & Dimension Math."
       }
     ],
     "whenAndWhere": [
@@ -466,7 +466,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Under default `content-box`, `width` sets content only (total rendered width = `width + padding-left/right + border",
+        "Under default `content-box`, `width` sets content only (total rendered width = `width + padding-left/right + border-left/right`); under `border-box`, `width` includes padding and border so content shrinks inward.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -514,11 +514,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".bfc-parent { display: flow-root; background: #f1f5f9; }",
-        "explanation": "Executes or declares `.bfc-parent { display: flow-root; background: #f1f5f` as part of `Margin Collapsing & Negative Margins`."
+        "explanation": "Declares or executes line 1 cleanly for Margin Collapsing & Negative Margins."
       },
       {
         "line": ".child-p { margin: 20px 0; background: #ebf0fe; padding: 8px; }",
-        "explanation": "Executes or declares `.child-p { margin: 20px 0; background: #ebf0fe; padd` as part of `Margin Collapsing & Negative Margins`."
+        "explanation": "Declares or executes line 2 cleanly for Margin Collapsing & Negative Margins."
       }
     ],
     "whenAndWhere": [
@@ -696,7 +696,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Adjacent vertical block margins collapse into the single larger margin; parent-child top/bottom margins can also co"
+        "Adjacent vertical block margins collapse into the single larger margin; parent-child top/bottom margins can also collapse unless separated by border, padding, or a Block Formatting Context (`display: flow-root`)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Adjacent vertical block margins collapse into the single larger margin; parent-child top/bottom margins can also collapse unless separated by border, padding, or a Block Formatting Context (`display: flow-root`). (Flex/Grid containers never collapse child margins—another reason modern layouts stay predictable.)"
@@ -743,27 +743,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".scroll-code {",
-        "explanation": "Executes or declares `.scroll-code {` as part of `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`."
+        "explanation": "Declares or executes line 1 cleanly for Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)."
       },
       {
         "line": "max-width: 100%;",
-        "explanation": "Executes or declares `max-width: 100%;` as part of `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`."
+        "explanation": "Declares or executes line 2 cleanly for Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)."
       },
       {
         "line": "max-height: 110px;",
-        "explanation": "Executes or declares `max-height: 110px;` as part of `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`."
+        "explanation": "Declares or executes line 3 cleanly for Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)."
       },
       {
         "line": "overflow: auto;",
-        "explanation": "Executes or declares `overflow: auto;` as part of `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`."
+        "explanation": "Declares or executes line 4 cleanly for Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)."
       },
       {
         "line": "padding: 10px;",
-        "explanation": "Executes or declares `padding: 10px;` as part of `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`."
+        "explanation": "Declares or executes line 5 cleanly for Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)."
       },
       {
         "line": "border: 1px solid #cbd5e1;",
-        "explanation": "Executes or declares `border: 1px solid #cbd5e1;` as part of `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`."
+        "explanation": "Declares or executes line 6 cleanly for Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)."
       }
     ],
     "whenAndWhere": [
@@ -939,7 +939,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`?",
       "options": [
-        "`min-width`/`max-width` bound elastic containers cleanly; `overflow` (`visible`, `hidden`, `clip`, `scroll`, `auto`",
+        "`min-width`/`max-width` bound elastic containers cleanly; `overflow` (`visible`, `hidden`, `clip`, `scroll`, `auto`) handles content exceeding box bounds.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -988,27 +988,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".chip {",
-        "explanation": "Executes or declares `.chip {` as part of `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`."
+        "explanation": "Declares or executes line 1 cleanly for Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)."
       },
       {
         "line": "width: fit-content;",
-        "explanation": "Executes or declares `width: fit-content;` as part of `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`."
+        "explanation": "Declares or executes line 2 cleanly for Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)."
       },
       {
         "line": "padding: 6px 14px;",
-        "explanation": "Executes or declares `padding: 6px 14px;` as part of `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`."
+        "explanation": "Declares or executes line 3 cleanly for Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)."
       },
       {
         "line": "background: #ebf0fe;",
-        "explanation": "Executes or declares `background: #ebf0fe;` as part of `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`."
+        "explanation": "Declares or executes line 4 cleanly for Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)."
       },
       {
         "line": "border: 1px solid #2451e6;",
-        "explanation": "Executes or declares `border: 1px solid #2451e6;` as part of `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`."
+        "explanation": "Declares or executes line 5 cleanly for Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)."
       },
       {
         "line": "border-radius: 999px;",
-        "explanation": "Executes or declares `border-radius: 999px;` as part of `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`."
+        "explanation": "Declares or executes line 6 cleanly for Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)."
       }
     ],
     "whenAndWhere": [
@@ -1185,7 +1185,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`min-content` takes the narrowest width without overflowing longest word, `max-content` avoids soft line breaks, an",
+        "`min-content` takes the narrowest width without overflowing longest word, `max-content` avoids soft line breaks, and `fit-content(cap)` grows up to available space or cap.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1233,27 +1233,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".video-box {",
-        "explanation": "Executes or declares `.video-box {` as part of ``outline`, `border-radius`, `box-shadow` & `aspect-ratio``."
+        "explanation": "Declares or executes line 1 cleanly for `outline`, `border-radius`, `box-shadow` & `aspect-ratio`."
       },
       {
         "line": "width: 240px;",
-        "explanation": "Executes or declares `width: 240px;` as part of ``outline`, `border-radius`, `box-shadow` & `aspect-ratio``."
+        "explanation": "Declares or executes line 2 cleanly for `outline`, `border-radius`, `box-shadow` & `aspect-ratio`."
       },
       {
         "line": "aspect-ratio: 16 / 9;",
-        "explanation": "Executes or declares `aspect-ratio: 16 / 9;` as part of ``outline`, `border-radius`, `box-shadow` & `aspect-ratio``."
+        "explanation": "Declares or executes line 3 cleanly for `outline`, `border-radius`, `box-shadow` & `aspect-ratio`."
       },
       {
         "line": "border-radius: 10px;",
-        "explanation": "Executes or declares `border-radius: 10px;` as part of ``outline`, `border-radius`, `box-shadow` & `aspect-ratio``."
+        "explanation": "Declares or executes line 4 cleanly for `outline`, `border-radius`, `box-shadow` & `aspect-ratio`."
       },
       {
         "line": "box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);",
-        "explanation": "Executes or declares `box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);` as part of ``outline`, `border-radius`, `box-shadow` & `aspect-ratio``."
+        "explanation": "Declares or executes line 5 cleanly for `outline`, `border-radius`, `box-shadow` & `aspect-ratio`."
       },
       {
         "line": "outline: 2px solid #2451e6;",
-        "explanation": "Executes or declares `outline: 2px solid #2451e6;` as part of ``outline`, `border-radius`, `box-shadow` & `aspect-ratio``."
+        "explanation": "Declares or executes line 6 cleanly for `outline`, `border-radius`, `box-shadow` & `aspect-ratio`."
       }
     ],
     "whenAndWhere": [
@@ -1431,7 +1431,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`outline` paints outside borders with zero layout impact; `border-radius` rounds corners; `box-shadow` layers offse",
+        "`outline` paints outside borders with zero layout impact; `border-radius` rounds corners; `box-shadow` layers offsets/blur/spread; `aspect-ratio: 16 / 9` preserves media ratios automatically.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1478,27 +1478,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".rtl-card {",
-        "explanation": "Executes or declares `.rtl-card {` as part of `Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)`."
+        "explanation": "Declares or executes line 1 cleanly for Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)."
       },
       {
         "line": "inline-size: min(100%, 340px);",
-        "explanation": "Executes or declares `inline-size: min(100%, 340px);` as part of `Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)`."
+        "explanation": "Declares or executes line 2 cleanly for Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)."
       },
       {
         "line": "padding-block: 12px;",
-        "explanation": "Executes or declares `padding-block: 12px;` as part of `Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)`."
+        "explanation": "Declares or executes line 3 cleanly for Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)."
       },
       {
         "line": "padding-inline: 16px;",
-        "explanation": "Executes or declares `padding-inline: 16px;` as part of `Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)`."
+        "explanation": "Declares or executes line 4 cleanly for Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)."
       },
       {
         "line": "border-inline-start: 4px solid #2451e6;",
-        "explanation": "Executes or declares `border-inline-start: 4px solid #2451e6;` as part of `Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)`."
+        "explanation": "Declares or executes line 5 cleanly for Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)."
       },
       {
         "line": "background: #f1f5f9;",
-        "explanation": "Executes or declares `background: #f1f5f9;` as part of `Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)`."
+        "explanation": "Declares or executes line 6 cleanly for Logical Properties (`margin-inline`, `padding-block`, `inset` · Ch 36)."
       }
     ],
     "whenAndWhere": [
@@ -1677,7 +1677,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Logical properties map to writing mode flow (`inline-start`/`inline-end`, `block-start`/`block-end`), replacing phy"
+        "Logical properties map to writing mode flow (`inline-start`/`inline-end`, `block-start`/`block-end`), replacing physical `margin-left` or `padding-top/bottom` via `margin-inline` and `padding-block`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Logical properties map to writing mode flow (`inline-start`/`inline-end`, `block-start`/`block-end`), replacing physical `margin-left` or `padding-top/bottom` via `margin-inline` and `padding-block`. (`margin-inline: auto` horizontally centers blocks cleanly while respecting `dir=\"rtl\"`.)"
@@ -1723,23 +1723,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".trbl {",
-        "explanation": "Executes or declares `.trbl {` as part of `Shorthand Box Side Clockwise Order (TRouBLe)`."
+        "explanation": "Declares or executes line 1 cleanly for Shorthand Box Side Clockwise Order (TRouBLe)."
       },
       {
         "line": "padding: 10px 20px 14px 8px;",
-        "explanation": "Executes or declares `padding: 10px 20px 14px 8px;` as part of `Shorthand Box Side Clockwise Order (TRouBLe)`."
+        "explanation": "Declares or executes line 2 cleanly for Shorthand Box Side Clockwise Order (TRouBLe)."
       },
       {
         "line": "margin-block: 12px;",
-        "explanation": "Executes or declares `margin-block: 12px;` as part of `Shorthand Box Side Clockwise Order (TRouBLe)`."
+        "explanation": "Declares or executes line 3 cleanly for Shorthand Box Side Clockwise Order (TRouBLe)."
       },
       {
         "line": "border: 1px solid #94a3b8;",
-        "explanation": "Executes or declares `border: 1px solid #94a3b8;` as part of `Shorthand Box Side Clockwise Order (TRouBLe)`."
+        "explanation": "Declares or executes line 4 cleanly for Shorthand Box Side Clockwise Order (TRouBLe)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Shorthand Box Side Clockwise Order (TRouBLe)`."
+        "explanation": "Declares or executes line 5 cleanly for Shorthand Box Side Clockwise Order (TRouBLe)."
       }
     ],
     "whenAndWhere": [
@@ -1915,7 +1915,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Shorthand Box Side Clockwise Order (TRouBLe)`?",
       "options": [
-        "`margin: A B C D` maps to Top, Right, Bottom, Left ('TRouBLe'); 2 values map vertical then horizontal (`margin: 12p",
+        "`margin: A B C D` maps to Top, Right, Bottom, Left ('TRouBLe'); 2 values map vertical then horizontal (`margin: 12px 24px`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1964,11 +1964,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".island { display: flow-root; padding: 12px; border: 1px solid #cbd5e1; }",
-        "explanation": "Executes or declares `.island { display: flow-root; padding: 12px; border:` as part of `Block Formatting Contexts & Overflow Containment`."
+        "explanation": "Declares or executes line 1 cleanly for Block Formatting Contexts & Overflow Containment."
       },
       {
         "line": ".thumb { float: left; width: 48px; height: 48px; background: #2451e6; margin-inline-end: 12px; }",
-        "explanation": "Executes or declares `.thumb { float: left; width: 48px; height: 48px; bac` as part of `Block Formatting Contexts & Overflow Containment`."
+        "explanation": "Declares or executes line 2 cleanly for Block Formatting Contexts & Overflow Containment."
       }
     ],
     "whenAndWhere": [
@@ -2144,7 +2144,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Block Formatting Contexts & Overflow Containment`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "A BFC (`display: flow-root`, `overflow: auto/hidden`, flex/grid items) contains floated children's height and preve",
+        "A BFC (`display: flow-root`, `overflow: auto/hidden`, flex/grid items) contains floated children's height and prevents outer margin collapse.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2192,27 +2192,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".exam-box {",
-        "explanation": "Executes or declares `.exam-box {` as part of `Box Dimension Numerical Practice & Debugging`."
+        "explanation": "Declares or executes line 1 cleanly for Box Dimension Numerical Practice & Debugging."
       },
       {
         "line": "box-sizing: content-box;",
-        "explanation": "Executes or declares `box-sizing: content-box;` as part of `Box Dimension Numerical Practice & Debugging`."
+        "explanation": "Declares or executes line 2 cleanly for Box Dimension Numerical Practice & Debugging."
       },
       {
         "line": "width: 200px;",
-        "explanation": "Executes or declares `width: 200px;` as part of `Box Dimension Numerical Practice & Debugging`."
+        "explanation": "Declares or executes line 3 cleanly for Box Dimension Numerical Practice & Debugging."
       },
       {
         "line": "padding: 15px;",
-        "explanation": "Executes or declares `padding: 15px;` as part of `Box Dimension Numerical Practice & Debugging`."
+        "explanation": "Declares or executes line 4 cleanly for Box Dimension Numerical Practice & Debugging."
       },
       {
         "line": "border: 5px solid #2451e6;",
-        "explanation": "Executes or declares `border: 5px solid #2451e6;` as part of `Box Dimension Numerical Practice & Debugging`."
+        "explanation": "Declares or executes line 5 cleanly for Box Dimension Numerical Practice & Debugging."
       },
       {
         "line": "margin: 10px;",
-        "explanation": "Executes or declares `margin: 10px;` as part of `Box Dimension Numerical Practice & Debugging`."
+        "explanation": "Declares or executes line 6 cleanly for Box Dimension Numerical Practice & Debugging."
       }
     ],
     "whenAndWhere": [
@@ -2390,7 +2390,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Total horizontal layout footprint equals `width + padding-x + border-x` (when `content-box`) plus `margin-x`; `bord",
+        "Total horizontal layout footprint equals `width + padding-x + border-x` (when `content-box`) plus `margin-x`; `border-box` keeps the border-box total equal to declared `width`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

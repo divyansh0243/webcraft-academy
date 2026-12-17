@@ -317,7 +317,7 @@ export function LessonWorkspacePage() {
                   }}
                 >
                   <span style={{ color: done ? "var(--status-success)" : "var(--text-muted)" }}>{done ? "✓" : `${ml.order}.`}</span>
-                  <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{ml.title}</span>
+                  <span><RichText text={ml.title} /></span>
                 </Link>
               );
             })}
@@ -503,11 +503,8 @@ export function LessonWorkspacePage() {
                   <button
                     key={opt}
                     type="button"
-                    className="wc-btn"
+                    className="wc-btn wc-btn--wrap"
                     style={{
-                      justifyContent: "flex-start",
-                      textAlign: "left",
-                      height: "auto",
                       padding: "0.55rem 0.75rem",
                       borderColor: mcqChoice !== null && isRight ? "var(--status-success)" : chosen ? "var(--accent-primary)" : undefined,
                       background: mcqChoice !== null && isRight ? "var(--status-success-bg)" : undefined,

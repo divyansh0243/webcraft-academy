@@ -38,11 +38,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".t-card { display: inline-block; padding: 12px 18px; background: #2451e6; color: #fff; border-radius: 8px; transition: transform 160ms ease; }",
-        "explanation": "Executes or declares `.t-card { display: inline-block; padding: 12px 18px;` as part of `2D Transforms (`translate`, `rotate`, `scale`, `skew`) & Origin`."
+        "explanation": "Declares or executes line 1 cleanly for 2D Transforms (`translate`, `rotate`, `scale`, `skew`) & Origin."
       },
       {
         "line": ".t-card:hover { transform: translateY(-4px) scale(1.03); }",
-        "explanation": "Executes or declares `.t-card:hover { transform: translateY(-4px) scale(1.` as part of `2D Transforms (`translate`, `rotate`, `scale`, `skew`) & Origin`."
+        "explanation": "Declares or executes line 2 cleanly for 2D Transforms (`translate`, `rotate`, `scale`, `skew`) & Origin."
       }
     ],
     "whenAndWhere": [
@@ -218,7 +218,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `2D Transforms (`translate`, `rotate`, `scale`, `skew`) & Origin`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`transform` (`translate()`, `rotate()`, `scale()`, `skew()`) and modern individual transform properties (`translate",
+        "`transform` (`translate()`, `rotate()`, `scale()`, `skew()`) and modern individual transform properties (`translate`, `rotate`, `scale`) transform pixels relative to `transform-origin` (default `50% 50%`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -265,11 +265,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".stage { perspective: 600px; }",
-        "explanation": "Executes or declares `.stage { perspective: 600px; }` as part of `3D Transforms & `perspective``."
+        "explanation": "Declares or executes line 1 cleanly for 3D Transforms & `perspective`."
       },
       {
         "line": ".flip-tile { width: 140px; padding: 14px; background: #0f766e; color: #fff; border-radius: 8px; transform: rotateY(18deg); }",
-        "explanation": "Executes or declares `.flip-tile { width: 140px; padding: 14px; background` as part of `3D Transforms & `perspective``."
+        "explanation": "Declares or executes line 2 cleanly for 3D Transforms & `perspective`."
       }
     ],
     "whenAndWhere": [
@@ -446,7 +446,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "3D transforms operate along X/Y/Z axes inside a `perspective` container, paired with `transform-style: preserve-3d`",
+        "3D transforms operate along X/Y/Z axes inside a `perspective` container, paired with `transform-style: preserve-3d` and `backface-visibility: hidden` for flip cards.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -492,11 +492,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".ease-btn { background: #2451e6; color: #fff; border: 0; padding: 10px 18px; border-radius: 6px; transition: background-color 180ms cubic-bezier(0.2, 0.8, 0.2, 1), transform 180ms ease-out; }",
-        "explanation": "Executes or declares `.ease-btn { background: #2451e6; color: #fff; border` as part of `CSS Transitions, Duration, Delay & Timing Functions`."
+        "explanation": "Declares or executes line 1 cleanly for CSS Transitions, Duration, Delay & Timing Functions."
       },
       {
         "line": ".ease-btn:hover { background: #1c41bf; transform: translateY(-2px); }",
-        "explanation": "Executes or declares `.ease-btn:hover { background: #1c41bf; transform: tr` as part of `CSS Transitions, Duration, Delay & Timing Functions`."
+        "explanation": "Declares or executes line 2 cleanly for CSS Transitions, Duration, Delay & Timing Functions."
       }
     ],
     "whenAndWhere": [
@@ -674,7 +674,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`transition: property duration timing-function delay` smooths state transitions using `ease`, `ease-out` (snappy en"
+        "`transition: property duration timing-function delay` smooths state transitions using `ease`, `ease-out` (snappy entries), or custom `cubic-bezier(x1,y1,x2,y2)` curves."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `transition: property duration timing-function delay` smooths state transitions using `ease`, `ease-out` (snappy entries), or custom `cubic-bezier(x1,y1,x2,y2)` curves. (Never write `transition: all` lazily—name specific properties (`transform, background-color`) to avoid animating layout accidentally.)"
@@ -720,11 +720,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".fade-box { opacity: 1; transition: opacity 250ms ease; background: #ebf0fe; padding: 12px; border-radius: 6px; }",
-        "explanation": "Executes or declares `.fade-box { opacity: 1; transition: opacity 250ms ea` as part of `Transitioning from `display: none` (`@starting-style`)`."
+        "explanation": "Declares or executes line 1 cleanly for Transitioning from `display: none` (`@starting-style`)."
       },
       {
         "line": "@starting-style { .fade-box { opacity: 0; } }",
-        "explanation": "Executes or declares `@starting-style { .fade-box { opacity: 0; } }` as part of `Transitioning from `display: none` (`@starting-style`)`."
+        "explanation": "Declares or executes line 2 cleanly for Transitioning from `display: none` (`@starting-style`)."
       }
     ],
     "whenAndWhere": [
@@ -899,7 +899,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Transitioning from `display: none` (`@starting-style`)`?",
       "options": [
-        "`@starting-style` declares initial before-open styles while `transition-behavior: allow-discrete` interpolates disc",
+        "`@starting-style` declares initial before-open styles while `transition-behavior: allow-discrete` interpolates discrete properties cleanly on `<dialog>` and `[popover]`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -947,11 +947,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@keyframes pulse-bar { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }",
-        "explanation": "Executes or declares `@keyframes pulse-bar { 0%, 100% { opacity: 0.45; } 5` as part of ``@keyframes` Animations & Timeline Controls`."
+        "explanation": "Declares or executes line 1 cleanly for `@keyframes` Animations & Timeline Controls."
       },
       {
         "line": ".skeleton { height: 22px; width: 220px; border-radius: 6px; background: #cbd5e1; animation: pulse-bar 1.6s ease-in-out infinite; }",
-        "explanation": "Executes or declares `.skeleton { height: 22px; width: 220px; border-radiu` as part of ``@keyframes` Animations & Timeline Controls`."
+        "explanation": "Declares or executes line 2 cleanly for `@keyframes` Animations & Timeline Controls."
       }
     ],
     "whenAndWhere": [
@@ -1127,7 +1127,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``@keyframes` Animations & Timeline Controls`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`@keyframes name { from {} to {} }` pairs with `animation: name duration timing delay iteration direction fill-mode",
+        "`@keyframes name { from {} to {} }` pairs with `animation: name duration timing delay iteration direction fill-mode` (`forwards` preserves final state, `alternate` ping-pongs smoothly).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1175,11 +1175,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@keyframes slideIn { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: translateX(0); } }",
-        "explanation": "Executes or declares `@keyframes slideIn { from { opacity: 0; transform: t` as part of `Animation Direction, Fill Mode & Iteration States`."
+        "explanation": "Declares or executes line 1 cleanly for Animation Direction, Fill Mode & Iteration States."
       },
       {
         "line": ".reveal { animation: slideIn 250ms ease-out 100ms both; padding: 10px; background: #ebf0fe; }",
-        "explanation": "Executes or declares `.reveal { animation: slideIn 250ms ease-out 100ms bo` as part of `Animation Direction, Fill Mode & Iteration States`."
+        "explanation": "Declares or executes line 2 cleanly for Animation Direction, Fill Mode & Iteration States."
       }
     ],
     "whenAndWhere": [
@@ -1356,7 +1356,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`forwards` retains the `100%` keyframe after completion; `backwards` applies `0%` during `animation-delay`; `animat",
+        "`forwards` retains the `100%` keyframe after completion; `backwards` applies `0%` during `animation-delay`; `animation-direction: alternate` reverses cleanly on odd cycles.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1402,11 +1402,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }",
-        "explanation": "Executes or declares `@keyframes growBar { from { transform: scaleX(0); } ` as part of `Scroll-Driven Animations & View Transitions`."
+        "explanation": "Declares or executes line 1 cleanly for Scroll-Driven Animations & View Transitions."
       },
       {
         "line": ".prog-bar { height: 6px; background: #2451e6; transform-origin: left; transform: scaleX(0.65); }",
-        "explanation": "Executes or declares `.prog-bar { height: 6px; background: #2451e6; transf` as part of `Scroll-Driven Animations & View Transitions`."
+        "explanation": "Declares or executes line 2 cleanly for Scroll-Driven Animations & View Transitions."
       }
     ],
     "whenAndWhere": [
@@ -1584,7 +1584,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`animation-timeline: scroll()` drives keyframes proportionally by scroll progress; `view-transition-name` connects "
+        "`animation-timeline: scroll()` drives keyframes proportionally by scroll progress; `view-transition-name` connects shared elements across DOM transitions."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `animation-timeline: scroll()` drives keyframes proportionally by scroll progress; `view-transition-name` connects shared elements across DOM transitions. (Off-main-thread compositor timelines eliminate janky scroll-listener stuttering.)"
@@ -1629,27 +1629,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@media (prefers-reduced-motion: reduce) {",
-        "explanation": "Executes or declares `@media (prefers-reduced-motion: reduce) {` as part of `Reduced Motion Accessibility (`prefers-reduced-motion`)`."
+        "explanation": "Declares or executes line 1 cleanly for Reduced Motion Accessibility (`prefers-reduced-motion`)."
       },
       {
         "line": "*, *::before, *::after {",
-        "explanation": "Executes or declares `*, *::before, *::after {` as part of `Reduced Motion Accessibility (`prefers-reduced-motion`)`."
+        "explanation": "Declares or executes line 2 cleanly for Reduced Motion Accessibility (`prefers-reduced-motion`)."
       },
       {
         "line": "animation-duration: 0.01ms !important;",
-        "explanation": "Executes or declares `animation-duration: 0.01ms !important;` as part of `Reduced Motion Accessibility (`prefers-reduced-motion`)`."
+        "explanation": "Declares or executes line 3 cleanly for Reduced Motion Accessibility (`prefers-reduced-motion`)."
       },
       {
         "line": "transition-duration: 0.01ms !important;",
-        "explanation": "Executes or declares `transition-duration: 0.01ms !important;` as part of `Reduced Motion Accessibility (`prefers-reduced-motion`)`."
+        "explanation": "Declares or executes line 4 cleanly for Reduced Motion Accessibility (`prefers-reduced-motion`)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Reduced Motion Accessibility (`prefers-reduced-motion`)`."
+        "explanation": "Declares or executes line 5 cleanly for Reduced Motion Accessibility (`prefers-reduced-motion`)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Reduced Motion Accessibility (`prefers-reduced-motion`)`."
+        "explanation": "Declares or executes line 6 cleanly for Reduced Motion Accessibility (`prefers-reduced-motion`)."
       }
     ],
     "whenAndWhere": [
@@ -1825,7 +1825,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Reduced Motion Accessibility (`prefers-reduced-motion`)`?",
       "options": [
-        "Wrap decorative motion inside `@media (prefers-reduced-motion: no-preference)` or neutralize durations inside `@med",
+        "Wrap decorative motion inside `@media (prefers-reduced-motion: no-preference)` or neutralize durations inside `@media (prefers-reduced-motion: reduce)`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1873,27 +1873,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".gpu-tile {",
-        "explanation": "Executes or declares `.gpu-tile {` as part of `Compositor Performance & Avoiding `will-change` Bloat`."
+        "explanation": "Declares or executes line 1 cleanly for Compositor Performance & Avoiding `will-change` Bloat."
       },
       {
         "line": "padding: 12px;",
-        "explanation": "Executes or declares `padding: 12px;` as part of `Compositor Performance & Avoiding `will-change` Bloat`."
+        "explanation": "Declares or executes line 2 cleanly for Compositor Performance & Avoiding `will-change` Bloat."
       },
       {
         "line": "background: #2451e6;",
-        "explanation": "Executes or declares `background: #2451e6;` as part of `Compositor Performance & Avoiding `will-change` Bloat`."
+        "explanation": "Declares or executes line 3 cleanly for Compositor Performance & Avoiding `will-change` Bloat."
       },
       {
         "line": "color: #fff;",
-        "explanation": "Executes or declares `color: #fff;` as part of `Compositor Performance & Avoiding `will-change` Bloat`."
+        "explanation": "Declares or executes line 4 cleanly for Compositor Performance & Avoiding `will-change` Bloat."
       },
       {
         "line": "border-radius: 8px;",
-        "explanation": "Executes or declares `border-radius: 8px;` as part of `Compositor Performance & Avoiding `will-change` Bloat`."
+        "explanation": "Declares or executes line 5 cleanly for Compositor Performance & Avoiding `will-change` Bloat."
       },
       {
         "line": "transition: transform 150ms ease, opacity 150ms ease;",
-        "explanation": "Executes or declares `transition: transform 150ms ease, opacity 150ms ease` as part of `Compositor Performance & Avoiding `will-change` Bloat`."
+        "explanation": "Declares or executes line 6 cleanly for Compositor Performance & Avoiding `will-change` Bloat."
       }
     ],
     "whenAndWhere": [
@@ -2070,7 +2070,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Compositor Performance & Avoiding `will-change` Bloat`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Animating `transform` and `opacity` avoids Layout and Paint steps; `will-change` promotes compositor layers tempora",
+        "Animating `transform` and `opacity` avoids Layout and Paint steps; `will-change` promotes compositor layers temporarily—excessive `will-change` exhausts GPU RAM.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],

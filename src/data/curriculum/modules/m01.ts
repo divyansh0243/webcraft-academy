@@ -41,27 +41,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Static landing file: index.html -->",
-        "explanation": "Executes or declares `<!-- Static landing file: index.html -->` as part of `Websites vs Webpages & Static vs Dynamic Sites`."
+        "explanation": "Declares or executes line 1 cleanly for Websites vs Webpages & Static vs Dynamic Sites."
       },
       {
         "line": "<!doctype html>",
-        "explanation": "Executes or declares `<!doctype html>` as part of `Websites vs Webpages & Static vs Dynamic Sites`."
+        "explanation": "Declares or executes line 2 cleanly for Websites vs Webpages & Static vs Dynamic Sites."
       },
       {
         "line": "<html lang=\"en\">",
-        "explanation": "Executes or declares `<html lang=\"en\">` as part of `Websites vs Webpages & Static vs Dynamic Sites`."
+        "explanation": "Declares or executes line 3 cleanly for Websites vs Webpages & Static vs Dynamic Sites."
       },
       {
         "line": "<head><meta charset=\"utf-8\"><title>Course Hub</title></head>",
-        "explanation": "Executes or declares `<head><meta charset=\"utf-8\"><title>Course Hub</title` as part of `Websites vs Webpages & Static vs Dynamic Sites`."
+        "explanation": "Declares or executes line 4 cleanly for Websites vs Webpages & Static vs Dynamic Sites."
       },
       {
         "line": "<body><h1>Static Page</h1><p>Served directly from disk or CDN.</p></body>",
-        "explanation": "Executes or declares `<body><h1>Static Page</h1><p>Served directly from di` as part of `Websites vs Webpages & Static vs Dynamic Sites`."
+        "explanation": "Declares or executes line 5 cleanly for Websites vs Webpages & Static vs Dynamic Sites."
       },
       {
         "line": "</html>",
-        "explanation": "Executes or declares `</html>` as part of `Websites vs Webpages & Static vs Dynamic Sites`."
+        "explanation": "Declares or executes line 6 cleanly for Websites vs Webpages & Static vs Dynamic Sites."
       }
     ],
     "whenAndWhere": [
@@ -238,7 +238,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Websites vs Webpages & Static vs Dynamic Sites`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "A webpage is a single HTML document served over HTTP(S), whereas a website is a structured collection of linked web",
+        "A webpage is a single HTML document served over HTTP(S), whereas a website is a structured collection of linked webpages sharing an origin; static sites deliver fixed files as stored, while dynamic sites generate personalized responses per request.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -287,27 +287,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Client submits form request to Server endpoint -->",
-        "explanation": "Executes or declares `<!-- Client submits form request to Server endpoint ` as part of `Frontend, Backend & Client-Server Architecture`."
+        "explanation": "Declares or executes line 1 cleanly for Frontend, Backend & Client-Server Architecture."
       },
       {
         "line": "<form action=\"/api/submit\" method=\"POST\">",
-        "explanation": "Executes or declares `<form action=\"/api/submit\" method=\"POST\">` as part of `Frontend, Backend & Client-Server Architecture`."
+        "explanation": "Declares or executes line 2 cleanly for Frontend, Backend & Client-Server Architecture."
       },
       {
         "line": "<label for=\"course\">Course Code</label>",
-        "explanation": "Executes or declares `<label for=\"course\">Course Code</label>` as part of `Frontend, Backend & Client-Server Architecture`."
+        "explanation": "Declares or executes line 3 cleanly for Frontend, Backend & Client-Server Architecture."
       },
       {
         "line": "<input id=\"course\" name=\"course\" value=\"CSE106\" required>",
-        "explanation": "Executes or declares `<input id=\"course\" name=\"course\" value=\"CSE106\" requ` as part of `Frontend, Backend & Client-Server Architecture`."
+        "explanation": "Declares or executes line 4 cleanly for Frontend, Backend & Client-Server Architecture."
       },
       {
         "line": "<button type=\"submit\">Enroll</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Enroll</button>` as part of `Frontend, Backend & Client-Server Architecture`."
+        "explanation": "Declares or executes line 5 cleanly for Frontend, Backend & Client-Server Architecture."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Frontend, Backend & Client-Server Architecture`."
+        "explanation": "Declares or executes line 6 cleanly for Frontend, Backend & Client-Server Architecture."
       }
     ],
     "whenAndWhere": [
@@ -485,7 +485,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Client-server architecture divides responsibilities across a network boundary: the frontend (client) renders UI and",
+        "Client-server architecture divides responsibilities across a network boundary: the frontend (client) renders UI and handles interaction, while the backend (server) enforces business invariants, authentication, and persistence.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -533,11 +533,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const u = new URL(\"https://www.example.com:443/blog/post.html?id=7&lang=en#comments\");",
-        "explanation": "Executes or declares `const u = new URL(\"https://www.example.com:443/blog/` as part of `Anatomy of a URL (6 Parts & Encoding)`."
+        "explanation": "Declares or executes line 1 cleanly for Anatomy of a URL (6 Parts & Encoding)."
       },
       {
         "line": "console.log(u.protocol, u.hostname, u.port, u.pathname, u.search, u.hash);",
-        "explanation": "Executes or declares `console.log(u.protocol, u.hostname, u.port, u.pathna` as part of `Anatomy of a URL (6 Parts & Encoding)`."
+        "explanation": "Declares or executes line 2 cleanly for Anatomy of a URL (6 Parts & Encoding)."
       }
     ],
     "whenAndWhere": [
@@ -715,7 +715,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "A URL (`scheme://host:port/path?query#fragment`) identifies a resource location; the scheme, host, port, path, and "
+        "A URL (`scheme://host:port/path?query#fragment`) identifies a resource location; the scheme, host, port, path, and query travel over the network, while `#fragment` remains inside the browser."
       ],
       "correctIndex": 3,
       "explanation": "Correct: A URL (`scheme://host:port/path?query#fragment`) identifies a resource location; the scheme, host, port, path, and query travel over the network, while `#fragment` remains inside the browser. (Parsing URL parts accurately prevents broken relative assets, open redirects, and percent-encoding bugs.)"
@@ -763,15 +763,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "$ dig +short example.com A",
-        "explanation": "Executes or declares `$ dig +short example.com A` as part of `Domain Names, DNS, IP Addresses & Ports`."
+        "explanation": "Declares or executes line 1 cleanly for Domain Names, DNS, IP Addresses & Ports."
       },
       {
         "line": "203.0.113.10",
-        "explanation": "Executes or declares `203.0.113.10` as part of `Domain Names, DNS, IP Addresses & Ports`."
+        "explanation": "Declares or executes line 2 cleanly for Domain Names, DNS, IP Addresses & Ports."
       },
       {
         "line": "$ python3 -m http.server 8000 --bind 127.0.0.1",
-        "explanation": "Executes or declares `$ python3 -m http.server 8000 --bind 127.0.0.1` as part of `Domain Names, DNS, IP Addresses & Ports`."
+        "explanation": "Declares or executes line 3 cleanly for Domain Names, DNS, IP Addresses & Ports."
       }
     ],
     "whenAndWhere": [
@@ -947,7 +947,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Domain Names, DNS, IP Addresses & Ports`?",
       "options": [
-        "DNS (Domain Name System) translates human domain names into IPv4 (`A`) or IPv6 (`AAAA`) addresses; ports (80 HTTP, ",
+        "DNS (Domain Name System) translates human domain names into IPv4 (`A`) or IPv6 (`AAAA`) addresses; ports (80 HTTP, 443 HTTPS) identify which listening server process receives the packet.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -996,23 +996,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "GET /index.html HTTP/1.1",
-        "explanation": "Executes or declares `GET /index.html HTTP/1.1` as part of `HTTP, HTTPS, Requests, Responses & HTTP/3`."
+        "explanation": "Declares or executes line 1 cleanly for HTTP, HTTPS, Requests, Responses & HTTP/3."
       },
       {
         "line": "Host: www.example.com",
-        "explanation": "Executes or declares `Host: www.example.com` as part of `HTTP, HTTPS, Requests, Responses & HTTP/3`."
+        "explanation": "Declares or executes line 2 cleanly for HTTP, HTTPS, Requests, Responses & HTTP/3."
       },
       {
         "line": "Accept: text/html",
-        "explanation": "Executes or declares `Accept: text/html` as part of `HTTP, HTTPS, Requests, Responses & HTTP/3`."
+        "explanation": "Declares or executes line 3 cleanly for HTTP, HTTPS, Requests, Responses & HTTP/3."
       },
       {
         "line": "HTTP/1.1 200 OK",
-        "explanation": "Executes or declares `HTTP/1.1 200 OK` as part of `HTTP, HTTPS, Requests, Responses & HTTP/3`."
+        "explanation": "Declares or executes line 4 cleanly for HTTP, HTTPS, Requests, Responses & HTTP/3."
       },
       {
         "line": "Content-Type: text/html; charset=UTF-8",
-        "explanation": "Executes or declares `Content-Type: text/html; charset=UTF-8` as part of `HTTP, HTTPS, Requests, Responses & HTTP/3`."
+        "explanation": "Declares or executes line 5 cleanly for HTTP, HTTPS, Requests, Responses & HTTP/3."
       }
     ],
     "whenAndWhere": [
@@ -1189,7 +1189,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `HTTP, HTTPS, Requests, Responses & HTTP/3`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "HTTP is an application-layer request-response protocol; HTTPS wraps HTTP inside TLS for confidentiality, integrity,",
+        "HTTP is an application-layer request-response protocol; HTTPS wraps HTTP inside TLS for confidentiality, integrity, and server domain authentication.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1238,27 +1238,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "200 OK          // Resource retrieved cleanly",
-        "explanation": "Executes or declares `200 OK          // Resource retrieved cleanly` as part of `HTTP Methods & Status Code Families`."
+        "explanation": "Declares or executes line 1 cleanly for HTTP Methods & Status Code Families."
       },
       {
         "line": "201 Created     // New record saved",
-        "explanation": "Executes or declares `201 Created     // New record saved` as part of `HTTP Methods & Status Code Families`."
+        "explanation": "Declares or executes line 2 cleanly for HTTP Methods & Status Code Families."
       },
       {
         "line": "304 Not Modified // Cached copy still fresh",
-        "explanation": "Executes or declares `304 Not Modified // Cached copy still fresh` as part of `HTTP Methods & Status Code Families`."
+        "explanation": "Declares or executes line 3 cleanly for HTTP Methods & Status Code Families."
       },
       {
         "line": "401 Unauthorized // Missing valid credentials",
-        "explanation": "Executes or declares `401 Unauthorized // Missing valid credentials` as part of `HTTP Methods & Status Code Families`."
+        "explanation": "Declares or executes line 4 cleanly for HTTP Methods & Status Code Families."
       },
       {
         "line": "403 Forbidden   // Logged in, lacking permission",
-        "explanation": "Executes or declares `403 Forbidden   // Logged in, lacking permission` as part of `HTTP Methods & Status Code Families`."
+        "explanation": "Declares or executes line 5 cleanly for HTTP Methods & Status Code Families."
       },
       {
         "line": "404 Not Found   // Absent path",
-        "explanation": "Executes or declares `404 Not Found   // Absent path` as part of `HTTP Methods & Status Code Families`."
+        "explanation": "Declares or executes line 6 cleanly for HTTP Methods & Status Code Families."
       }
     ],
     "whenAndWhere": [
@@ -1436,7 +1436,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Status codes group outcomes into 1xx (info), 2xx (200 OK, 201 Created, 204 No Content), 3xx (301/302 redirect, 304 ",
+        "Status codes group outcomes into 1xx (info), 2xx (200 OK, 201 Created, 204 No Content), 3xx (301/302 redirect, 304 Not Modified), 4xx (400/401/403/404 client error), and 5xx (500 server error).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1483,15 +1483,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "Cache-Control: max-age=31536000, immutable   # Hashed assets (app.9f3a.css)",
-        "explanation": "Executes or declares `Cache-Control: max-age=31536000, immutable   # Hashe` as part of `Request/Response Headers & HTTP Caching`."
+        "explanation": "Declares or executes line 1 cleanly for Request/Response Headers & HTTP Caching."
       },
       {
         "line": "Cache-Control: no-store                     # Private/banking pages",
-        "explanation": "Executes or declares `Cache-Control: no-store                     # Privat` as part of `Request/Response Headers & HTTP Caching`."
+        "explanation": "Declares or executes line 2 cleanly for Request/Response Headers & HTTP Caching."
       },
       {
         "line": "ETag: \"33a64df5\"",
-        "explanation": "Executes or declares `ETag: \"33a64df5\"` as part of `Request/Response Headers & HTTP Caching`."
+        "explanation": "Declares or executes line 3 cleanly for Request/Response Headers & HTTP Caching."
       }
     ],
     "whenAndWhere": [
@@ -1670,7 +1670,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "HTTP headers are key-value metadata lines sent before the body; `Cache-Control`, `ETag`, and `If-None-Match` let br"
+        "HTTP headers are key-value metadata lines sent before the body; `Cache-Control`, `ETag`, and `If-None-Match` let browsers reuse unchanged static assets without re-downloading."
       ],
       "correctIndex": 3,
       "explanation": "Correct: HTTP headers are key-value metadata lines sent before the body; `Cache-Control`, `ETag`, and `If-None-Match` let browsers reuse unchanged static assets without re-downloading. (Misconfigured cache headers cause the classic bug where updated CSS does not appear or sensitive private pages linger.)"
@@ -1716,19 +1716,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<article class=\"lesson-card\">",
-        "explanation": "Executes or declares `<article class=\"lesson-card\">` as part of `Browsers, Engines & Web Standards (HTML/CSS/JS Trio)`."
+        "explanation": "Declares or executes line 1 cleanly for Browsers, Engines & Web Standards (HTML/CSS/JS Trio)."
       },
       {
         "line": "<h2>Three Web Languages</h2>",
-        "explanation": "Executes or declares `<h2>Three Web Languages</h2>` as part of `Browsers, Engines & Web Standards (HTML/CSS/JS Trio)`."
+        "explanation": "Declares or executes line 2 cleanly for Browsers, Engines & Web Standards (HTML/CSS/JS Trio)."
       },
       {
         "line": "<p>HTML builds structure; CSS paints layout; JS wires interactivity.</p>",
-        "explanation": "Executes or declares `<p>HTML builds structure; CSS paints layout; JS wire` as part of `Browsers, Engines & Web Standards (HTML/CSS/JS Trio)`."
+        "explanation": "Declares or executes line 3 cleanly for Browsers, Engines & Web Standards (HTML/CSS/JS Trio)."
       },
       {
         "line": "</article>",
-        "explanation": "Executes or declares `</article>` as part of `Browsers, Engines & Web Standards (HTML/CSS/JS Trio)`."
+        "explanation": "Declares or executes line 4 cleanly for Browsers, Engines & Web Standards (HTML/CSS/JS Trio)."
       }
     ],
     "whenAndWhere": [
@@ -1904,7 +1904,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Browsers, Engines & Web Standards (HTML/CSS/JS Trio)`?",
       "options": [
-        "HTML expresses document structure (WHATWG Living Standard), CSS defines visual presentation (W3C CSSWG), and JavaSc",
+        "HTML expresses document structure (WHATWG Living Standard), CSS defines visual presentation (W3C CSSWG), and JavaScript implements behavior (ECMA TC39).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1953,11 +1953,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Step 1: HTML -> DOM | Step 2: CSS -> CSSOM | Step 3: Render Tree -->",
-        "explanation": "Executes or declares `<!-- Step 1: HTML -> DOM | Step 2: CSS -> CSSOM | St` as part of `Browser Critical Rendering Pipeline (DOM & CSSOM)`."
+        "explanation": "Declares or executes line 1 cleanly for Browser Critical Rendering Pipeline (DOM & CSSOM)."
       },
       {
         "line": "<div class=\"pill\">GPU Composited Layer</div>",
-        "explanation": "Executes or declares `<div class=\"pill\">GPU Composited Layer</div>` as part of `Browser Critical Rendering Pipeline (DOM & CSSOM)`."
+        "explanation": "Declares or executes line 2 cleanly for Browser Critical Rendering Pipeline (DOM & CSSOM)."
       }
     ],
     "whenAndWhere": [
@@ -2133,7 +2133,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Browser Critical Rendering Pipeline (DOM & CSSOM)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "The rendering pipeline parses HTML into the DOM, parses CSS into the CSSOM, merges visible nodes into the Render Tr",
+        "The rendering pipeline parses HTML into the DOM, parses CSS into the CSSOM, merges visible nodes into the Render Tree, computes Layout geometry, Paints pixels into layers, and Composites on the GPU.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2182,11 +2182,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "console.log(\"Compat mode:\", document.compatMode);",
-        "explanation": "Executes or declares `console.log(\"Compat mode:\", document.compatMode);` as part of `Browser Developer Tools & Debugging Workflow`."
+        "explanation": "Declares or executes line 1 cleanly for Browser Developer Tools & Debugging Workflow."
       },
       {
         "line": "console.log(\"Selected elements ($0 works in Console)\");",
-        "explanation": "Executes or declares `console.log(\"Selected elements ($0 works in Console)` as part of `Browser Developer Tools & Debugging Workflow`."
+        "explanation": "Declares or executes line 2 cleanly for Browser Developer Tools & Debugging Workflow."
       }
     ],
     "whenAndWhere": [
@@ -2364,7 +2364,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "DevTools Panels (Elements, Console, Network, Sources, Application, Lighthouse) expose the browser's live state—ofte",
+        "DevTools Panels (Elements, Console, Network, Sources, Application, Lighthouse) expose the browser's live state—often differing from raw View Source after parser recovery or DOM scripts run.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2411,19 +2411,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Project: my-website/index.html linking css/ and js/ -->",
-        "explanation": "Executes or declares `<!-- Project: my-website/index.html linking css/ and` as part of `VS Code, Live Server, File Extensions & Paths`."
+        "explanation": "Declares or executes line 1 cleanly for VS Code, Live Server, File Extensions & Paths."
       },
       {
         "line": "<link rel=\"stylesheet\" href=\"css/style.css\">",
-        "explanation": "Executes or declares `<link rel=\"stylesheet\" href=\"css/style.css\">` as part of `VS Code, Live Server, File Extensions & Paths`."
+        "explanation": "Declares or executes line 2 cleanly for VS Code, Live Server, File Extensions & Paths."
       },
       {
         "line": "<img src=\"images/logo.svg\" alt=\"Site Logo\">",
-        "explanation": "Executes or declares `<img src=\"images/logo.svg\" alt=\"Site Logo\">` as part of `VS Code, Live Server, File Extensions & Paths`."
+        "explanation": "Declares or executes line 3 cleanly for VS Code, Live Server, File Extensions & Paths."
       },
       {
         "line": "<script src=\"js/script.js\" defer></script>",
-        "explanation": "Executes or declares `<script src=\"js/script.js\" defer></script>` as part of `VS Code, Live Server, File Extensions & Paths`."
+        "explanation": "Declares or executes line 4 cleanly for VS Code, Live Server, File Extensions & Paths."
       }
     ],
     "whenAndWhere": [
@@ -2602,7 +2602,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Relative paths (`css/style.css`, `../index.html`) resolve from the current file's directory, whereas root-relative "
+        "Relative paths (`css/style.css`, `../index.html`) resolve from the current file's directory, whereas root-relative paths (`/css/style.css`) resolve from the web server root."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Relative paths (`css/style.css`, `../index.html`) resolve from the current file's directory, whereas root-relative paths (`/css/style.css`) resolve from the web server root. (Root-relative `/style.css` breaks when opening files via `file://`, which is why serving over HTTP via Live Server or `python3 -m http.server` matters.)"
@@ -2648,27 +2648,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "my-website/",
-        "explanation": "Executes or declares `my-website/` as part of `Project Organization & Basic Git Workflow`."
+        "explanation": "Declares or executes line 1 cleanly for Project Organization & Basic Git Workflow."
       },
       {
         "line": "index.html",
-        "explanation": "Executes or declares `index.html` as part of `Project Organization & Basic Git Workflow`."
+        "explanation": "Declares or executes line 2 cleanly for Project Organization & Basic Git Workflow."
       },
       {
         "line": "about.html",
-        "explanation": "Executes or declares `about.html` as part of `Project Organization & Basic Git Workflow`."
+        "explanation": "Declares or executes line 3 cleanly for Project Organization & Basic Git Workflow."
       },
       {
         "line": "contact.html",
-        "explanation": "Executes or declares `contact.html` as part of `Project Organization & Basic Git Workflow`."
+        "explanation": "Declares or executes line 4 cleanly for Project Organization & Basic Git Workflow."
       },
       {
         "line": "css/style.css",
-        "explanation": "Executes or declares `css/style.css` as part of `Project Organization & Basic Git Workflow`."
+        "explanation": "Declares or executes line 5 cleanly for Project Organization & Basic Git Workflow."
       },
       {
         "line": "js/script.js",
-        "explanation": "Executes or declares `js/script.js` as part of `Project Organization & Basic Git Workflow`."
+        "explanation": "Declares or executes line 6 cleanly for Project Organization & Basic Git Workflow."
       }
     ],
     "whenAndWhere": [
@@ -2844,7 +2844,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Project Organization & Basic Git Workflow`?",
       "options": [
-        "Standard multi-page project layout (`index.html`, `about.html`, `contact.html`, `css/style.css`, `js/script.js`, `i",
+        "Standard multi-page project layout (`index.html`, `about.html`, `contact.html`, `css/style.css`, `js/script.js`, `images/`, `assets/`) paired with Git commits provides clean asset boundaries and version rollback.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

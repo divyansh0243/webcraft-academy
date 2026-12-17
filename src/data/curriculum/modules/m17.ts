@@ -38,15 +38,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const msg = 'JavaScript connected cleanly';",
-        "explanation": "Executes or declares `const msg = 'JavaScript connected cleanly';` as part of `Connecting JavaScript (`defer` & `module`) and Console`."
+        "explanation": "Declares or executes line 1 cleanly for Connecting JavaScript (`defer` & `module`) and Console."
       },
       {
         "line": "console.log(msg);",
-        "explanation": "Executes or declares `console.log(msg);` as part of `Connecting JavaScript (`defer` & `module`) and Console`."
+        "explanation": "Declares or executes line 2 cleanly for Connecting JavaScript (`defer` & `module`) and Console."
       },
       {
         "line": "document.getElementById('out').textContent = msg;",
-        "explanation": "Executes or declares `document.getElementById('out').textContent = msg;` as part of `Connecting JavaScript (`defer` & `module`) and Console`."
+        "explanation": "Declares or executes line 3 cleanly for Connecting JavaScript (`defer` & `module`) and Console."
       }
     ],
     "whenAndWhere": [
@@ -225,7 +225,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Connecting JavaScript (`defer` & `module`) and Console`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Include external scripts via `<script src=\"app.js\" defer></script>` or `<script type=\"module\" src=\"main.js\">` (stri",
+        "Include external scripts via `<script src=\"app.js\" defer></script>` or `<script type=\"module\" src=\"main.js\">` (strict mode + deferred automatically); inspect runtime values via `console.log`/`error`/`table`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -272,15 +272,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const unitPrice = 120;",
-        "explanation": "Executes or declares `const unitPrice = 120;` as part of `Statements, Expressions & Comments`."
+        "explanation": "Declares or executes line 1 cleanly for Statements, Expressions & Comments."
       },
       {
         "line": "const total = unitPrice * 3; // expression",
-        "explanation": "Executes or declares `const total = unitPrice * 3; // expression` as part of `Statements, Expressions & Comments`."
+        "explanation": "Declares or executes line 2 cleanly for Statements, Expressions & Comments."
       },
       {
         "line": "console.log(`Total: ${total}`);",
-        "explanation": "Executes or declares `console.log(`Total: ${total}`);` as part of `Statements, Expressions & Comments`."
+        "explanation": "Declares or executes line 3 cleanly for Statements, Expressions & Comments."
       }
     ],
     "whenAndWhere": [
@@ -458,7 +458,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Expressions evaluate to values usable inside arguments or template literals; statements control execution flow (`co",
+        "Expressions evaluate to values usable inside arguments or template literals; statements control execution flow (`const`, `if`, `for`); comments (`//`, `/* */`) clarify intent without executing.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -504,23 +504,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const student = { name: 'Asha', score: 88 };",
-        "explanation": "Executes or declares `const student = { name: 'Asha', score: 88 };` as part of `Variables (`var`, `let`, `const`) & Temporal Dead Zone`."
+        "explanation": "Declares or executes line 1 cleanly for Variables (`var`, `let`, `const`) & Temporal Dead Zone."
       },
       {
         "line": "student.score = 92; // Allowed: binding stays constant, inner object mutated",
-        "explanation": "Executes or declares `student.score = 92; // Allowed: binding stays consta` as part of `Variables (`var`, `let`, `const`) & Temporal Dead Zone`."
+        "explanation": "Declares or executes line 2 cleanly for Variables (`var`, `let`, `const`) & Temporal Dead Zone."
       },
       {
         "line": "let attempts = 1;",
-        "explanation": "Executes or declares `let attempts = 1;` as part of `Variables (`var`, `let`, `const`) & Temporal Dead Zone`."
+        "explanation": "Declares or executes line 3 cleanly for Variables (`var`, `let`, `const`) & Temporal Dead Zone."
       },
       {
         "line": "attempts += 1;",
-        "explanation": "Executes or declares `attempts += 1;` as part of `Variables (`var`, `let`, `const`) & Temporal Dead Zone`."
+        "explanation": "Declares or executes line 4 cleanly for Variables (`var`, `let`, `const`) & Temporal Dead Zone."
       },
       {
         "line": "console.log(student.name, student.score, attempts);",
-        "explanation": "Executes or declares `console.log(student.name, student.score, attempts);` as part of `Variables (`var`, `let`, `const`) & Temporal Dead Zone`."
+        "explanation": "Declares or executes line 5 cleanly for Variables (`var`, `let`, `const`) & Temporal Dead Zone."
       }
     ],
     "whenAndWhere": [
@@ -699,7 +699,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`const` and `let` are block-scoped (`{}`) and sit in a Temporal Dead Zone (throwing `ReferenceError` if accessed be"
+        "`const` and `let` are block-scoped (`{}`) and sit in a Temporal Dead Zone (throwing `ReferenceError` if accessed before initialization); `const` locks the binding, not object property mutation; `var` leaks out of blocks and hoists as `undefined`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `const` and `let` are block-scoped (`{}`) and sit in a Temporal Dead Zone (throwing `ReferenceError` if accessed before initialization); `const` locks the binding, not object property mutation; `var` leaks out of blocks and hoists as `undefined`. (`for (let i = 0; ...)` creates a fresh binding per iteration, eliminating classic closure bugs.)"
@@ -745,19 +745,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const a = [1, 2];",
-        "explanation": "Executes or declares `const a = [1, 2];` as part of `Primitive vs Reference Values & The Seven Primitives`."
+        "explanation": "Declares or executes line 1 cleanly for Primitive vs Reference Values & The Seven Primitives."
       },
       {
         "line": "const b = a;",
-        "explanation": "Executes or declares `const b = a;` as part of `Primitive vs Reference Values & The Seven Primitives`."
+        "explanation": "Declares or executes line 2 cleanly for Primitive vs Reference Values & The Seven Primitives."
       },
       {
         "line": "b.push(3);",
-        "explanation": "Executes or declares `b.push(3);` as part of `Primitive vs Reference Values & The Seven Primitives`."
+        "explanation": "Declares or executes line 3 cleanly for Primitive vs Reference Values & The Seven Primitives."
       },
       {
         "line": "console.log('Same reference:', a === b, 'Array check:', Array.isArray(a), 'typeof null:', typeof null);",
-        "explanation": "Executes or declares `console.log('Same reference:', a === b, 'Array check` as part of `Primitive vs Reference Values & The Seven Primitives`."
+        "explanation": "Declares or executes line 4 cleanly for Primitive vs Reference Values & The Seven Primitives."
       }
     ],
     "whenAndWhere": [
@@ -933,7 +933,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Primitive vs Reference Values & The Seven Primitives`?",
       "options": [
-        "JavaScript defines 7 primitives (`undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`); all other",
+        "JavaScript defines 7 primitives (`undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`); all other values (arrays, functions, maps, plain objects) are objects compared by reference identity.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -982,19 +982,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const big = 9007199254740991n + 2n;",
-        "explanation": "Executes or declares `const big = 9007199254740991n + 2n;` as part of `Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol``."
+        "explanation": "Declares or executes line 1 cleanly for Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol`."
       },
       {
         "line": "const idKey = Symbol('id');",
-        "explanation": "Executes or declares `const idKey = Symbol('id');` as part of `Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol``."
+        "explanation": "Declares or executes line 2 cleanly for Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol`."
       },
       {
         "line": "const obj = { [idKey]: 42 };",
-        "explanation": "Executes or declares `const obj = { [idKey]: 42 };` as part of `Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol``."
+        "explanation": "Declares or executes line 3 cleanly for Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol`."
       },
       {
         "line": "console.log(big.toString(), obj[idKey], Number.isNaN(NaN));",
-        "explanation": "Executes or declares `console.log(big.toString(), obj[idKey], Number.isNaN` as part of `Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol``."
+        "explanation": "Declares or executes line 4 cleanly for Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol`."
       }
     ],
     "whenAndWhere": [
@@ -1171,7 +1171,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`Number` uses IEEE-754 64-bit floats (`0.1 + 0.2 !== 0.3`); use `BigInt` (`9007199254740993n`) for arbitrarily huge",
+        "`Number` uses IEEE-754 64-bit floats (`0.1 + 0.2 !== 0.3`); use `BigInt` (`9007199254740993n`) for arbitrarily huge integers and `Symbol()` for collision-free keys.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1218,11 +1218,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const raw = '42';",
-        "explanation": "Executes or declares `const raw = '42';` as part of `Explicit Type Conversion vs Implicit Coercion`."
+        "explanation": "Declares or executes line 1 cleanly for Explicit Type Conversion vs Implicit Coercion."
       },
       {
         "line": "console.log(Number(raw) + 8, raw + 8, Number('  '), Number('12x'), Number.parseInt('12x', 10));",
-        "explanation": "Executes or declares `console.log(Number(raw) + 8, raw + 8, Number('  '), ` as part of `Explicit Type Conversion vs Implicit Coercion`."
+        "explanation": "Declares or executes line 2 cleanly for Explicit Type Conversion vs Implicit Coercion."
       }
     ],
     "whenAndWhere": [
@@ -1399,7 +1399,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Use `Number(s)`, `String(x)`, and `Boolean(x)` explicitly; note `Number(\" \")` is `0`, `Number(\"12px\")` is `NaN`, an",
+        "Use `Number(s)`, `String(x)`, and `Boolean(x)` explicitly; note `Number(\" \")` is `0`, `Number(\"12px\")` is `NaN`, and `parseInt(\"12px\", 10)` parses leading digits cleanly to `12`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1445,19 +1445,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const score = 0;",
-        "explanation": "Executes or declares `const score = 0;` as part of `Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence`."
+        "explanation": "Declares or executes line 1 cleanly for Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence."
       },
       {
         "line": "console.log('OR fallback loses zero:', score || 50);",
-        "explanation": "Executes or declares `console.log('OR fallback loses zero:', score || 50);` as part of `Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence`."
+        "explanation": "Declares or executes line 2 cleanly for Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence."
       },
       {
         "line": "console.log('Nullish preserves zero:', score ?? 50);",
-        "explanation": "Executes or declares `console.log('Nullish preserves zero:', score ?? 50);` as part of `Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence`."
+        "explanation": "Declares or executes line 3 cleanly for Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence."
       },
       {
         "line": "console.log('Ternary:', score >= 40 ? 'Pass' : 'Fail');",
-        "explanation": "Executes or declares `console.log('Ternary:', score >= 40 ? 'Pass' : 'Fail` as part of `Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence`."
+        "explanation": "Declares or executes line 4 cleanly for Operators (Arithmetic, Assignment, Comparison, Logical, Ternary, Bitwise) & Precedence."
       }
     ],
     "whenAndWhere": [
@@ -1636,7 +1636,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Arithmetic (`+ - * / % **`), assignment (`+= ??=`), strict equality (`=== !==`), logical (`&& || !`), nullish (`??`"
+        "Arithmetic (`+ - * / % **`), assignment (`+= ??=`), strict equality (`=== !==`), logical (`&& || !`), nullish (`??`), ternary (`?:`), and bitwise (`& | ^ << >>`) operators follow fixed precedence."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Arithmetic (`+ - * / % **`), assignment (`+= ??=`), strict equality (`=== !==`), logical (`&& || !`), nullish (`??`), ternary (`?:`), and bitwise (`& | ^ << >>`) operators follow fixed precedence. (Always check operator precedence tables (or use parentheses) around mixed `&&`/`||` and `??` expressions.)"
@@ -1681,7 +1681,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "console.log(0 == '0', 0 === '0', Boolean([]), Boolean(''));",
-        "explanation": "Executes or declares `console.log(0 == '0', 0 === '0', Boolean([]), Boolea` as part of `Strict Equality (`===`), Truthy & Falsy Values`."
+        "explanation": "Declares or executes line 1 cleanly for Strict Equality (`===`), Truthy & Falsy Values."
       }
     ],
     "whenAndWhere": [
@@ -1855,7 +1855,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Strict Equality (`===`), Truthy & Falsy Values`?",
       "options": [
-        "Strict equality (`===`) checks both type and value without coercion; the complete JS falsy list is `false`, `0`, `-",
+        "Strict equality (`===`) checks both type and value without coercion; the complete JS falsy list is `false`, `0`, `-0`, `0n`, `\"\"`, `null`, `undefined`, and `NaN` (`[]` and `{}` are truthy!).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1903,27 +1903,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function grade(score) {",
-        "explanation": "Executes or declares `function grade(score) {` as part of `Conditionals (`if / else`) & `switch` Statements`."
+        "explanation": "Declares or executes line 1 cleanly for Conditionals (`if / else`) & `switch` Statements."
       },
       {
         "line": "if (score >= 90) return 'A+';",
-        "explanation": "Executes or declares `if (score >= 90) return 'A+';` as part of `Conditionals (`if / else`) & `switch` Statements`."
+        "explanation": "Declares or executes line 2 cleanly for Conditionals (`if / else`) & `switch` Statements."
       },
       {
         "line": "if (score >= 75) return 'A';",
-        "explanation": "Executes or declares `if (score >= 75) return 'A';` as part of `Conditionals (`if / else`) & `switch` Statements`."
+        "explanation": "Declares or executes line 3 cleanly for Conditionals (`if / else`) & `switch` Statements."
       },
       {
         "line": "return 'B';",
-        "explanation": "Executes or declares `return 'B';` as part of `Conditionals (`if / else`) & `switch` Statements`."
+        "explanation": "Declares or executes line 4 cleanly for Conditionals (`if / else`) & `switch` Statements."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Conditionals (`if / else`) & `switch` Statements`."
+        "explanation": "Declares or executes line 5 cleanly for Conditionals (`if / else`) & `switch` Statements."
       },
       {
         "line": "console.log(grade(92), grade(80));",
-        "explanation": "Executes or declares `console.log(grade(92), grade(80));` as part of `Conditionals (`if / else`) & `switch` Statements`."
+        "explanation": "Declares or executes line 6 cleanly for Conditionals (`if / else`) & `switch` Statements."
       }
     ],
     "whenAndWhere": [
@@ -2100,7 +2100,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Conditionals (`if / else`) & `switch` Statements`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`if` evaluates truthy conditions; `switch` matches expressions using strict equality `===` against `case` labels an",
+        "`if` evaluates truthy conditions; `switch` matches expressions using strict equality `===` against `case` labels and falls through without `break` or `return`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2147,27 +2147,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const items = ['HTML', 'CSS', 'JS'];",
-        "explanation": "Executes or declares `const items = ['HTML', 'CSS', 'JS'];` as part of ``for`, `while`, `do-while`, `for...of`, `break` & `continue``."
+        "explanation": "Declares or executes line 1 cleanly for `for`, `while`, `do-while`, `for...of`, `break` & `continue`."
       },
       {
         "line": "const out = [];",
-        "explanation": "Executes or declares `const out = [];` as part of ``for`, `while`, `do-while`, `for...of`, `break` & `continue``."
+        "explanation": "Declares or executes line 2 cleanly for `for`, `while`, `do-while`, `for...of`, `break` & `continue`."
       },
       {
         "line": "for (const item of items) {",
-        "explanation": "Executes or declares `for (const item of items) {` as part of ``for`, `while`, `do-while`, `for...of`, `break` & `continue``."
+        "explanation": "Declares or executes line 3 cleanly for `for`, `while`, `do-while`, `for...of`, `break` & `continue`."
       },
       {
         "line": "if (item === 'CSS') continue;",
-        "explanation": "Executes or declares `if (item === 'CSS') continue;` as part of ``for`, `while`, `do-while`, `for...of`, `break` & `continue``."
+        "explanation": "Declares or executes line 4 cleanly for `for`, `while`, `do-while`, `for...of`, `break` & `continue`."
       },
       {
         "line": "out.push(item);",
-        "explanation": "Executes or declares `out.push(item);` as part of ``for`, `while`, `do-while`, `for...of`, `break` & `continue``."
+        "explanation": "Declares or executes line 5 cleanly for `for`, `while`, `do-while`, `for...of`, `break` & `continue`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of ``for`, `while`, `do-while`, `for...of`, `break` & `continue``."
+        "explanation": "Declares or executes line 6 cleanly for `for`, `while`, `do-while`, `for...of`, `break` & `continue`."
       }
     ],
     "whenAndWhere": [
@@ -2345,7 +2345,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`for...of` iterates values of iterables cleanly; `for...in` walks enumerable string keys (including inherited ones,",
+        "`for...of` iterates values of iterables cleanly; `for...in` walks enumerable string keys (including inherited ones, avoid on arrays!); `break` exits the loop while `continue` advances to the next iteration.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2391,15 +2391,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "console.log(0 ?? 5, 0 || 5);",
-        "explanation": "Executes or declares `console.log(0 ?? 5, 0 || 5);` as part of `Output-Prediction & Edge-Case Tracing Drills`."
+        "explanation": "Declares or executes line 1 cleanly for Output-Prediction & Edge-Case Tracing Drills."
       },
       {
         "line": "console.log('5' - 2, '5' + 2);",
-        "explanation": "Executes or declares `console.log('5' - 2, '5' + 2);` as part of `Output-Prediction & Edge-Case Tracing Drills`."
+        "explanation": "Declares or executes line 2 cleanly for Output-Prediction & Edge-Case Tracing Drills."
       },
       {
         "line": "console.log(typeof typeof 123);",
-        "explanation": "Executes or declares `console.log(typeof typeof 123);` as part of `Output-Prediction & Edge-Case Tracing Drills`."
+        "explanation": "Declares or executes line 3 cleanly for Output-Prediction & Edge-Case Tracing Drills."
       }
     ],
     "whenAndWhere": [
@@ -2578,7 +2578,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Tracing JS accurately checks type conversions, operator evaluation order, mutating vs non-mutating operations, and "
+        "Tracing JS accurately checks type conversions, operator evaluation order, mutating vs non-mutating operations, and block scoping line by line."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Tracing JS accurately checks type conversions, operator evaluation order, mutating vs non-mutating operations, and block scoping line by line. (Builds bug-spotting instincts directly aligned with Chapter 64.3 model papers.)"
@@ -2623,27 +2623,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function parseScore(raw) {",
-        "explanation": "Executes or declares `function parseScore(raw) {` as part of `Pure Helper Functions & Input Validation Starter`."
+        "explanation": "Declares or executes line 1 cleanly for Pure Helper Functions & Input Validation Starter."
       },
       {
         "line": "if (typeof raw !== 'string' || raw.trim() === '') return { ok: false, error: 'Required' };",
-        "explanation": "Executes or declares `if (typeof raw !== 'string' || raw.trim() === '') re` as part of `Pure Helper Functions & Input Validation Starter`."
+        "explanation": "Declares or executes line 2 cleanly for Pure Helper Functions & Input Validation Starter."
       },
       {
         "line": "const n = Number(raw);",
-        "explanation": "Executes or declares `const n = Number(raw);` as part of `Pure Helper Functions & Input Validation Starter`."
+        "explanation": "Declares or executes line 3 cleanly for Pure Helper Functions & Input Validation Starter."
       },
       {
         "line": "if (!Number.isFinite(n) || n < 0 || n > 100) return { ok: false, error: '0..100 only' };",
-        "explanation": "Executes or declares `if (!Number.isFinite(n) || n < 0 || n > 100) return ` as part of `Pure Helper Functions & Input Validation Starter`."
+        "explanation": "Declares or executes line 4 cleanly for Pure Helper Functions & Input Validation Starter."
       },
       {
         "line": "return { ok: true, value: n };",
-        "explanation": "Executes or declares `return { ok: true, value: n };` as part of `Pure Helper Functions & Input Validation Starter`."
+        "explanation": "Declares or executes line 5 cleanly for Pure Helper Functions & Input Validation Starter."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Pure Helper Functions & Input Validation Starter`."
+        "explanation": "Declares or executes line 6 cleanly for Pure Helper Functions & Input Validation Starter."
       }
     ],
     "whenAndWhere": [
@@ -2819,7 +2819,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Pure Helper Functions & Input Validation Starter`?",
       "options": [
-        "Defensively validating raw form input rejects non-strings, blank whitespace, `NaN`/`Infinity`, and out-of-range num",
+        "Defensively validating raw form input rejects non-strings, blank whitespace, `NaN`/`Infinity`, and out-of-range numbers explicitly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

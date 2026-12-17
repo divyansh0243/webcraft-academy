@@ -113,7 +113,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Connecting JavaScript (`defer` & `module`) and Console`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Include external scripts via `<script src=\"app.js\" defer></script>` or `<script type=\"module\" src=\"main.js\">` (stri",
+      "Include external scripts via `<script src=\"app.js\" defer></script>` or `<script type=\"module\" src=\"main.js\">` (strict mode + deferred automatically); inspect runtime values via `console.log`/`error`/`table`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -190,7 +190,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Expressions evaluate to values usable inside arguments or template literals; statements control execution flow (`co",
+      "Expressions evaluate to values usable inside arguments or template literals; statements control execution flow (`const`, `if`, `for`); comments (`//`, `/* */`) clarify intent without executing.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -267,7 +267,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`const` and `let` are block-scoped (`{}`) and sit in a Temporal Dead Zone (throwing `ReferenceError` if accessed be"
+      "`const` and `let` are block-scoped (`{}`) and sit in a Temporal Dead Zone (throwing `ReferenceError` if accessed before initialization); `const` locks the binding, not object property mutation; `var` leaks out of blocks and hoists as `undefined`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `const` and `let` are block-scoped (`{}`) and sit in a Temporal Dead Zone (throwing `ReferenceError` if accessed before initialization); `const` locks the binding, not object property mutation; `var` leaks out of blocks and hoists as `undefined`. (`for (let i = 0; ...)` creates a fresh binding per iteration, eliminating classic closure bugs.)"
@@ -340,7 +340,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Primitive vs Reference Values & The Seven Primitives`?",
     "options": [
-      "JavaScript defines 7 primitives (`undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`); all other",
+      "JavaScript defines 7 primitives (`undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`); all other values (arrays, functions, maps, plain objects) are objects compared by reference identity.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -421,7 +421,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Strings, Numbers, Booleans, `null`, `undefined`, `BigInt` & `Symbol``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`Number` uses IEEE-754 64-bit floats (`0.1 + 0.2 !== 0.3`); use `BigInt` (`9007199254740993n`) for arbitrarily huge",
+      "`Number` uses IEEE-754 64-bit floats (`0.1 + 0.2 !== 0.3`); use `BigInt` (`9007199254740993n`) for arbitrarily huge integers and `Symbol()` for collision-free keys.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -498,7 +498,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Use `Number(s)`, `String(x)`, and `Boolean(x)` explicitly; note `Number(\" \")` is `0`, `Number(\"12px\")` is `NaN`, an",
+      "Use `Number(s)`, `String(x)`, and `Boolean(x)` explicitly; note `Number(\" \")` is `0`, `Number(\"12px\")` is `NaN`, and `parseInt(\"12px\", 10)` parses leading digits cleanly to `12`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -575,7 +575,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Arithmetic (`+ - * / % **`), assignment (`+= ??=`), strict equality (`=== !==`), logical (`&& || !`), nullish (`??`"
+      "Arithmetic (`+ - * / % **`), assignment (`+= ??=`), strict equality (`=== !==`), logical (`&& || !`), nullish (`??`), ternary (`?:`), and bitwise (`& | ^ << >>`) operators follow fixed precedence."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Arithmetic (`+ - * / % **`), assignment (`+= ??=`), strict equality (`=== !==`), logical (`&& || !`), nullish (`??`), ternary (`?:`), and bitwise (`& | ^ << >>`) operators follow fixed precedence. (Always check operator precedence tables (or use parentheses) around mixed `&&`/`||` and `??` expressions.)"
@@ -648,7 +648,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Strict Equality (`===`), Truthy & Falsy Values`?",
     "options": [
-      "Strict equality (`===`) checks both type and value without coercion; the complete JS falsy list is `false`, `0`, `-",
+      "Strict equality (`===`) checks both type and value without coercion; the complete JS falsy list is `false`, `0`, `-0`, `0n`, `\"\"`, `null`, `undefined`, and `NaN` (`[]` and `{}` are truthy!).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -729,7 +729,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Conditionals (`if / else`) & `switch` Statements`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`if` evaluates truthy conditions; `switch` matches expressions using strict equality `===` against `case` labels an",
+      "`if` evaluates truthy conditions; `switch` matches expressions using strict equality `===` against `case` labels and falls through without `break` or `return`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -805,7 +805,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`for...of` iterates values of iterables cleanly; `for...in` walks enumerable string keys (including inherited ones,",
+      "`for...of` iterates values of iterables cleanly; `for...in` walks enumerable string keys (including inherited ones, avoid on arrays!); `break` exits the loop while `continue` advances to the next iteration.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -882,7 +882,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Tracing JS accurately checks type conversions, operator evaluation order, mutating vs non-mutating operations, and "
+      "Tracing JS accurately checks type conversions, operator evaluation order, mutating vs non-mutating operations, and block scoping line by line."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Tracing JS accurately checks type conversions, operator evaluation order, mutating vs non-mutating operations, and block scoping line by line. (Builds bug-spotting instincts directly aligned with Chapter 64.3 model papers.)"
@@ -955,7 +955,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Pure Helper Functions & Input Validation Starter`?",
     "options": [
-      "Defensively validating raw form input rejects non-strings, blank whitespace, `NaN`/`Infinity`, and out-of-range num",
+      "Defensively validating raw form input rejects non-strings, blank whitespace, `NaN`/`Infinity`, and out-of-range numbers explicitly.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1036,7 +1036,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Function Declarations vs Expressions vs Arrow Functions`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Function declarations hoist before execution; expressions follow `const`/`let` TDZ rules; arrow functions (`x => x ",
+      "Function declarations hoist before execution; expressions follow `const`/`let` TDZ rules; arrow functions (`x => x * 2`) offer concise syntax while capturing surrounding lexical `this` (cannot use `new`).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1113,7 +1113,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Default parameters apply only when an argument is `undefined` (not `null`); rest (`...args`) bundles remaining argu",
+      "Default parameters apply only when an argument is `undefined` (not `null`); rest (`...args`) bundles remaining arguments into a real Array; callbacks execute passed functions later.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1190,7 +1190,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Lexical scope binds variables by where code is authored; hoisting instantiates function/var declarations before eva"
+      "Lexical scope binds variables by where code is authored; hoisting instantiates function/var declarations before evaluation; recursion solves self-similar structures cleanly with an explicit terminating base case."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Lexical scope binds variables by where code is authored; hoisting instantiates function/var declarations before evaluation; recursion solves self-similar structures cleanly with an explicit terminating base case. (Missing a base case in recursion overflows the call stack (`RangeError: Maximum call stack size exceeded`).)"
@@ -1263,7 +1263,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Closures & Encapsulated Private State`?",
     "options": [
-      "A closure combines a function reference with its enclosing lexical environment, enabling private counters, function",
+      "A closure combines a function reference with its enclosing lexical environment, enabling private counters, function factories (`makeDiscount(rate)`), and memoization caches.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1344,7 +1344,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`push/pop/shift/unshift/splice/sort/reverse` mutate the original array, whereas `slice/concat/map/filter/toSorted/t",
+      "`push/pop/shift/unshift/splice/sort/reverse` mutate the original array, whereas `slice/concat/map/filter/toSorted/toReversed` return new shallow copies leaving originals untouched.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1421,7 +1421,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`map` transforms each element 1:1; `filter` selects matching elements; `reduce` folds items into one summary (alway",
+      "`map` transforms each element 1:1; `filter` selects matching elements; `reduce` folds items into one summary (always pass initial value!); `find` stops at the first match; `some`/`every` short-circuit booleans.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1498,7 +1498,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Core methods (`trim()`, `slice(-3)`, `split()`, `includes()`, `replaceAll()`, `padStart()`) always return new strin"
+      "Core methods (`trim()`, `slice(-3)`, `split()`, `includes()`, `replaceAll()`, `padStart()`) always return new strings without mutating; iterate Unicode code points via `for...of` or `[...str]`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Core methods (`trim()`, `slice(-3)`, `split()`, `includes()`, `replaceAll()`, `padStart()`) always return new strings without mutating; iterate Unicode code points via `for...of` or `[...str]`. (Remember template literals `` `Hi ${user}` `` perform NO HTML or SQL escaping.)"
@@ -1571,7 +1571,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Objects, Properties, Methods & Object Copying (`structuredClone`)`?",
     "options": [
-      "Access properties cleanly via dot or computed brackets `obj[key]`; inspect own keys with `Object.keys()`/`Object.ha",
+      "Access properties cleanly via dot or computed brackets `obj[key]`; inspect own keys with `Object.keys()`/`Object.hasOwn()`; spread `{ ...obj }` copies top-level shallowly while `structuredClone(obj)` deep-clones nested objects.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1652,7 +1652,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Destructuring extracts array/object slots `{ name, score = 0 }`; `?.` short-circuits cleanly to `undefined` on null",
+      "Destructuring extracts array/object slots `{ name, score = 0 }`; `?.` short-circuits cleanly to `undefined` on nullish bases; `??` supplies fallbacks exclusively on `null`/`undefined`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1728,7 +1728,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`Set` stores unique values; `Map` binds arbitrary keys to values preserving insertion order with immune prototype l",
+      "`Set` stores unique values; `Map` binds arbitrary keys to values preserving insertion order with immune prototype lookup; `WeakMap`/`WeakSet` hold object keys weakly without blocking garbage collection.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1805,7 +1805,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`JSON.parse/stringify` exchanges structured text data (dropping `undefined`, functions, cyclic refs); `Intl.NumberF"
+      "`JSON.parse/stringify` exchanges structured text data (dropping `undefined`, functions, cyclic refs); `Intl.NumberFormat`/`DateTimeFormat` format currencies/dates accurately; `Math.random()` is NEVER cryptographic (use `crypto`)."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `JSON.parse/stringify` exchanges structured text data (dropping `undefined`, functions, cyclic refs); `Intl.NumberFormat`/`DateTimeFormat` format currencies/dates accurately; `Math.random()` is NEVER cryptographic (use `crypto`). (Wrap `JSON.parse()` in `try/catch` AND validate fields after parsing—valid JSON can still hold hostile shapes.)"
@@ -1959,7 +1959,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Method Extraction & `this` Binding Trap`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Regular functions bind `this` dynamically at call-site; extracting a method detaches its object receiver (`this ===",
+      "Regular functions bind `this` dynamically at call-site; extracting a method detaches its object receiver (`this === undefined` in strict modules) unless bound.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2036,7 +2036,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Combining `Set` uniqueness, `Map` counting, and pure array pipelines forms the backbone of interactive JS applicati",
+      "Combining `Set` uniqueness, `Map` counting, and pure array pipelines forms the backbone of interactive JS applications.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2111,7 +2111,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Execution Contexts, Call Stack & Lexical Environments`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "The Call Stack tracks LIFO active function frames; each frame holds a Lexical Environment pairing local bindings wi",
+      "The Call Stack tracks LIFO active function frames; each frame holds a Lexical Environment pairing local bindings with an outer parent pointer forming the Scope Chain.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2188,7 +2188,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`fn.call(ctx, a, b)` invokes with explicit `this`; `fn.apply(ctx, [a, b])` passes array arguments; `fn.bind(ctx)` c",
+      "`fn.call(ctx, a, b)` invokes with explicit `this`; `fn.apply(ctx, [a, b])` passes array arguments; `fn.bind(ctx)` creates a permanently bound function; arrow functions inherit surrounding lexical `this`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2269,7 +2269,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Missing property lookups climb internal `[[Prototype]]` links up to `Object.prototype` -> `null`; ES classes define"
+      "Missing property lookups climb internal `[[Prototype]]` links up to `Object.prototype` -> `null`; ES classes define shared prototype methods and enforce `#private` encapsulation at language level."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Missing property lookups climb internal `[[Prototype]]` links up to `Object.prototype` -> `null`; ES classes define shared prototype methods and enforce `#private` encapsulation at language level. (`Object.hasOwn(inst, 'describe')` is `false` because methods reside on `Class.prototype`, saving memory.)"
@@ -2342,7 +2342,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `ES Modules (`import` / `export`) & Encapsulation`?",
     "options": [
-      "`export const x` creates named live exports; `export default` sets one default export; `import { x } from './mod.js",
+      "`export const x` creates named live exports; `export default` sets one default export; `import { x } from './mod.js'` imports explicitly; dynamic `import()` returns a lazy Promise.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2419,7 +2419,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Error Handling (`try / catch / finally`) & Custom Errors`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`try/catch` intercepts thrown errors synchronously or in `await` continuations; `finally` runs cleanup deterministi",
+      "`try/catch` intercepts thrown errors synchronously or in `await` continuations; `finally` runs cleanup deterministically; custom classes extend `Error` for structured handling.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2496,7 +2496,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Regular expressions match character patterns using anchors (`^`, `$`), classes (`[A-Z]`), quantifiers (`{3}`), and ",
+      "Regular expressions match character patterns using anchors (`^`, `$`), classes (`[A-Z]`), quantifiers (`{3}`), and Unicode flag `u`; generators expose `[Symbol.iterator]` yielding `{ value, done }`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2577,7 +2577,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "After each synchronous Call Stack finishes, the Event Loop drains ALL queued Microtasks (Promise callbacks, `queueM"
+      "After each synchronous Call Stack finishes, the Event Loop drains ALL queued Microtasks (Promise callbacks, `queueMicrotask`) completely before picking one Macrotask (`setTimeout`, DOM click) and painting."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: After each synchronous Call Stack finishes, the Event Loop drains ALL queued Microtasks (Promise callbacks, `queueMicrotask`) completely before picking one Macrotask (`setTimeout`, DOM click) and painting. (Endless recursive microtasks starve browser painting and timers indefinitely!)"
@@ -2649,7 +2649,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Promises & Chaining (Pending, Fulfilled, Rejected)`?",
     "options": [
-      "Promises transition monotonically from `pending` to `fulfilled` or `rejected`; `.then()`, `.catch()`, and `.finally",
+      "Promises transition monotonically from `pending` to `fulfilled` or `rejected`; `.then()`, `.catch()`, and `.finally()` compose values and handle rejections cleanly.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2726,7 +2726,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes ``async` / `await` & Sequential vs Parallel Pitfalls`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`async function` always returns a Promise; `await` pauses only that function's continuation via microtasks while le",
+      "`async function` always returns a Promise; `await` pauses only that function's continuation via microtasks while letting other UI events run.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2803,7 +2803,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`Promise.all` fails fast on first rejection; `Promise.allSettled` returns `{ status, value|reason }` for every item",
+      "`Promise.all` fails fast on first rejection; `Promise.allSettled` returns `{ status, value|reason }` for every item; `Promise.race` takes first settled; `Promise.any` takes first fulfilled.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2884,7 +2884,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`ArrayBuffer` allocates fixed bytes viewed through `Uint8Array` or `DataView` (explicit endianness); `TextEncoder`/"
+      "`ArrayBuffer` allocates fixed bytes viewed through `Uint8Array` or `DataView` (explicit endianness); `TextEncoder`/`TextDecoder` convert strings cleanly to/from UTF-8 bytes."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `ArrayBuffer` allocates fixed bytes viewed through `Uint8Array` or `DataView` (explicit endianness); `TextEncoder`/`TextDecoder` convert strings cleanly to/from UTF-8 bytes. (Distinguish byte count vs JS string UTF-16 `.length` when enforcing upload/packet limits.)"
@@ -2957,7 +2957,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Functional Purity & Side-Effect Isolation`?",
     "options": [
-      "Separating pure domain calculations (grading, spaced repetition, layout math) from DOM/network I/O keeps modules pr",
+      "Separating pure domain calculations (grading, spaced repetition, layout math) from DOM/network I/O keeps modules predictable and testable under Vitest.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."

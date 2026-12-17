@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { ALL_LABS, LabRenderer, type LabMeta } from "../labs/LabRegistry";
+import { RichText } from "../components/ui/RichText";
 
 const CATEGORIES: ("All" | LabMeta["category"])[] = [
   "All",
@@ -48,7 +49,7 @@ export function LabsPage() {
       </div>
 
       <div className="labs-layout-grid">
-        <aside className="wc-card" style={{ display: "grid", gap: "0.35rem", maxHeight: "620px", overflowY: "auto", alignContent: "start", padding: "0.75rem" }}>
+        <aside className="wc-card" style={{ display: "grid", gap: "0.35rem", alignContent: "start", padding: "0.75rem" }}>
           {filtered.map((lab) => (
             <button
               key={lab.id}
@@ -80,7 +81,7 @@ export function LabsPage() {
               <span className="wc-badge">Interactive Engine Lab</span>
             </div>
             <h2 style={{ fontSize: "var(--text-lg)" }}>{activeLab.title}</h2>
-            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>{activeLab.summary}</p>
+            <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}><RichText text={activeLab.summary} /></p>
           </div>
           <LabRenderer labId={activeLab.id} />
         </section>

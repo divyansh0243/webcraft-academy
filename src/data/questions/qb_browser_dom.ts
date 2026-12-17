@@ -69,7 +69,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `The Document Object Model (DOM) & Nodes vs Elements`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Elements represent HTML tags (`div`, `li`), while text and comments are non-element Nodes; `children` returns eleme",
+      "Elements represent HTML tags (`div`, `li`), while text and comments are non-element Nodes; `children` returns element children only whereas `childNodes` includes whitespace text nodes too.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -146,7 +146,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`getElementById` selects by raw ID (no `#`); `querySelector`/`All` accept any CSS selector returning a static `Node",
+      "`getElementById` selects by raw ID (no `#`); `querySelector`/`All` accept any CSS selector returning a static `NodeList`; `getElementsByClassName`/`TagName` return live `HTMLCollection`s that mutate automatically during loops.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -227,7 +227,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`textContent` gets/sets raw unstyled text safely without reflow or HTML parsing; `innerText` reads CSS-visible rend"
+      "`textContent` gets/sets raw unstyled text safely without reflow or HTML parsing; `innerText` reads CSS-visible rendered text (forcing layout); `innerHTML` parses HTML markup strings."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `textContent` gets/sets raw unstyled text safely without reflow or HTML parsing; `innerText` reads CSS-visible rendered text (forcing layout); `innerHTML` parses HTML markup strings. (Even `<img src=x onerror=alert(1)>` injected via `innerHTML` executes JavaScript cleanly!)"
@@ -300,7 +300,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Creating, Appending, Removing & Replacing Elements`?",
     "options": [
-      "`createElement(tag)` instantiates detached nodes; insert with `append()`, `prepend()`, `before()`, `after()`, `repl",
+      "`createElement(tag)` instantiates detached nodes; insert with `append()`, `prepend()`, `before()`, `after()`, `replaceWith()`, or remove cleanly with `el.remove()` (no parent lookup needed!).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -377,7 +377,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `DOM Traversal (`parentElement`, `closest`, Siblings)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`el.closest(css)` walks upward returning self or nearest matching ancestor; `parentElement`, `nextElementSibling`, ",
+      "`el.closest(css)` walks upward returning self or nearest matching ancestor; `parentElement`, `nextElementSibling`, and `previousElementSibling` walk element relationships skipping text nodes.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -454,7 +454,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Attributes initialize default values; live properties (`value`, `checked`) track user edits; `el.dataset.myKey` map",
+      "Attributes initialize default values; live properties (`value`, `checked`) track user edits; `el.dataset.myKey` maps cleanly to `data-my-key` string attributes.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -535,7 +535,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`classList` manages space-separated classes atomically keeping styling inside stylesheets (CSP safe); batch DOM rea"
+      "`classList` manages space-separated classes atomically keeping styling inside stylesheets (CSP safe); batch DOM reads and writes to avoid forced synchronous layout."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `classList` manages space-separated classes atomically keeping styling inside stylesheets (CSP safe); batch DOM reads and writes to avoid forced synchronous layout. (Reading `el.offsetHeight` inside a loop immediately after writing `el.style.width` forces browser layout recalculation on every iteration!)"
@@ -607,7 +607,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)`?",
     "options": [
-      "Using `DocumentFragment` or array `append(...nodes)` inserts multiple generated elements in a single DOM mutation w",
+      "Using `DocumentFragment` or array `append(...nodes)` inserts multiple generated elements in a single DOM mutation without extra wrapper nodes.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -684,7 +684,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Attributes Security & `matches()` Testing`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`el.matches(selector)` returns boolean membership cleanly; safe DOM APIs avoid `setAttribute('onclick', ...)` or un",
+      "`el.matches(selector)` returns boolean membership cleanly; safe DOM APIs avoid `setAttribute('onclick', ...)` or untrusted `href` assignments.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -840,7 +840,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes ``addEventListener`, Listener Options & Cleanup`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`target.addEventListener(type, listener, options)` registers handlers cleanly; passing an `AbortController` `signal",
+      "`target.addEventListener(type, listener, options)` registers handlers cleanly; passing an `AbortController` `signal` or matching `{ capture }` flag removes listeners without memory leaks.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -917,7 +917,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`input` updates live counters/previews continuously; `change` fires when focus leaves or selects change; `submit` b",
+      "`input` updates live counters/previews continuously; `change` fires when focus leaves or selects change; `submit` belongs to the `<form>` element; `keydown` reads `e.key` (`Escape`, `Enter`).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -994,7 +994,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`event.target` is the deepest origin clicked element, while `event.currentTarget` is the element whose listener is "
+      "`event.target` is the deepest origin clicked element, while `event.currentTarget` is the element whose listener is currently running; most events bubble upward (`focus`/`blur` don't—use `focusin`/`focusout`)."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `event.target` is the deepest origin clicked element, while `event.currentTarget` is the element whose listener is currently running; most events bubble upward (`focus`/`blur` don't—use `focusin`/`focusout`). (Clicking an `<i>` icon inside a `<button>` makes `e.target` the `<i>` while `e.currentTarget` stays `<button>`!)"
@@ -1067,7 +1067,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Event Delegation with `closest()``?",
     "options": [
-      "Event delegation registers a single bubbling listener on a stable container (`#tasks`), locating clicked controls v",
+      "Event delegation registers a single bubbling listener on a stable container (`#tasks`), locating clicked controls via `e.target.closest('button')` and confirming `container.contains(btn)`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1148,7 +1148,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes ``preventDefault()`, `stopPropagation()` & Custom Events`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`e.preventDefault()` cancels cancelable browser actions (like form page navigation); `e.stopPropagation()` halts pa",
+      "`e.preventDefault()` cancels cancelable browser actions (like form page navigation); `e.stopPropagation()` halts parent bubbling; `new CustomEvent('topic:saved', { detail })` broadcasts clean decoupled events.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1225,7 +1225,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Use `setCustomValidity(msg)` to integrate custom checks (matching passwords, trimmed names) into native `:user-inva",
+      "Use `setCustomValidity(msg)` to integrate custom checks (matching passwords, trimmed names) into native `:user-invalid` styling and `reportValidity()`, clearing with `setCustomValidity('')`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1302,7 +1302,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Native `<button type=\"button\">` and `<a href>` supply built-in focus, Space/Enter activation, and screen-reader rol"
+      "Native `<button type=\"button\">` and `<a href>` supply built-in focus, Space/Enter activation, and screen-reader roles automatically."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Native `<button type=\"button\">` and `<a href>` supply built-in focus, Space/Enter activation, and screen-reader roles automatically. (If you ever must build a custom widget, support Arrow keys, Esc, `tabindex`, and ARIA states.)"
@@ -1375,7 +1375,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Debouncing & Throttling High-Frequency Events`?",
     "options": [
-      "Debouncing resets a timer on every call until quiet for `delay` ms (ideal for search inputs & cloud autosave); thro",
+      "Debouncing resets a timer on every call until quiet for `delay` ms (ideal for search inputs & cloud autosave); throttling invokes at most once per `interval` ms (scroll/resize handlers).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1531,7 +1531,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Fetch API Lifecycle & Checking `response.ok``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`fetch(url, options)` returns a Promise resolving to a `Response` stream; it rejects only on network errors/CORS/ab",
+      "`fetch(url, options)` returns a Promise resolving to a `Response` stream; it rejects only on network errors/CORS/aborts, requiring `if (!res.ok)` checks and schema validation before reading `await res.json()`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1608,7 +1608,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Passing `controller.signal` into `fetch(url, { signal })` cancels ongoing requests via `controller.abort()`, avoidi",
+      "Passing `controller.signal` into `fetch(url, { signal })` cancels ongoing requests via `controller.abort()`, avoiding stale state overwrites and timeout hangs.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1685,7 +1685,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`localStorage` persists string key-value preferences across restarts; `sessionStorage` isolates per-tab session sta"
+      "`localStorage` persists string key-value preferences across restarts; `sessionStorage` isolates per-tab session state; `HttpOnly; Secure; SameSite=Lax` Cookies carry server session tokens invisibly to JS."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `localStorage` persists string key-value preferences across restarts; `sessionStorage` isolates per-tab session state; `HttpOnly; Secure; SameSite=Lax` Cookies carry server session tokens invisibly to JS. (Store UI themes (`wc_theme`) in `localStorage`, offline drafts/structured objects in `IndexedDB`, and server sessions in `HttpOnly` cookies.)"
@@ -1762,7 +1762,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `IndexedDB & Cache API Fundamentals`?",
     "options": [
-      "`IndexedDB` provides asynchronous transactional object stores per origin cleanly holding structured JS data offline",
+      "`IndexedDB` provides asynchronous transactional object stores per origin cleanly holding structured JS data offline, while `Cache` API pairs `Request`/`Response` objects for offline assets.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1839,7 +1839,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes ``URL`, `URLSearchParams` & `History` API`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`new URL(raw, base)` parses components cleanly; `URLSearchParams` escapes queries cleanly; `history.pushState` upda",
+      "`new URL(raw, base)` parses components cleanly; `URLSearchParams` escapes queries cleanly; `history.pushState` updates URLs without full page reloads (handled via `popstate`).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1916,7 +1916,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Clipboard (`navigator.clipboard.writeText`), Geolocation (`navigator.geolocation.getCurrentPosition`), and camera p",
+      "Clipboard (`navigator.clipboard.writeText`), Geolocation (`navigator.geolocation.getCurrentPosition`), and camera permissions enforce explicit user gestures and permission prompts—always implement rejection fallbacks.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1993,7 +1993,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`IntersectionObserver` detects element visibility in viewports (lazy loading/infinite scroll); `ResizeObserver` tra"
+      "`IntersectionObserver` detects element visibility in viewports (lazy loading/infinite scroll); `ResizeObserver` tracks container dimension changes; `MutationObserver` watches DOM edits."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `IntersectionObserver` detects element visibility in viewports (lazy loading/infinite scroll); `ResizeObserver` tracks container dimension changes; `MutationObserver` watches DOM edits. (Always `.disconnect()` observers when unmounting components to prevent memory leaks.)"
@@ -2070,7 +2070,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Canvas 2D Graphics vs Vector SVG`?",
     "options": [
-      "`<canvas>` draws immediate pixels via `getContext('2d')` (scale buffer by `devicePixelRatio` for sharp HiDPI lines ",
+      "`<canvas>` draws immediate pixels via `getContext('2d')` (scale buffer by `devicePixelRatio` for sharp HiDPI lines and supply `aria-label` text fallback); wrap temporary transforms in `ctx.save()`/`restore()`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2147,7 +2147,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Web Workers, Service Workers & PWA Fundamentals`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Web Workers run isolated background JS threads communicating via `postMessage` without DOM access; Service Workers ",
+      "Web Workers run isolated background JS threads communicating via `postMessage` without DOM access; Service Workers act as programmable network proxies (HTTPS/localhost only) enabling PWAs + versioned offline caches.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2224,7 +2224,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`EventSource` streams server-to-client text over standard HTTP with automatic reconnects; WebSockets open full-dupl",
+      "`EventSource` streams server-to-client text over standard HTTP with automatic reconnects; WebSockets open full-duplex binary/text sockets—and MUST validate `Origin` on handshake since browsers skip SOP!.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2301,7 +2301,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Core Web Vitals track loading (**LCP <= 2.5s**), interaction responsiveness (**INP <= 200ms**), and visual stabilit"
+      "Core Web Vitals track loading (**LCP <= 2.5s**), interaction responsiveness (**INP <= 200ms**), and visual stability (**CLS <= 0.1**)."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Core Web Vitals track loading (**LCP <= 2.5s**), interaction responsiveness (**INP <= 200ms**), and visual stability (**CLS <= 0.1**). (Deferring non-critical JS, sizing `<img>`/`width`/`height`, batching DOM reads/writes, and code-splitting modules directly raise all three scores.)"
@@ -2378,7 +2378,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`?",
     "options": [
-      "Custom elements extend `HTMLElement` (registered with hyphenated names via `customElements.define`), project childr",
+      "Custom elements extend `HTMLElement` (registered with hyphenated names via `customElements.define`), project children via `<slot>`, and isolate styles via Shadow DOM (style encapsulation, NOT a security sandbox!).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."

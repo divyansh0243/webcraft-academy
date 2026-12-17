@@ -196,7 +196,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Websites vs Webpages & Static vs Dynamic Sites`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "A webpage is a single HTML document served over HTTP(S), whereas a website is a structured collection of linked web",
+      "A webpage is a single HTML document served over HTTP(S), whereas a website is a structured collection of linked webpages sharing an origin; static sites deliver fixed files as stored, while dynamic sites generate personalized responses per request.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -277,7 +277,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Client-server architecture divides responsibilities across a network boundary: the frontend (client) renders UI and",
+      "Client-server architecture divides responsibilities across a network boundary: the frontend (client) renders UI and handles interaction, while the backend (server) enforces business invariants, authentication, and persistence.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -354,7 +354,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "A URL (`scheme://host:port/path?query#fragment`) identifies a resource location; the scheme, host, port, path, and "
+      "A URL (`scheme://host:port/path?query#fragment`) identifies a resource location; the scheme, host, port, path, and query travel over the network, while `#fragment` remains inside the browser."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: A URL (`scheme://host:port/path?query#fragment`) identifies a resource location; the scheme, host, port, path, and query travel over the network, while `#fragment` remains inside the browser. (Parsing URL parts accurately prevents broken relative assets, open redirects, and percent-encoding bugs.)"
@@ -427,7 +427,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Domain Names, DNS, IP Addresses & Ports`?",
     "options": [
-      "DNS (Domain Name System) translates human domain names into IPv4 (`A`) or IPv6 (`AAAA`) addresses; ports (80 HTTP, ",
+      "DNS (Domain Name System) translates human domain names into IPv4 (`A`) or IPv6 (`AAAA`) addresses; ports (80 HTTP, 443 HTTPS) identify which listening server process receives the packet.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -504,7 +504,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `HTTP, HTTPS, Requests, Responses & HTTP/3`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "HTTP is an application-layer request-response protocol; HTTPS wraps HTTP inside TLS for confidentiality, integrity,",
+      "HTTP is an application-layer request-response protocol; HTTPS wraps HTTP inside TLS for confidentiality, integrity, and server domain authentication.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -585,7 +585,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Status codes group outcomes into 1xx (info), 2xx (200 OK, 201 Created, 204 No Content), 3xx (301/302 redirect, 304 ",
+      "Status codes group outcomes into 1xx (info), 2xx (200 OK, 201 Created, 204 No Content), 3xx (301/302 redirect, 304 Not Modified), 4xx (400/401/403/404 client error), and 5xx (500 server error).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -661,7 +661,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "HTTP headers are key-value metadata lines sent before the body; `Cache-Control`, `ETag`, and `If-None-Match` let br"
+      "HTTP headers are key-value metadata lines sent before the body; `Cache-Control`, `ETag`, and `If-None-Match` let browsers reuse unchanged static assets without re-downloading."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: HTTP headers are key-value metadata lines sent before the body; `Cache-Control`, `ETag`, and `If-None-Match` let browsers reuse unchanged static assets without re-downloading. (Misconfigured cache headers cause the classic bug where updated CSS does not appear or sensitive private pages linger.)"
@@ -734,7 +734,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Browsers, Engines & Web Standards (HTML/CSS/JS Trio)`?",
     "options": [
-      "HTML expresses document structure (WHATWG Living Standard), CSS defines visual presentation (W3C CSSWG), and JavaSc",
+      "HTML expresses document structure (WHATWG Living Standard), CSS defines visual presentation (W3C CSSWG), and JavaScript implements behavior (ECMA TC39).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -811,7 +811,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Browser Critical Rendering Pipeline (DOM & CSSOM)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "The rendering pipeline parses HTML into the DOM, parses CSS into the CSSOM, merges visible nodes into the Render Tr",
+      "The rendering pipeline parses HTML into the DOM, parses CSS into the CSSOM, merges visible nodes into the Render Tree, computes Layout geometry, Paints pixels into layers, and Composites on the GPU.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -892,7 +892,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "DevTools Panels (Elements, Console, Network, Sources, Application, Lighthouse) expose the browser's live state—ofte",
+      "DevTools Panels (Elements, Console, Network, Sources, Application, Lighthouse) expose the browser's live state—often differing from raw View Source after parser recovery or DOM scripts run.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -969,7 +969,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Relative paths (`css/style.css`, `../index.html`) resolve from the current file's directory, whereas root-relative "
+      "Relative paths (`css/style.css`, `../index.html`) resolve from the current file's directory, whereas root-relative paths (`/css/style.css`) resolve from the web server root."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Relative paths (`css/style.css`, `../index.html`) resolve from the current file's directory, whereas root-relative paths (`/css/style.css`) resolve from the web server root. (Root-relative `/style.css` breaks when opening files via `file://`, which is why serving over HTTP via Live Server or `python3 -m http.server` matters.)"
@@ -1042,7 +1042,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Project Organization & Basic Git Workflow`?",
     "options": [
-      "Standard multi-page project layout (`index.html`, `about.html`, `contact.html`, `css/style.css`, `js/script.js`, `i",
+      "Standard multi-page project layout (`index.html`, `about.html`, `contact.html`, `css/style.css`, `js/script.js`, `images/`, `assets/`) paired with Git commits provides clean asset boundaries and version rollback.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1119,7 +1119,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `HTML Document Structure & DOCTYPE Modes`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<!DOCTYPE html>` instructs the browser parser to render in Standards Mode rather than legacy Quirks Mode, wrapping",
+      "`<!DOCTYPE html>` instructs the browser parser to render in Standards Mode rather than legacy Quirks Mode, wrapping metadata in `<head>` and visible content in `<body>` inside `<html lang=\"en\">`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1200,7 +1200,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "An HTML element consists of a start tag (`<tag>`), optional attributes, content/children, and a matching end tag (`",
+      "An HTML element consists of a start tag (`<tag>`), optional attributes, content/children, and a matching end tag (`</tag>`), parsed into a DOM node.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1277,7 +1277,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Attributes configure elements inside start tags; boolean attributes (`disabled`, `required`, `hidden`, `defer`, `ch"
+      "Attributes configure elements inside start tags; boolean attributes (`disabled`, `required`, `hidden`, `defer`, `checked`) evaluate true whenever present regardless of value text."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Attributes configure elements inside start tags; boolean attributes (`disabled`, `required`, `hidden`, `defer`, `checked`) evaluate true whenever present regardless of value text. (Writing `disabled=\"false\"` still disables a button—boolean attributes are turned off only by removing the attribute.)"
@@ -1350,7 +1350,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Global Attributes (id, class, data-*, hidden, inert)`?",
     "options": [
-      "Global attributes (`id`, `class`, `title`, `hidden`, `lang`, `dir`, `tabindex`, `data-*`, `inert`) attach unique id",
+      "Global attributes (`id`, `class`, `title`, `hidden`, `lang`, `dir`, `tabindex`, `data-*`, `inert`) attach unique identity, shared classes, metadata, focus rules, or disabled interaction subtrees to any element.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1427,7 +1427,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Void Elements (Self-Closing vs Div Mistakes)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Void elements (`area`, `base`, `br`, `col`, `embed`, `hr`, `img`, `input`, `link`, `meta`, `source`, `track`, `wbr`",
+      "Void elements (`area`, `base`, `br`, `col`, `embed`, `hr`, `img`, `input`, `link`, `meta`, `source`, `track`, `wbr`) cannot have children or closing tags in HTML5.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1508,7 +1508,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Content models specify legal parent-child relationships in WHATWG HTML; for example `<p>` accepts phrasing content ",
+      "Content models specify legal parent-child relationships in WHATWG HTML; for example `<p>` accepts phrasing content only, and interactive controls (`<a>`, `<button>`) cannot nest inside each other.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1584,7 +1584,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "HTML comments (`<!-- ... -->`) document intent in source markup without rendering, cannot be nested, and remain ful"
+      "HTML comments (`<!-- ."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: HTML comments (`<!-- ... -->`) document intent in source markup without rendering, cannot be nested, and remain fully visible in View Source. (Developers accidentally leak TODO admin routes, internal API hostnames, or test passwords in unstripped comments.)"
@@ -1657,7 +1657,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `HTML Entities & Output Encoding Foundations`?",
     "options": [
-      "Character references (`&lt;`, `&gt;`, `&amp;`, `&quot;`, `&#39;`, `&copy;`, `&nbsp;`, `&#8377;`) represent reserved",
+      "Character references (`&lt;`, `&gt;`, `&amp;`, `&quot;`, `&#39;`, `&copy;`, `&nbsp;`, `&#8377;`) represent reserved or special Unicode symbols unambiguously.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1734,7 +1734,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Document Language (`lang`), Direction (`dir`) & Charset`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<meta charset=\"UTF-8\">` must appear within the first 1024 bytes, `<html lang=\"en\">` sets BCP-47 pronunciation/hype",
+      "`<meta charset=\"UTF-8\">` must appear within the first 1024 bytes, `<html lang=\"en\">` sets BCP-47 pronunciation/hypenation hints, and `dir=\"ltr|rtl|auto\"` controls text flow.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1815,7 +1815,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Metadata elements (`<title>`, `<meta name=\"viewport\">`, `<meta name=\"description\">`, `<link rel=\"icon\">`, `<link re",
+      "Metadata elements (`<title>`, `<meta name=\"viewport\">`, `<meta name=\"description\">`, `<link rel=\"icon\">`, `<link rel=\"stylesheet\">`) configure document behavior, SEO snippets, mobile scaling, and asset loading.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1892,7 +1892,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`defer` downloads scripts in parallel and executes them in document order after HTML parsing completes; `async` run"
+      "`defer` downloads scripts in parallel and executes them in document order after HTML parsing completes; `async` runs immediately upon arrival out of order; `type=\"module\"` defers automatically with ES module scope."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `defer` downloads scripts in parallel and executes them in document order after HTML parsing completes; `async` runs immediately upon arrival out of order; `type=\"module\"` defers automatically with ES module scope. (Placing `<script src=\"app.js\" defer>` in `<head>` prevents null DOM queries without blocking rendering.)"
@@ -1965,7 +1965,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Block vs Inline Elements, HTML Parsing & Error Recovery`?",
     "options": [
-      "Block-level/flow elements start new vertical lines spanning available width, while inline/phrasing elements sit ins",
+      "Block-level/flow elements start new vertical lines spanning available width, while inline/phrasing elements sit inside text runs; WHATWG parsing recovers malformed markup deterministically without halting.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2042,7 +2042,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Headings (`<h1>` through `<h6>`) establish hierarchical document structure; `<hgroup>` pairs a primary heading with",
+      "Headings (`<h1>` through `<h6>`) establish hierarchical document structure; `<hgroup>` pairs a primary heading with secondary taglines.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2123,7 +2123,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<p>` encloses a prose paragraph, `<br>` forces a semantic line break inside content (address/poem), `<hr>` denotes",
+      "`<p>` encloses a prose paragraph, `<br>` forces a semantic line break inside content (address/poem), `<hr>` denotes a thematic break, and `<wbr>` suggests safe wrap points in long strings.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2200,7 +2200,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<strong>` conveys urgent importance and `<em>` marks vocal stress (changing sentence meaning), while `<b>` highlig"
+      "`<strong>` conveys urgent importance and `<em>` marks vocal stress (changing sentence meaning), while `<b>` highlights keywords without importance and `<i>` marks alternate voice/technical terms; `<mark>` highlights reference matches."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `<strong>` conveys urgent importance and `<em>` marks vocal stress (changing sentence meaning), while `<b>` highlights keywords without importance and `<i>` marks alternate voice/technical terms; `<mark>` highlights reference matches. (Screen readers can modulate intonation on `<em>` and `<strong>`.)"
@@ -2273,7 +2273,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Superscript, Subscript, Inserted & Deleted Text`?",
     "options": [
-      "`<sub>` and `<sup>` format chemical/mathematical sub- and superscripts; `<del>` and `<ins>` record document edits, ",
+      "`<sub>` and `<sup>` format chemical/mathematical sub- and superscripts; `<del>` and `<ins>` record document edits, while `<s>` marks no-longer-accurate text.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2350,7 +2350,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<q>` handles inline quotes, `<blockquote>` cites long blocks with `cite` URL, `<cite>` names a creative work, `<ab",
+      "`<q>` handles inline quotes, `<blockquote>` cites long blocks with `cite` URL, `<cite>` names a creative work, `<abbr title>` expands acronyms, and `<time datetime>` encodes ISO dates.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2431,7 +2431,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<code>` marks code fragments, `<kbd>` marks user keystrokes, `<samp>` marks sample program output, `<var>` marks v",
+      "`<code>` marks code fragments, `<kbd>` marks user keystrokes, `<samp>` marks sample program output, `<var>` marks variables, and `<pre>` preserves whitespace and line breaks.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2507,7 +2507,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "The `<a>` anchor with an `href` destination enables keyboard-focusable navigation; external `_blank` links must inc"
+      "The `<a>` anchor with an `href` destination enables keyboard-focusable navigation; external `_blank` links must include `rel=\"noopener noreferrer\"` against reverse tabnabbing."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: The `<a>` anchor with an `href` destination enables keyboard-focusable navigation; external `_blank` links must include `rel=\"noopener noreferrer\"` against reverse tabnabbing. (An `<a>` without `href` isn't focusable, and clicking an `<a href=\"#\">` action triggers a page jump—use `<button>` for actions.)"
@@ -2580,7 +2580,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Download Links & Safe URL Validation`?",
     "options": [
-      "`download=\"filename.ext\"` prompts the browser to save same-origin resources; dynamic `href` targets must allow-list",
+      "`download=\"filename.ext\"` prompts the browser to save same-origin resources; dynamic `href` targets must allow-list `http:`/`https:` schemes to reject `javascript:` payloads.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2657,7 +2657,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Images, Meaningful `alt` Text & `<figure>` / `<figcaption>``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<img src alt width height loading=\"lazy\">` embeds raster/vector graphics with reserved aspect dimensions to avoid ",
+      "`<img src alt width height loading=\"lazy\">` embeds raster/vector graphics with reserved aspect dimensions to avoid CLS; `<figure>` + `<figcaption>` binds self-contained media to its caption.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2738,7 +2738,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`srcset` + `sizes` lets the browser pick the best resolution for the viewport/DPR, while `<picture>` with `<source>",
+      "`srcset` + `sizes` lets the browser pick the best resolution for the viewport/DPR, while `<picture>` with `<source>` provides art-direction cropping and modern format fallbacks (`AVIF`/`WebP`).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2815,7 +2815,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<audio>` and `<video>` take `controls`, `preload`, and nested `<source>` fallbacks; `<track kind=\"captions\" srclan"
+      "`<audio>` and `<video>` take `controls`, `preload`, and nested `<source>` fallbacks; `<track kind=\"captions\" srclang=\"en\" label=\"English\">` delivers WebVTT captions."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `<audio>` and `<video>` take `controls`, `preload`, and nested `<source>` fallbacks; `<track kind=\"captions\" srclang=\"en\" label=\"English\">` delivers WebVTT captions. (Unmuted `autoplay` annoys users and is blocked by browsers; captions are essential WCAG compliance.)"
@@ -2888,7 +2888,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`?",
     "options": [
-      "`<img usemap=\"#name\">` pairs with `<map name=\"name\">` and `<area shape coords href alt>` to create coordinate regio",
+      "`<img usemap=\"#name\">` pairs with `<map name=\"name\">` and `<area shape coords href alt>` to create coordinate regions with text links as fallback.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2965,7 +2965,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Sandboxed `<iframe>` & Safe Embeds (`<object>`/`<embed>`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<iframe>` nests another HTML document; adding `sandbox` drops privileges (scripts, forms, popups, same-origin) unl",
+      "`<iframe>` nests another HTML document; adding `sandbox` drops privileges (scripts, forms, popups, same-origin) unless explicitly re-enabled.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3046,7 +3046,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<svg viewBox=\"0 0 w h\">` embeds resolution-independent shapes (`<rect>`, `<circle>`, `<path>`, `<line>`) inspectab",
+      "`<svg viewBox=\"0 0 w h\">` embeds resolution-independent shapes (`<rect>`, `<circle>`, `<path>`, `<line>`) inspectable in the DOM and themeable via CSS `currentColor`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3198,7 +3198,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<ol>` renders sequential items controlled by `start`, `type` (`1`, `a`, `A`, `i`, `I`), `reversed`, or per-item `v",
+      "`<ol>` renders sequential items controlled by `start`, `type` (`1`, `a`, `A`, `i`, `I`), `reversed`, or per-item `value` attributes.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3275,7 +3275,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<dl>` pairs terms (`<dt>`) with one or more descriptions (`<dd>`), ideal for definitions and metadata key-value ta"
+      "`<dl>` pairs terms (`<dt>`) with one or more descriptions (`<dd>`), ideal for definitions and metadata key-value tables."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `<dl>` pairs terms (`<dt>`) with one or more descriptions (`<dd>`), ideal for definitions and metadata key-value tables. (Preserves clear term-definition pairing cleanly without table overhead.)"
@@ -3352,7 +3352,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Nested Lists & Multi-Level Navigation Menus`?",
     "options": [
-      "A nested list must always be placed inside an `<li>` element of its parent `<ul>` or `<ol>`, never directly as a si",
+      "A nested list must always be placed inside an `<li>` element of its parent `<ul>` or `<ol>`, never directly as a sibling inside `<ul>`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -3428,7 +3428,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<table>` wraps an optional descriptive `<caption>`, table rows (`<tr>`), semantic header cells (`<th>`), and data ",
+      "`<table>` wraps an optional descriptive `<caption>`, table rows (`<tr>`), semantic header cells (`<th>`), and data cells (`<td>`).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3505,7 +3505,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<thead>` holds column headings, `<tbody>` wraps main data rows, `<tfoot>` holds column totals, and `<colgroup>`/`<",
+      "`<thead>` holds column headings, `<tbody>` wraps main data rows, `<tfoot>` holds column totals, and `<colgroup>`/`<col>` style whole columns cleanly.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3582,7 +3582,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`colspan=\"n\"` merges a cell horizontally across `n` columns; `rowspan=\"n\"` merges vertically across `n` rows—omitti"
+      "`colspan=\"n\"` merges a cell horizontally across `n` columns; `rowspan=\"n\"` merges vertically across `n` rows—omitting displaced cells in subsequent rows."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `colspan=\"n\"` merges a cell horizontally across `n` columns; `rowspan=\"n\"` merges vertically across `n` rows—omitting displaced cells in subsequent rows. (Counting merged slots accurately prevents shifted, ragged table columns.)"
@@ -3659,7 +3659,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`?",
     "options": [
-      "`scope=\"col|row|colgroup|rowgroup\"` maps headers to cells in assistive tech; complex multi-level headers use `heade",
+      "`scope=\"col|row|colgroup|rowgroup\"` maps headers to cells in assistive tech; complex multi-level headers use `headers=\"id1 id2\"`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -3736,7 +3736,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Responsive Data Tables on Mobile Viewports`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Wrap wide tables in a scrollable `<div class=\"table-wrap\">` with `overflow-x: auto`, or stack cells below a breakpo",
+      "Wrap wide tables in a scrollable `<div class=\"table-wrap\">` with `overflow-x: auto`, or stack cells below a breakpoint using `data-label` + `td::before { content: attr(data-label) }`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3813,7 +3813,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Production academic tables integrate `<caption>`, `<thead>`/`<tbody>`/`<tfoot>`, `scope`, `border-collapse`, and mo",
+      "Production academic tables integrate `<caption>`, `<thead>`/`<tbody>`/`<tfoot>`, `scope`, `border-collapse`, and mobile overflow containers.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3888,7 +3888,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Form Structure, `action`, `method`, `name` & `value``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<form action method>` defines where and how inputs submit; only non-disabled controls with a `name` attribute (and",
+      "`<form action method>` defines where and how inputs submit; only non-disabled controls with a `name` attribute (and checked boxes/radios) are transmitted.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3969,7 +3969,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`GET` appends form data to the URL query string (bookmarkable, ~2000 char practical cap, logged in browser history)",
+      "`GET` appends form data to the URL query string (bookmarkable, ~2000 char practical cap, logged in browser history); `POST` sends data in the HTTP request body using `application/x-www-form-urlencoded` or `multipart/form-data`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4046,7 +4046,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<label for=\"id\">` (or wrapping `<label><input> Text</label>`) binds text to a control, enlarging touch target area"
+      "`<label for=\"id\">` (or wrapping `<label><input> Text</label>`) binds text to a control, enlarging touch target area and informing screen readers; `<fieldset>` + `<legend>` groups related controls like radios."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `<label for=\"id\">` (or wrapping `<label><input> Text</label>`) binds text to a control, enlarging touch target area and informing screen readers; `<fieldset>` + `<legend>` groups related controls like radios. (Clicking the label text focuses inputs or toggles checkboxes automatically.)"
@@ -4119,7 +4119,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Text, Password, Email, URL, Search, Tel & Number Inputs`?",
     "options": [
-      "Typed inputs (`text`, `password`, `email`, `number`, `tel`, `url`, `search`) adapt keyboard layout, masking, and bu",
+      "Typed inputs (`text`, `password`, `email`, `number`, `tel`, `url`, `search`) adapt keyboard layout, masking, and built-in validation rules; combine `inputmode` and `autocomplete` for mobile polish.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -4196,7 +4196,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Checkboxes & Radio Buttons (`checked`, Grouping)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Sharing the same `name` groups `<input type=\"radio\">` controls into one mutually exclusive selection, whereas `<inp",
+      "Sharing the same `name` groups `<input type=\"radio\">` controls into one mutually exclusive selection, whereas `<input type=\"checkbox\">` toggles independent booleans.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4277,7 +4277,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`date`, `time`, `datetime-local` emit standardized ISO strings; `color` emits `#rrggbb`; `range` slides numbers (pa",
+      "`date`, `time`, `datetime-local` emit standardized ISO strings; `color` emits `#rrggbb`; `range` slides numbers (paired with `<output>`); `hidden` stores non-visible form values (never secrets or trusted prices).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4353,7 +4353,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<input type=\"file\" accept multiple>` selects client files; `accept` is merely a UI hint so servers must validate f"
+      "`<input type=\"file\" accept multiple>` selects client files; `accept` is merely a UI hint so servers must validate file size, magic bytes, randomized storage filenames, and non-executable paths."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `<input type=\"file\" accept multiple>` selects client files; `accept` is merely a UI hint so servers must validate file size, magic bytes, randomized storage filenames, and non-executable paths. (Uploading `.html` or `.svg` directly into a served origin executes stored XSS scripts.)"
@@ -4426,7 +4426,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes ``<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>``?",
     "options": [
-      "`<select>` creates a dropdown list (`<optgroup>` groups `<option>`s); `<datalist>` offers filterable suggestions at",
+      "`<select>` creates a dropdown list (`<optgroup>` groups `<option>`s); `<datalist>` offers filterable suggestions attached via `list=\"id\"`; `<textarea>` handles multi-line prose.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -4503,7 +4503,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`<button type=\"submit|reset|button\">` sets action intent; `disabled` dims, blocks focus, and omits values from subm",
+      "`<button type=\"submit|reset|button\">` sets action intent; `disabled` dims, blocks focus, and omits values from submission, while `readonly` preserves focus and transmits values.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4584,7 +4584,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "HTML5 validation rules prevent form submission on invalid fields and expose `:valid`, `:invalid`, and modern `:user",
+      "HTML5 validation rules prevent form submission on invalid fields and expose `:valid`, `:invalid`, and modern `:user-invalid` CSS pseudo-classes.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4661,7 +4661,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`new FormData(form)` extracts name/value pairs of enabled successful controls; `checkValidity()`, `reportValidity()"
+      "`new FormData(form)` extracts name/value pairs of enabled successful controls; `checkValidity()`, `reportValidity()`, and `setCustomValidity(msg)` coordinate custom rules."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `new FormData(form)` extracts name/value pairs of enabled successful controls; `checkValidity()`, `reportValidity()`, and `setCustomValidity(msg)` coordinate custom rules. (Calling `form.submit()` directly skips `submit` event listeners and validation—prefer `form.requestSubmit()`.)"
@@ -4734,7 +4734,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Placeholder, `autocomplete` Tokens & Accessible Error Messages`?",
     "options": [
-      "Standardized `autocomplete` tokens (`username`, `current-password`, `new-password`, `one-time-code`) satisfy WCAG 1",
+      "Standardized `autocomplete` tokens (`username`, `current-password`, `new-password`, `one-time-code`) satisfy WCAG 1.3.5; `aria-invalid=\"true\"` + `aria-describedby` announce errors cleanly.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -4811,7 +4811,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Multipart Uploads, Rate Limits & Form Security`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Attackers using cURL or DevTools delete client attributes trivially; servers must re-validate all types, bounds, CS",
+      "Attackers using cURL or DevTools delete client attributes trivially; servers must re-validate all types, bounds, CSRF tokens, rate limits, and issue generic authentication errors.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4892,7 +4892,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "A complete production form combines accessible `<label>` pairing, `<fieldset>` grouping, typed inputs with `autocom",
+      "A complete production form combines accessible `<label>` pairing, `<fieldset>` grouping, typed inputs with `autocomplete`, `:user-invalid` feedback, and a `role=\"status\"` live confirmation message.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4967,7 +4967,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Document Landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Landmark elements (`<header>`, `<nav>`, `<main>`, `<footer>`, `<aside>`, `<search>`) expose structural regions auto",
+      "Landmark elements (`<header>`, `<nav>`, `<main>`, `<footer>`, `<aside>`, `<search>`) expose structural regions automatically to assistive technology.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -5044,7 +5044,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<article>` represents self-contained syndicatable content (blog post, product card); `<section>` groups related th",
+      "`<article>` represents self-contained syndicatable content (blog post, product card); `<section>` groups related thematic content with a heading; `<aside>` holds tangential sidebar context; `<div>` serves purely for styling hooks.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -5121,7 +5121,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`<figure>`/`<figcaption>` pair illustrations or code blocks with captions; `<address>` gives contact info; `<progre"
+      "`<figure>`/`<figcaption>` pair illustrations or code blocks with captions; `<address>` gives contact info; `<progress>` tracks completion while `<meter>` measures scalar ranges (like disk quota or mastery)."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `<figure>`/`<figcaption>` pair illustrations or code blocks with captions; `<address>` gives contact info; `<progress>` tracks completion while `<meter>` measures scalar ranges (like disk quota or mastery). (Built-in widgets announce exact percentage values accessibly.)"
@@ -5198,7 +5198,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Native Interactive Widgets: `<details>` & `<summary>``?",
     "options": [
-      "`<details>` creates an accessible expandable disclosure panel toggled via `<summary>`; sharing a `name` attribute l",
+      "`<details>` creates an accessible expandable disclosure panel toggled via `<summary>`; sharing a `name` attribute links multiple `<details>` into a mutually exclusive accordion.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -5274,7 +5274,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Native `<dialog>` Modals, `popover` & `<template>``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`dialog.showModal()` places the modal in the browser's top layer above every `z-index`, traps focus, marks backgrou",
+      "`dialog.showModal()` places the modal in the browser's top layer above every `z-index`, traps focus, marks background `inert`, and closes on `Esc`; `popover` builds auto-dismissing menus/tooltips declaratively.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -5351,7 +5351,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "WCAG organizes accessibility under four principles: Perceivable (alt text, 4.5:1 contrast), Operable (keyboard supp",
+      "WCAG organizes accessibility under four principles: Perceivable (alt text, 4.5:1 contrast), Operable (keyboard support, visible focus), Understandable (`lang`, clear errors), and Robust (valid HTML/ARIA).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -5428,7 +5428,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Natural tab order matches DOM source order; `tabindex=\"0\"` inserts an element into tab flow, `tabindex=\"-1\"` permit"
+      "Natural tab order matches DOM source order; `tabindex=\"0\"` inserts an element into tab flow, `tabindex=\"-1\"` permits script focus (e.g."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Natural tab order matches DOM source order; `tabindex=\"0\"` inserts an element into tab flow, `tabindex=\"-1\"` permits script focus (e.g. skip-link targets), and positive `tabindex` should be avoided. (Visual CSS reordering (`order` or `flex-direction: row-reverse`) does not update keyboard navigation order.)"
@@ -5505,7 +5505,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `ARIA Fundamentals & First Rule of ARIA`?",
     "options": [
-      "The First Rule of ARIA states: always prefer native HTML (`<button>`, `<details>`, `<dialog>`) before adding `role`",
+      "The First Rule of ARIA states: always prefer native HTML (`<button>`, `<details>`, `<dialog>`) before adding `role`, `aria-label`, `aria-expanded`, `aria-describedby`, or `aria-live`; wrong ARIA lies to screen readers.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -5582,7 +5582,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `HTML SEO, Open Graph & JSON-LD Structured Data`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Structured data embeds `application/ld+json` schemas (`Article`, `Course`, `FAQPage`) paired with unique `<title>`,",
+      "Structured data embeds `application/ld+json` schemas (`Article`, `Course`, `FAQPage`) paired with unique `<title>`, `rel=\"canonical\"`, and `og:*` tags for rich search cards.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -5659,7 +5659,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Verification combines W3C Nu HTML validation, Lighthouse/axe audits (which detect ~30–40% of issues), 400% browser ",
+      "Verification combines W3C Nu HTML validation, Lighthouse/axe audits (which detect ~30–40% of issues), 400% browser zoom checks, and real keyboard-only walkthroughs.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -5736,7 +5736,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Accessible widgets connect controls and panels via `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, and `role=\"stat"
+      "Accessible widgets connect controls and panels via `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, and `role=\"status\"` (`aria-live=\"polite\"`) for feedback."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Accessible widgets connect controls and panels via `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, and `role=\"status\"` (`aria-live=\"polite\"`) for feedback. (Visual highlighting of active tabs is invisible to screen readers without `aria-selected`.)"
@@ -5813,7 +5813,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)`?",
     "options": [
-      "XML requires a single root, quoted attributes, case-sensitive matching tags, and zero unclosed elements (rejecting ",
+      "XML requires a single root, quoted attributes, case-sensitive matching tags, and zero unclosed elements (rejecting malformed documents with fatal parse errors), whereas HTML5 applies standardized error recovery.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."

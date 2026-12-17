@@ -39,27 +39,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!DOCTYPE html>",
-        "explanation": "Executes or declares `<!DOCTYPE html>` as part of `HTML Document Structure & DOCTYPE Modes`."
+        "explanation": "Declares or executes line 1 cleanly for HTML Document Structure & DOCTYPE Modes."
       },
       {
         "line": "<html lang=\"en\">",
-        "explanation": "Executes or declares `<html lang=\"en\">` as part of `HTML Document Structure & DOCTYPE Modes`."
+        "explanation": "Declares or executes line 2 cleanly for HTML Document Structure & DOCTYPE Modes."
       },
       {
         "line": "<head>",
-        "explanation": "Executes or declares `<head>` as part of `HTML Document Structure & DOCTYPE Modes`."
+        "explanation": "Declares or executes line 3 cleanly for HTML Document Structure & DOCTYPE Modes."
       },
       {
         "line": "<meta charset=\"UTF-8\">",
-        "explanation": "Executes or declares `<meta charset=\"UTF-8\">` as part of `HTML Document Structure & DOCTYPE Modes`."
+        "explanation": "Declares or executes line 4 cleanly for HTML Document Structure & DOCTYPE Modes."
       },
       {
         "line": "<title>My First Page</title>",
-        "explanation": "Executes or declares `<title>My First Page</title>` as part of `HTML Document Structure & DOCTYPE Modes`."
+        "explanation": "Declares or executes line 5 cleanly for HTML Document Structure & DOCTYPE Modes."
       },
       {
         "line": "</head>",
-        "explanation": "Executes or declares `</head>` as part of `HTML Document Structure & DOCTYPE Modes`."
+        "explanation": "Declares or executes line 6 cleanly for HTML Document Structure & DOCTYPE Modes."
       }
     ],
     "whenAndWhere": [
@@ -236,7 +236,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `HTML Document Structure & DOCTYPE Modes`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<!DOCTYPE html>` instructs the browser parser to render in Standards Mode rather than legacy Quirks Mode, wrapping",
+        "`<!DOCTYPE html>` instructs the browser parser to render in Standards Mode rather than legacy Quirks Mode, wrapping metadata in `<head>` and visible content in `<body>` inside `<html lang=\"en\">`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -285,7 +285,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p class=\"lead\">This complete paragraph from start to end tag is one <strong>element</strong>.</p>",
-        "explanation": "Executes or declares `<p class=\"lead\">This complete paragraph from start t` as part of `Tags vs Elements, Opening & Closing Pairs`."
+        "explanation": "Declares or executes line 1 cleanly for Tags vs Elements, Opening & Closing Pairs."
       }
     ],
     "whenAndWhere": [
@@ -461,7 +461,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "An HTML element consists of a start tag (`<tag>`), optional attributes, content/children, and a matching end tag (`",
+        "An HTML element consists of a start tag (`<tag>`), optional attributes, content/children, and a matching end tag (`</tag>`), parsed into a DOM node.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -508,11 +508,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<button type=\"button\" id=\"save-btn\" class=\"btn\" disabled>Locked</button>",
-        "explanation": "Executes or declares `<button type=\"button\" id=\"save-btn\" class=\"btn\" disa` as part of `Attributes, Quoted Values & Boolean Attributes`."
+        "explanation": "Declares or executes line 1 cleanly for Attributes, Quoted Values & Boolean Attributes."
       },
       {
         "line": "<input type=\"email\" required placeholder=\"you@example.edu\">",
-        "explanation": "Executes or declares `<input type=\"email\" required placeholder=\"you@exampl` as part of `Attributes, Quoted Values & Boolean Attributes`."
+        "explanation": "Declares or executes line 2 cleanly for Attributes, Quoted Values & Boolean Attributes."
       }
     ],
     "whenAndWhere": [
@@ -692,7 +692,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Attributes configure elements inside start tags; boolean attributes (`disabled`, `required`, `hidden`, `defer`, `ch"
+        "Attributes configure elements inside start tags; boolean attributes (`disabled`, `required`, `hidden`, `defer`, `checked`) evaluate true whenever present regardless of value text."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Attributes configure elements inside start tags; boolean attributes (`disabled`, `required`, `hidden`, `defer`, `checked`) evaluate true whenever present regardless of value text. (Writing `disabled=\"false\"` still disables a button—boolean attributes are turned off only by removing the attribute.)"
@@ -738,19 +738,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<section id=\"profile-card\" class=\"card active\" data-student-id=\"cse-104\" lang=\"en\">",
-        "explanation": "Executes or declares `<section id=\"profile-card\" class=\"card active\" data-` as part of `Global Attributes (id, class, data-*, hidden, inert)`."
+        "explanation": "Declares or executes line 1 cleanly for Global Attributes (id, class, data-*, hidden, inert)."
       },
       {
         "line": "<h2>Asha Rao</h2>",
-        "explanation": "Executes or declares `<h2>Asha Rao</h2>` as part of `Global Attributes (id, class, data-*, hidden, inert)`."
+        "explanation": "Declares or executes line 2 cleanly for Global Attributes (id, class, data-*, hidden, inert)."
       },
       {
         "line": "<p hidden>Draft note</p>",
-        "explanation": "Executes or declares `<p hidden>Draft note</p>` as part of `Global Attributes (id, class, data-*, hidden, inert)`."
+        "explanation": "Declares or executes line 3 cleanly for Global Attributes (id, class, data-*, hidden, inert)."
       },
       {
         "line": "</section>",
-        "explanation": "Executes or declares `</section>` as part of `Global Attributes (id, class, data-*, hidden, inert)`."
+        "explanation": "Declares or executes line 4 cleanly for Global Attributes (id, class, data-*, hidden, inert)."
       }
     ],
     "whenAndWhere": [
@@ -926,7 +926,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Global Attributes (id, class, data-*, hidden, inert)`?",
       "options": [
-        "Global attributes (`id`, `class`, `title`, `hidden`, `lang`, `dir`, `tabindex`, `data-*`, `inert`) attach unique id",
+        "Global attributes (`id`, `class`, `title`, `hidden`, `lang`, `dir`, `tabindex`, `data-*`, `inert`) attach unique identity, shared classes, metadata, focus rules, or disabled interaction subtrees to any element.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -975,15 +975,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<label for=\"u\">Username</label><br>",
-        "explanation": "Executes or declares `<label for=\"u\">Username</label><br>` as part of `Void Elements (Self-Closing vs Div Mistakes)`."
+        "explanation": "Declares or executes line 1 cleanly for Void Elements (Self-Closing vs Div Mistakes)."
       },
       {
         "line": "<input id=\"u\" type=\"text\">",
-        "explanation": "Executes or declares `<input id=\"u\" type=\"text\">` as part of `Void Elements (Self-Closing vs Div Mistakes)`."
+        "explanation": "Declares or executes line 2 cleanly for Void Elements (Self-Closing vs Div Mistakes)."
       },
       {
         "line": "<hr>",
-        "explanation": "Executes or declares `<hr>` as part of `Void Elements (Self-Closing vs Div Mistakes)`."
+        "explanation": "Declares or executes line 3 cleanly for Void Elements (Self-Closing vs Div Mistakes)."
       }
     ],
     "whenAndWhere": [
@@ -1160,7 +1160,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Void Elements (Self-Closing vs Div Mistakes)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Void elements (`area`, `base`, `br`, `col`, `embed`, `hr`, `img`, `input`, `link`, `meta`, `source`, `track`, `wbr`",
+        "Void elements (`area`, `base`, `br`, `col`, `embed`, `hr`, `img`, `input`, `link`, `meta`, `source`, `track`, `wbr`) cannot have children or closing tags in HTML5.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1208,19 +1208,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<article>",
-        "explanation": "Executes or declares `<article>` as part of `HTML Nesting Rules & Content Models (Ch 35)`."
+        "explanation": "Declares or executes line 1 cleanly for HTML Nesting Rules & Content Models (Ch 35)."
       },
       {
         "line": "<h2>Notice</h2>",
-        "explanation": "Executes or declares `<h2>Notice</h2>` as part of `HTML Nesting Rules & Content Models (Ch 35)`."
+        "explanation": "Declares or executes line 2 cleanly for HTML Nesting Rules & Content Models (Ch 35)."
       },
       {
         "line": "<p>Read the <strong>guidelines</strong> carefully.</p>",
-        "explanation": "Executes or declares `<p>Read the <strong>guidelines</strong> carefully.</` as part of `HTML Nesting Rules & Content Models (Ch 35)`."
+        "explanation": "Declares or executes line 3 cleanly for HTML Nesting Rules & Content Models (Ch 35)."
       },
       {
         "line": "</article>",
-        "explanation": "Executes or declares `</article>` as part of `HTML Nesting Rules & Content Models (Ch 35)`."
+        "explanation": "Declares or executes line 4 cleanly for HTML Nesting Rules & Content Models (Ch 35)."
       }
     ],
     "whenAndWhere": [
@@ -1398,7 +1398,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Content models specify legal parent-child relationships in WHATWG HTML; for example `<p>` accepts phrasing content ",
+        "Content models specify legal parent-child relationships in WHATWG HTML; for example `<p>` accepts phrasing content only, and interactive controls (`<a>`, `<button>`) cannot nest inside each other.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1445,19 +1445,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<!-- Primary curriculum container -->",
-        "explanation": "Executes or declares `<!-- Primary curriculum container -->` as part of `HTML Comments & Production Security Hygiene`."
+        "explanation": "Declares or executes line 1 cleanly for HTML Comments & Production Security Hygiene."
       },
       {
         "line": "<main id=\"courses\">",
-        "explanation": "Executes or declares `<main id=\"courses\">` as part of `HTML Comments & Production Security Hygiene`."
+        "explanation": "Declares or executes line 2 cleanly for HTML Comments & Production Security Hygiene."
       },
       {
         "line": "<p>HTML Core Track</p>",
-        "explanation": "Executes or declares `<p>HTML Core Track</p>` as part of `HTML Comments & Production Security Hygiene`."
+        "explanation": "Declares or executes line 3 cleanly for HTML Comments & Production Security Hygiene."
       },
       {
         "line": "</main>",
-        "explanation": "Executes or declares `</main>` as part of `HTML Comments & Production Security Hygiene`."
+        "explanation": "Declares or executes line 4 cleanly for HTML Comments & Production Security Hygiene."
       }
     ],
     "whenAndWhere": [
@@ -1636,7 +1636,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "HTML comments (`<!-- ... -->`) document intent in source markup without rendering, cannot be nested, and remain ful"
+        "HTML comments (`<!-- ."
       ],
       "correctIndex": 3,
       "explanation": "Correct: HTML comments (`<!-- ... -->`) document intent in source markup without rendering, cannot be nested, and remain fully visible in View Source. (Developers accidentally leak TODO admin routes, internal API hostnames, or test passwords in unstripped comments.)"
@@ -1682,7 +1682,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p>Write <code>&lt;p&gt;Hello&lt;/p&gt;</code> &mdash; Fee: &#8377;500 &copy; 2026</p>",
-        "explanation": "Executes or declares `<p>Write <code>&lt;p&gt;Hello&lt;/p&gt;</code> &mdas` as part of `HTML Entities & Output Encoding Foundations`."
+        "explanation": "Declares or executes line 1 cleanly for HTML Entities & Output Encoding Foundations."
       }
     ],
     "whenAndWhere": [
@@ -1856,7 +1856,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `HTML Entities & Output Encoding Foundations`?",
       "options": [
-        "Character references (`&lt;`, `&gt;`, `&amp;`, `&quot;`, `&#39;`, `&copy;`, `&nbsp;`, `&#8377;`) represent reserved",
+        "Character references (`&lt;`, `&gt;`, `&amp;`, `&quot;`, `&#39;`, `&copy;`, `&nbsp;`, `&#8377;`) represent reserved or special Unicode symbols unambiguously.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1905,7 +1905,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p lang=\"en\">Welcome to the lab: <span lang=\"hi\" dir=\"ltr\">नमस्ते</span></p>",
-        "explanation": "Executes or declares `<p lang=\"en\">Welcome to the lab: <span lang=\"hi\" dir` as part of `Document Language (`lang`), Direction (`dir`) & Charset`."
+        "explanation": "Declares or executes line 1 cleanly for Document Language (`lang`), Direction (`dir`) & Charset."
       }
     ],
     "whenAndWhere": [
@@ -2080,7 +2080,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Document Language (`lang`), Direction (`dir`) & Charset`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<meta charset=\"UTF-8\">` must appear within the first 1024 bytes, `<html lang=\"en\">` sets BCP-47 pronunciation/hype",
+        "`<meta charset=\"UTF-8\">` must appear within the first 1024 bytes, `<html lang=\"en\">` sets BCP-47 pronunciation/hypenation hints, and `dir=\"ltr|rtl|auto\"` controls text flow.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2128,27 +2128,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<head>",
-        "explanation": "Executes or declares `<head>` as part of `Everything Inside `<head>`, Metadata, Title & Favicon`."
+        "explanation": "Declares or executes line 1 cleanly for Everything Inside `<head>`, Metadata, Title & Favicon."
       },
       {
         "line": "<meta charset=\"UTF-8\">",
-        "explanation": "Executes or declares `<meta charset=\"UTF-8\">` as part of `Everything Inside `<head>`, Metadata, Title & Favicon`."
+        "explanation": "Declares or executes line 2 cleanly for Everything Inside `<head>`, Metadata, Title & Favicon."
       },
       {
         "line": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
-        "explanation": "Executes or declares `<meta name=\"viewport\" content=\"width=device-width, i` as part of `Everything Inside `<head>`, Metadata, Title & Favicon`."
+        "explanation": "Declares or executes line 3 cleanly for Everything Inside `<head>`, Metadata, Title & Favicon."
       },
       {
         "line": "<meta name=\"description\" content=\"Interactive university HTML/CSS guide.\">",
-        "explanation": "Executes or declares `<meta name=\"description\" content=\"Interactive univer` as part of `Everything Inside `<head>`, Metadata, Title & Favicon`."
+        "explanation": "Declares or executes line 4 cleanly for Everything Inside `<head>`, Metadata, Title & Favicon."
       },
       {
         "line": "<link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\">",
-        "explanation": "Executes or declares `<link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg` as part of `Everything Inside `<head>`, Metadata, Title & Favicon`."
+        "explanation": "Declares or executes line 5 cleanly for Everything Inside `<head>`, Metadata, Title & Favicon."
       },
       {
         "line": "<title>Syllabus | WebCraft</title>",
-        "explanation": "Executes or declares `<title>Syllabus | WebCraft</title>` as part of `Everything Inside `<head>`, Metadata, Title & Favicon`."
+        "explanation": "Declares or executes line 6 cleanly for Everything Inside `<head>`, Metadata, Title & Favicon."
       }
     ],
     "whenAndWhere": [
@@ -2326,7 +2326,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Metadata elements (`<title>`, `<meta name=\"viewport\">`, `<meta name=\"description\">`, `<link rel=\"icon\">`, `<link re",
+        "Metadata elements (`<title>`, `<meta name=\"viewport\">`, `<meta name=\"description\">`, `<link rel=\"icon\">`, `<link rel=\"stylesheet\">`) configure document behavior, SEO snippets, mobile scaling, and asset loading.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2373,15 +2373,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<script src=\"analytics.js\" async></script>",
-        "explanation": "Executes or declares `<script src=\"analytics.js\" async></script>` as part of `Script Loading: Blocking, `async`, `defer` & `type=\"module\"``."
+        "explanation": "Declares or executes line 1 cleanly for Script Loading: Blocking, `async`, `defer` & `type=\"module\"`."
       },
       {
         "line": "<script src=\"app.js\" defer></script>",
-        "explanation": "Executes or declares `<script src=\"app.js\" defer></script>` as part of `Script Loading: Blocking, `async`, `defer` & `type=\"module\"``."
+        "explanation": "Declares or executes line 2 cleanly for Script Loading: Blocking, `async`, `defer` & `type=\"module\"`."
       },
       {
         "line": "<script type=\"module\" src=\"main.js\"></script>",
-        "explanation": "Executes or declares `<script type=\"module\" src=\"main.js\"></script>` as part of `Script Loading: Blocking, `async`, `defer` & `type=\"module\"``."
+        "explanation": "Declares or executes line 3 cleanly for Script Loading: Blocking, `async`, `defer` & `type=\"module\"`."
       }
     ],
     "whenAndWhere": [
@@ -2560,7 +2560,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`defer` downloads scripts in parallel and executes them in document order after HTML parsing completes; `async` run"
+        "`defer` downloads scripts in parallel and executes them in document order after HTML parsing completes; `async` runs immediately upon arrival out of order; `type=\"module\"` defers automatically with ES module scope."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `defer` downloads scripts in parallel and executes them in document order after HTML parsing completes; `async` runs immediately upon arrival out of order; `type=\"module\"` defers automatically with ES module scope. (Placing `<script src=\"app.js\" defer>` in `<head>` prevents null DOM queries without blocking rendering.)"
@@ -2606,11 +2606,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<div class=\"block-box\">Block container (starts new line)</div>",
-        "explanation": "Executes or declares `<div class=\"block-box\">Block container (starts new l` as part of `Block vs Inline Elements, HTML Parsing & Error Recovery`."
+        "explanation": "Declares or executes line 1 cleanly for Block vs Inline Elements, HTML Parsing & Error Recovery."
       },
       {
         "line": "<p>Inline <span class=\"tag\">span</span> flows inside text.</p>",
-        "explanation": "Executes or declares `<p>Inline <span class=\"tag\">span</span> flows inside` as part of `Block vs Inline Elements, HTML Parsing & Error Recovery`."
+        "explanation": "Declares or executes line 2 cleanly for Block vs Inline Elements, HTML Parsing & Error Recovery."
       }
     ],
     "whenAndWhere": [
@@ -2785,7 +2785,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Block vs Inline Elements, HTML Parsing & Error Recovery`?",
       "options": [
-        "Block-level/flow elements start new vertical lines spanning available width, while inline/phrasing elements sit ins",
+        "Block-level/flow elements start new vertical lines spanning available width, while inline/phrasing elements sit inside text runs; WHATWG parsing recovers malformed markup deterministically without halting.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

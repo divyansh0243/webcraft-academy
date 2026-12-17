@@ -40,23 +40,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<header>",
-        "explanation": "Executes or declares `<header>` as part of `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)."
       },
       {
         "line": "<h1>Computer Networks</h1>",
-        "explanation": "Executes or declares `<h1>Computer Networks</h1>` as part of `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)."
       },
       {
         "line": "<h2>Transport Layer</h2>",
-        "explanation": "Executes or declares `<h2>Transport Layer</h2>` as part of `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)."
       },
       {
         "line": "<h3>TCP Handshake</h3>",
-        "explanation": "Executes or declares `<h3>TCP Handshake</h3>` as part of `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)."
       },
       {
         "line": "</header>",
-        "explanation": "Executes or declares `</header>` as part of `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`."
+        "explanation": "Declares or executes line 5 cleanly for Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)."
       }
     ],
     "whenAndWhere": [
@@ -233,7 +233,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Heading Hierarchy (`<h1>`–`<h6>` & `<hgroup>`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Headings (`<h1>` through `<h6>`) establish hierarchical document structure; `<hgroup>` pairs a primary heading with",
+        "Headings (`<h1>` through `<h6>`) establish hierarchical document structure; `<hgroup>` pairs a primary heading with secondary taglines.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -282,15 +282,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p>South Asian University<br>Maidan Garhi, New Delhi</p>",
-        "explanation": "Executes or declares `<p>South Asian University<br>Maidan Garhi, New Delhi` as part of `Paragraphs, Line Breaks (`<br>`), `<hr>` & Whitespace`."
+        "explanation": "Declares or executes line 1 cleanly for Paragraphs, Line Breaks (`<br>`), `<hr>` & Whitespace."
       },
       {
         "line": "<hr>",
-        "explanation": "Executes or declares `<hr>` as part of `Paragraphs, Line Breaks (`<br>`), `<hr>` & Whitespace`."
+        "explanation": "Declares or executes line 2 cleanly for Paragraphs, Line Breaks (`<br>`), `<hr>` & Whitespace."
       },
       {
         "line": "<p>Long URL wrap: https://example.edu/<wbr>courses/<wbr>web-design</p>",
-        "explanation": "Executes or declares `<p>Long URL wrap: https://example.edu/<wbr>courses/<` as part of `Paragraphs, Line Breaks (`<br>`), `<hr>` & Whitespace`."
+        "explanation": "Declares or executes line 3 cleanly for Paragraphs, Line Breaks (`<br>`), `<hr>` & Whitespace."
       }
     ],
     "whenAndWhere": [
@@ -468,7 +468,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<p>` encloses a prose paragraph, `<br>` forces a semantic line break inside content (address/poem), `<hr>` denotes",
+        "`<p>` encloses a prose paragraph, `<br>` forces a semantic line break inside content (address/poem), `<hr>` denotes a thematic break, and `<wbr>` suggests safe wrap points in long strings.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -516,7 +516,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p>You <em>must</em> back up data before <strong>deleting the database</strong>. Search matched <mark>HTML5</mark>.</p>",
-        "explanation": "Executes or declares `<p>You <em>must</em> back up data before <strong>del` as part of ``<strong>` & `<em>` vs `<b>` & `<i>` and Text Highlighting`."
+        "explanation": "Declares or executes line 1 cleanly for `<strong>` & `<em>` vs `<b>` & `<i>` and Text Highlighting."
       }
     ],
     "whenAndWhere": [
@@ -693,7 +693,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<strong>` conveys urgent importance and `<em>` marks vocal stress (changing sentence meaning), while `<b>` highlig"
+        "`<strong>` conveys urgent importance and `<em>` marks vocal stress (changing sentence meaning), while `<b>` highlights keywords without importance and `<i>` marks alternate voice/technical terms; `<mark>` highlights reference matches."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `<strong>` conveys urgent importance and `<em>` marks vocal stress (changing sentence meaning), while `<b>` highlights keywords without importance and `<i>` marks alternate voice/technical terms; `<mark>` highlights reference matches. (Screen readers can modulate intonation on `<em>` and `<strong>`.)"
@@ -740,11 +740,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p>Formula: H<sub>2</sub>O and E = mc<sup>2</sup></p>",
-        "explanation": "Executes or declares `<p>Formula: H<sub>2</sub>O and E = mc<sup>2</sup></p` as part of `Superscript, Subscript, Inserted & Deleted Text`."
+        "explanation": "Declares or executes line 1 cleanly for Superscript, Subscript, Inserted & Deleted Text."
       },
       {
         "line": "<p>Tuition fee: <del>₹2500</del> <ins>₹1800</ins></p>",
-        "explanation": "Executes or declares `<p>Tuition fee: <del>₹2500</del> <ins>₹1800</ins></p` as part of `Superscript, Subscript, Inserted & Deleted Text`."
+        "explanation": "Declares or executes line 2 cleanly for Superscript, Subscript, Inserted & Deleted Text."
       }
     ],
     "whenAndWhere": [
@@ -919,7 +919,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Superscript, Subscript, Inserted & Deleted Text`?",
       "options": [
-        "`<sub>` and `<sup>` format chemical/mathematical sub- and superscripts; `<del>` and `<ins>` record document edits, ",
+        "`<sub>` and `<sup>` format chemical/mathematical sub- and superscripts; `<del>` and `<ins>` record document edits, while `<s>` marks no-longer-accurate text.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -969,19 +969,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<blockquote cite=\"https://html.spec.whatwg.org\">",
-        "explanation": "Executes or declares `<blockquote cite=\"https://html.spec.whatwg.org\">` as part of `Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>``."
+        "explanation": "Declares or executes line 1 cleanly for Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>`."
       },
       {
         "line": "<p><abbr title=\"HyperText Markup Language\">HTML</abbr> is a living standard.</p>",
-        "explanation": "Executes or declares `<p><abbr title=\"HyperText Markup Language\">HTML</abb` as part of `Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>``."
+        "explanation": "Declares or executes line 2 cleanly for Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>`."
       },
       {
         "line": "</blockquote>",
-        "explanation": "Executes or declares `</blockquote>` as part of `Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>``."
+        "explanation": "Declares or executes line 3 cleanly for Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>`."
       },
       {
         "line": "<p>Published <time datetime=\"2026-11-01\">1 Nov 2026</time></p>",
-        "explanation": "Executes or declares `<p>Published <time datetime=\"2026-11-01\">1 Nov 2026<` as part of `Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>``."
+        "explanation": "Declares or executes line 4 cleanly for Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>`."
       }
     ],
     "whenAndWhere": [
@@ -1158,7 +1158,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Quotations (`<q>`, `<blockquote>`, `<cite>`) & `<abbr>` / `<time>``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<q>` handles inline quotes, `<blockquote>` cites long blocks with `cite` URL, `<cite>` names a creative work, `<ab",
+        "`<q>` handles inline quotes, `<blockquote>` cites long blocks with `cite` URL, `<cite>` names a creative work, `<abbr title>` expands acronyms, and `<time datetime>` encodes ISO dates.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1207,11 +1207,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<p>Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> after editing <code>style.css</code>.</p>",
-        "explanation": "Executes or declares `<p>Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kb` as part of `Code Elements (`<code>`, `<kbd>`, `<samp>`, `<var>`, `<pre>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Code Elements (`<code>`, `<kbd>`, `<samp>`, `<var>`, `<pre>`)."
       },
       {
         "line": "<pre><code>let status = <samp>200</samp>;</code></pre>",
-        "explanation": "Executes or declares `<pre><code>let status = <samp>200</samp>;</code></pr` as part of `Code Elements (`<code>`, `<kbd>`, `<samp>`, `<var>`, `<pre>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Code Elements (`<code>`, `<kbd>`, `<samp>`, `<var>`, `<pre>`)."
       }
     ],
     "whenAndWhere": [
@@ -1388,7 +1388,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<code>` marks code fragments, `<kbd>` marks user keystrokes, `<samp>` marks sample program output, `<var>` marks v",
+        "`<code>` marks code fragments, `<kbd>` marks user keystrokes, `<samp>` marks sample program output, `<var>` marks variables, and `<pre>` preserves whitespace and line breaks.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1436,27 +1436,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<nav>",
-        "explanation": "Executes or declares `<nav>` as part of `Anchor Elements (`<a>`): Internal, External, Fragment & Special Links`."
+        "explanation": "Declares or executes line 1 cleanly for Anchor Elements (`<a>`): Internal, External, Fragment & Special Links."
       },
       {
         "line": "<a href=\"#details\">Jump to Details</a>",
-        "explanation": "Executes or declares `<a href=\"#details\">Jump to Details</a>` as part of `Anchor Elements (`<a>`): Internal, External, Fragment & Special Links`."
+        "explanation": "Declares or executes line 2 cleanly for Anchor Elements (`<a>`): Internal, External, Fragment & Special Links."
       },
       {
         "line": "<a href=\"https://developer.mozilla.org\" target=\"_blank\" rel=\"noopener noreferrer\">MDN Docs</a>",
-        "explanation": "Executes or declares `<a href=\"https://developer.mozilla.org\" target=\"_bla` as part of `Anchor Elements (`<a>`): Internal, External, Fragment & Special Links`."
+        "explanation": "Declares or executes line 3 cleanly for Anchor Elements (`<a>`): Internal, External, Fragment & Special Links."
       },
       {
         "line": "<a href=\"mailto:lab@example.edu\">Email Lab</a>",
-        "explanation": "Executes or declares `<a href=\"mailto:lab@example.edu\">Email Lab</a>` as part of `Anchor Elements (`<a>`): Internal, External, Fragment & Special Links`."
+        "explanation": "Declares or executes line 4 cleanly for Anchor Elements (`<a>`): Internal, External, Fragment & Special Links."
       },
       {
         "line": "<a href=\"tel:+911124122500\">Call Dept</a>",
-        "explanation": "Executes or declares `<a href=\"tel:+911124122500\">Call Dept</a>` as part of `Anchor Elements (`<a>`): Internal, External, Fragment & Special Links`."
+        "explanation": "Declares or executes line 5 cleanly for Anchor Elements (`<a>`): Internal, External, Fragment & Special Links."
       },
       {
         "line": "</nav>",
-        "explanation": "Executes or declares `</nav>` as part of `Anchor Elements (`<a>`): Internal, External, Fragment & Special Links`."
+        "explanation": "Declares or executes line 6 cleanly for Anchor Elements (`<a>`): Internal, External, Fragment & Special Links."
       }
     ],
     "whenAndWhere": [
@@ -1635,7 +1635,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "The `<a>` anchor with an `href` destination enables keyboard-focusable navigation; external `_blank` links must inc"
+        "The `<a>` anchor with an `href` destination enables keyboard-focusable navigation; external `_blank` links must include `rel=\"noopener noreferrer\"` against reverse tabnabbing."
       ],
       "correctIndex": 3,
       "explanation": "Correct: The `<a>` anchor with an `href` destination enables keyboard-focusable navigation; external `_blank` links must include `rel=\"noopener noreferrer\"` against reverse tabnabbing. (An `<a>` without `href` isn't focusable, and clicking an `<a href=\"#\">` action triggers a page jump—use `<button>` for actions.)"
@@ -1682,7 +1682,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<a href=\"syllabus.pdf\" download=\"SAU-WebDesign-Syllabus.pdf\" type=\"application/pdf\">Download PDF</a>",
-        "explanation": "Executes or declares `<a href=\"syllabus.pdf\" download=\"SAU-WebDesign-Sylla` as part of `Download Links & Safe URL Validation`."
+        "explanation": "Declares or executes line 1 cleanly for Download Links & Safe URL Validation."
       }
     ],
     "whenAndWhere": [
@@ -1856,7 +1856,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Download Links & Safe URL Validation`?",
       "options": [
-        "`download=\"filename.ext\"` prompts the browser to save same-origin resources; dynamic `href` targets must allow-list",
+        "`download=\"filename.ext\"` prompts the browser to save same-origin resources; dynamic `href` targets must allow-list `http:`/`https:` schemes to reject `javascript:` payloads.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1906,19 +1906,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<figure>",
-        "explanation": "Executes or declares `<figure>` as part of `Images, Meaningful `alt` Text & `<figure>` / `<figcaption>``."
+        "explanation": "Declares or executes line 1 cleanly for Images, Meaningful `alt` Text & `<figure>` / `<figcaption>`."
       },
       {
         "line": "<img src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='80'%3E%3Crect width='220' height='80' fill='%232451e6' rx='8'/%3E%3Ctext x='18' y='45' fill='white' font-family='sans-serif'%3EDiagram Preview%3C/text%3E%3C/svg%3E\" alt=\"Blue architecture block diagram\" width=\"220\" height=\"80\">",
-        "explanation": "Executes or declares `<img src=\"data:image/svg+xml,%3Csvg xmlns='http://ww` as part of `Images, Meaningful `alt` Text & `<figure>` / `<figcaption>``."
+        "explanation": "Declares or executes line 2 cleanly for Images, Meaningful `alt` Text & `<figure>` / `<figcaption>`."
       },
       {
         "line": "<figcaption>Figure 1: Client-server request flow.</figcaption>",
-        "explanation": "Executes or declares `<figcaption>Figure 1: Client-server request flow.</f` as part of `Images, Meaningful `alt` Text & `<figure>` / `<figcaption>``."
+        "explanation": "Declares or executes line 3 cleanly for Images, Meaningful `alt` Text & `<figure>` / `<figcaption>`."
       },
       {
         "line": "</figure>",
-        "explanation": "Executes or declares `</figure>` as part of `Images, Meaningful `alt` Text & `<figure>` / `<figcaption>``."
+        "explanation": "Declares or executes line 4 cleanly for Images, Meaningful `alt` Text & `<figure>` / `<figcaption>`."
       }
     ],
     "whenAndWhere": [
@@ -2095,7 +2095,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Images, Meaningful `alt` Text & `<figure>` / `<figcaption>``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<img src alt width height loading=\"lazy\">` embeds raster/vector graphics with reserved aspect dimensions to avoid ",
+        "`<img src alt width height loading=\"lazy\">` embeds raster/vector graphics with reserved aspect dimensions to avoid CLS; `<figure>` + `<figcaption>` binds self-contained media to its caption.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2144,19 +2144,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<picture>",
-        "explanation": "Executes or declares `<picture>` as part of `Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)."
       },
       {
         "line": "<source media=\"(min-width: 800px)\" srcset=\"hero-wide.webp\" type=\"image/webp\">",
-        "explanation": "Executes or declares `<source media=\"(min-width: 800px)\" srcset=\"hero-wide` as part of `Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)."
       },
       {
         "line": "<img src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='100'%3E%3Crect width='320' height='100' fill='%230f766e'/%3E%3Ctext x='16' y='55' fill='white' font-family='sans-serif'%3EResponsive Image Slot%3C/text%3E%3C/svg%3E\" alt=\"Responsive campus banner\" width=\"320\" height=\"100\">",
-        "explanation": "Executes or declares `<img src=\"data:image/svg+xml,%3Csvg xmlns='http://ww` as part of `Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)."
       },
       {
         "line": "</picture>",
-        "explanation": "Executes or declares `</picture>` as part of `Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Responsive Images (`srcset`, `sizes`, `<picture>` & `<source>`)."
       }
     ],
     "whenAndWhere": [
@@ -2334,7 +2334,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`srcset` + `sizes` lets the browser pick the best resolution for the viewport/DPR, while `<picture>` with `<source>",
+        "`srcset` + `sizes` lets the browser pick the best resolution for the viewport/DPR, while `<picture>` with `<source>` provides art-direction cropping and modern format fallbacks (`AVIF`/`WebP`).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2382,27 +2382,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<figure>",
-        "explanation": "Executes or declares `<figure>` as part of `Audio, Video & Accessible Captions (`<track>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Audio, Video & Accessible Captions (`<track>`)."
       },
       {
         "line": "<audio controls preload=\"metadata\">",
-        "explanation": "Executes or declares `<audio controls preload=\"metadata\">` as part of `Audio, Video & Accessible Captions (`<track>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Audio, Video & Accessible Captions (`<track>`)."
       },
       {
         "line": "<source src=\"lecture.ogg\" type=\"audio/ogg\">",
-        "explanation": "Executes or declares `<source src=\"lecture.ogg\" type=\"audio/ogg\">` as part of `Audio, Video & Accessible Captions (`<track>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Audio, Video & Accessible Captions (`<track>`)."
       },
       {
         "line": "<source src=\"lecture.mp3\" type=\"audio/mpeg\">",
-        "explanation": "Executes or declares `<source src=\"lecture.mp3\" type=\"audio/mpeg\">` as part of `Audio, Video & Accessible Captions (`<track>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Audio, Video & Accessible Captions (`<track>`)."
       },
       {
         "line": "Audio lecture unavailable.",
-        "explanation": "Executes or declares `Audio lecture unavailable.` as part of `Audio, Video & Accessible Captions (`<track>`)`."
+        "explanation": "Declares or executes line 5 cleanly for Audio, Video & Accessible Captions (`<track>`)."
       },
       {
         "line": "</audio>",
-        "explanation": "Executes or declares `</audio>` as part of `Audio, Video & Accessible Captions (`<track>`)`."
+        "explanation": "Declares or executes line 6 cleanly for Audio, Video & Accessible Captions (`<track>`)."
       }
     ],
     "whenAndWhere": [
@@ -2581,7 +2581,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<audio>` and `<video>` take `controls`, `preload`, and nested `<source>` fallbacks; `<track kind=\"captions\" srclan"
+        "`<audio>` and `<video>` take `controls`, `preload`, and nested `<source>` fallbacks; `<track kind=\"captions\" srclang=\"en\" label=\"English\">` delivers WebVTT captions."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `<audio>` and `<video>` take `controls`, `preload`, and nested `<source>` fallbacks; `<track kind=\"captions\" srclang=\"en\" label=\"English\">` delivers WebVTT captions. (Unmuted `autoplay` annoys users and is blocked by browsers; captions are essential WCAG compliance.)"
@@ -2628,23 +2628,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<img src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='80'%3E%3Crect width='120' height='80' fill='%231d4ed8'/%3E%3Crect x='120' width='120' height='80' fill='%230f766e'/%3E%3C/svg%3E\" usemap=\"#zones\" alt=\"Two clickable lab zones\" width=\"240\" height=\"80\">",
-        "explanation": "Executes or declares `<img src=\"data:image/svg+xml,%3Csvg xmlns='http://ww` as part of `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`."
+        "explanation": "Declares or executes line 1 cleanly for Image Maps (`<map>`, `<area>`) & Keyboard Alternatives."
       },
       {
         "line": "<map name=\"zones\">",
-        "explanation": "Executes or declares `<map name=\"zones\">` as part of `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`."
+        "explanation": "Declares or executes line 2 cleanly for Image Maps (`<map>`, `<area>`) & Keyboard Alternatives."
       },
       {
         "line": "<area shape=\"rect\" coords=\"0,0,120,80\" href=\"#left\" alt=\"HTML Zone\">",
-        "explanation": "Executes or declares `<area shape=\"rect\" coords=\"0,0,120,80\" href=\"#left\" ` as part of `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`."
+        "explanation": "Declares or executes line 3 cleanly for Image Maps (`<map>`, `<area>`) & Keyboard Alternatives."
       },
       {
         "line": "<area shape=\"rect\" coords=\"120,0,240,80\" href=\"#right\" alt=\"CSS Zone\">",
-        "explanation": "Executes or declares `<area shape=\"rect\" coords=\"120,0,240,80\" href=\"#righ` as part of `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`."
+        "explanation": "Declares or executes line 4 cleanly for Image Maps (`<map>`, `<area>`) & Keyboard Alternatives."
       },
       {
         "line": "</map>",
-        "explanation": "Executes or declares `</map>` as part of `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`."
+        "explanation": "Declares or executes line 5 cleanly for Image Maps (`<map>`, `<area>`) & Keyboard Alternatives."
       }
     ],
     "whenAndWhere": [
@@ -2820,7 +2820,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Image Maps (`<map>`, `<area>`) & Keyboard Alternatives`?",
       "options": [
-        "`<img usemap=\"#name\">` pairs with `<map name=\"name\">` and `<area shape coords href alt>` to create coordinate regio",
+        "`<img usemap=\"#name\">` pairs with `<map name=\"name\">` and `<area shape coords href alt>` to create coordinate regions with text links as fallback.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -2870,7 +2870,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<iframe title=\"Sandboxed Student Demo\" sandbox=\"allow-scripts\" srcdoc=\"<p style='font-family:sans-serif'>Isolated iframe preview</p>\" width=\"100%\" height=\"90\"></iframe>",
-        "explanation": "Executes or declares `<iframe title=\"Sandboxed Student Demo\" sandbox=\"allo` as part of `Sandboxed `<iframe>` & Safe Embeds (`<object>`/`<embed>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Sandboxed `<iframe>` & Safe Embeds (`<object>`/`<embed>`)."
       }
     ],
     "whenAndWhere": [
@@ -3045,7 +3045,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Sandboxed `<iframe>` & Safe Embeds (`<object>`/`<embed>`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<iframe>` nests another HTML document; adding `sandbox` drops privileges (scripts, forms, popups, same-origin) unl",
+        "`<iframe>` nests another HTML document; adding `sandbox` drops privileges (scripts, forms, popups, same-origin) unless explicitly re-enabled.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -3094,23 +3094,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<svg width=\"140\" height=\"60\" viewBox=\"0 0 140 60\" role=\"img\" aria-label=\"Green check badge\">",
-        "explanation": "Executes or declares `<svg width=\"140\" height=\"60\" viewBox=\"0 0 140 60\" ro` as part of `Inline SVG Fundamentals & Crisp Vector Icons`."
+        "explanation": "Declares or executes line 1 cleanly for Inline SVG Fundamentals & Crisp Vector Icons."
       },
       {
         "line": "<rect x=\"2\" y=\"2\" width=\"136\" height=\"56\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/>",
-        "explanation": "Executes or declares `<rect x=\"2\" y=\"2\" width=\"136\" height=\"56\" rx=\"8\" fil` as part of `Inline SVG Fundamentals & Crisp Vector Icons`."
+        "explanation": "Declares or executes line 2 cleanly for Inline SVG Fundamentals & Crisp Vector Icons."
       },
       {
         "line": "<path d=\"M24 31 L34 41 L52 21\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>",
-        "explanation": "Executes or declares `<path d=\"M24 31 L34 41 L52 21\" fill=\"none\" stroke=\"#` as part of `Inline SVG Fundamentals & Crisp Vector Icons`."
+        "explanation": "Declares or executes line 3 cleanly for Inline SVG Fundamentals & Crisp Vector Icons."
       },
       {
         "line": "<text x=\"64\" y=\"35\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#14532d\">Verified</text>",
-        "explanation": "Executes or declares `<text x=\"64\" y=\"35\" font-family=\"sans-serif\" font-si` as part of `Inline SVG Fundamentals & Crisp Vector Icons`."
+        "explanation": "Declares or executes line 4 cleanly for Inline SVG Fundamentals & Crisp Vector Icons."
       },
       {
         "line": "</svg>",
-        "explanation": "Executes or declares `</svg>` as part of `Inline SVG Fundamentals & Crisp Vector Icons`."
+        "explanation": "Declares or executes line 5 cleanly for Inline SVG Fundamentals & Crisp Vector Icons."
       }
     ],
     "whenAndWhere": [
@@ -3288,7 +3288,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<svg viewBox=\"0 0 w h\">` embeds resolution-independent shapes (`<rect>`, `<circle>`, `<path>`, `<line>`) inspectab",
+        "`<svg viewBox=\"0 0 w h\">` embeds resolution-independent shapes (`<rect>`, `<circle>`, `<path>`, `<line>`) inspectable in the DOM and themeable via CSS `currentColor`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

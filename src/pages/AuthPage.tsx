@@ -188,8 +188,8 @@ export function AuthPage() {
         </div>
       </aside>
 
-      {/* Form Column */}
-      <div className="wc-card" style={{ display: "grid", gap: "1.1rem", alignContent: "start" }}>
+      {/* Form Column (appears first on mobile viewports) */}
+      <div className="wc-card wc-auth-form-col" style={{ display: "grid", gap: "1.1rem", alignContent: "start" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
           <div>
             <span className="wc-badge wc-badge--accent"><Sparkles size={12} /> Student Portal</span>
@@ -316,7 +316,9 @@ export function AuthPage() {
               <div style={{ display: "grid", gap: "0.35rem" }}>
                 <div style={{ display: "flex", justifyContent: "space-between", fontSize: "var(--text-xs)" }}>
                   <span style={{ color: "var(--text-muted)" }}>Password Strength</span>
-                  <strong style={{ color: pwdStrength.color }}>{pwdStrength.label}</strong>
+                  <strong style={{ color: password.length > 0 ? pwdStrength.color : "var(--text-muted)" }}>
+                    {password.length > 0 ? pwdStrength.label : "Enter 8+ characters"}
+                  </strong>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "4px" }}>
                   {[1, 2, 3, 4].map((bar) => (
@@ -325,7 +327,7 @@ export function AuthPage() {
                       style={{
                         height: 5,
                         borderRadius: 4,
-                        background: pwdStrength.score >= bar ? pwdStrength.color : "var(--bg-subtle)",
+                        background: password.length > 0 && pwdStrength.score >= bar ? pwdStrength.color : "var(--bg-subtle)",
                         transition: "background 150ms ease",
                       }}
                     />
@@ -341,15 +343,27 @@ export function AuthPage() {
 
               <label className="lab-field">
                 <span>Confirm Password</span>
-                <input
-                  type={showPassword ? "text" : "password"}
-                  className="wc-input"
-                  required
-                  value={confirmPassword}
-                  onChange={(e) => setConfirmPassword(e.target.value)}
-                  placeholder="Re-enter password"
-                  autoComplete="new-password"
-                />
+                <div style={{ position: "relative" }}>
+                  <Lock size={15} style={{ position: "absolute", left: 10, top: 11, color: "var(--text-muted)" }} />
+                  <input
+                    type={showPassword ? "text" : "password"}
+                    className="wc-input"
+                    style={{ paddingLeft: "2rem", paddingRight: "2.4rem" }}
+                    required
+                    value={confirmPassword}
+                    onChange={(e) => setConfirmPassword(e.target.value)}
+                    placeholder="Re-enter password"
+                    autoComplete="new-password"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowPassword((s) => !s)}
+                    aria-label={showPassword ? "Hide confirm password" : "Show confirm password"}
+                    style={{ position: "absolute", right: 8, top: 7, background: "transparent", border: 0, padding: "4px", color: "var(--text-muted)", cursor: "pointer" }}
+                  >
+                    {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
+                  </button>
+                </div>
               </label>
             </>
           )}

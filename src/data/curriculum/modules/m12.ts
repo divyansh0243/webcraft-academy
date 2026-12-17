@@ -38,27 +38,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".flex-row {",
-        "explanation": "Executes or declares `.flex-row {` as part of `Flex Containers, Items & Main vs Cross Axes`."
+        "explanation": "Declares or executes line 1 cleanly for Flex Containers, Items & Main vs Cross Axes."
       },
       {
         "line": "display: flex;",
-        "explanation": "Executes or declares `display: flex;` as part of `Flex Containers, Items & Main vs Cross Axes`."
+        "explanation": "Declares or executes line 2 cleanly for Flex Containers, Items & Main vs Cross Axes."
       },
       {
         "line": "gap: 10px;",
-        "explanation": "Executes or declares `gap: 10px;` as part of `Flex Containers, Items & Main vs Cross Axes`."
+        "explanation": "Declares or executes line 3 cleanly for Flex Containers, Items & Main vs Cross Axes."
       },
       {
         "line": "padding: 10px;",
-        "explanation": "Executes or declares `padding: 10px;` as part of `Flex Containers, Items & Main vs Cross Axes`."
+        "explanation": "Declares or executes line 4 cleanly for Flex Containers, Items & Main vs Cross Axes."
       },
       {
         "line": "background: #f1f5f9;",
-        "explanation": "Executes or declares `background: #f1f5f9;` as part of `Flex Containers, Items & Main vs Cross Axes`."
+        "explanation": "Declares or executes line 5 cleanly for Flex Containers, Items & Main vs Cross Axes."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Flex Containers, Items & Main vs Cross Axes`."
+        "explanation": "Declares or executes line 6 cleanly for Flex Containers, Items & Main vs Cross Axes."
       }
     ],
     "whenAndWhere": [
@@ -235,7 +235,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Flex Containers, Items & Main vs Cross Axes`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Setting `display: flex` turns direct children into flex items flowing along the Main Axis (`flex-direction: row|col",
+        "Setting `display: flex` turns direct children into flex items flowing along the Main Axis (`flex-direction: row|column`), perpendicular to the Cross Axis.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -283,7 +283,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".tag-wrap { display: flex; flex-flow: row wrap; gap: 8px; }",
-        "explanation": "Executes or declares `.tag-wrap { display: flex; flex-flow: row wrap; gap:` as part of ``flex-direction`, `flex-wrap` & `flex-flow``."
+        "explanation": "Declares or executes line 1 cleanly for `flex-direction`, `flex-wrap` & `flex-flow`."
       }
     ],
     "whenAndWhere": [
@@ -459,7 +459,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`flex-direction` sets `row`, `column`, or `*-reverse`; `flex-wrap` enables multi-line wrapping (`wrap`); `flex-flow",
+        "`flex-direction` sets `row`, `column`, or `*-reverse`; `flex-wrap` enables multi-line wrapping (`wrap`); `flex-flow` combines both shorthands.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -506,27 +506,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".bar {",
-        "explanation": "Executes or declares `.bar {` as part of `Main-Axis Alignment (`justify-content` & `gap`)`."
+        "explanation": "Declares or executes line 1 cleanly for Main-Axis Alignment (`justify-content` & `gap`)."
       },
       {
         "line": "display: flex;",
-        "explanation": "Executes or declares `display: flex;` as part of `Main-Axis Alignment (`justify-content` & `gap`)`."
+        "explanation": "Declares or executes line 2 cleanly for Main-Axis Alignment (`justify-content` & `gap`)."
       },
       {
         "line": "justify-content: space-between;",
-        "explanation": "Executes or declares `justify-content: space-between;` as part of `Main-Axis Alignment (`justify-content` & `gap`)`."
+        "explanation": "Declares or executes line 3 cleanly for Main-Axis Alignment (`justify-content` & `gap`)."
       },
       {
         "line": "align-items: center;",
-        "explanation": "Executes or declares `align-items: center;` as part of `Main-Axis Alignment (`justify-content` & `gap`)`."
+        "explanation": "Declares or executes line 4 cleanly for Main-Axis Alignment (`justify-content` & `gap`)."
       },
       {
         "line": "gap: 12px;",
-        "explanation": "Executes or declares `gap: 12px;` as part of `Main-Axis Alignment (`justify-content` & `gap`)`."
+        "explanation": "Declares or executes line 5 cleanly for Main-Axis Alignment (`justify-content` & `gap`)."
       },
       {
         "line": "background: #f1f5f9;",
-        "explanation": "Executes or declares `background: #f1f5f9;` as part of `Main-Axis Alignment (`justify-content` & `gap`)`."
+        "explanation": "Declares or executes line 6 cleanly for Main-Axis Alignment (`justify-content` & `gap`)."
       }
     ],
     "whenAndWhere": [
@@ -705,7 +705,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`justify-content` aligns items on the main axis while `gap` inserts gutters strictly between flex items without out"
+        "`justify-content` aligns items on the main axis while `gap` inserts gutters strictly between flex items without outer-edge margins."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `justify-content` aligns items on the main axis while `gap` inserts gutters strictly between flex items without outer-edge margins. (Replacing margin hacks with `gap` eliminates `:last-child { margin-right: 0 }` workarounds.)"
@@ -751,11 +751,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".cards { display: flex; align-items: stretch; gap: 10px; }",
-        "explanation": "Executes or declares `.cards { display: flex; align-items: stretch; gap: 1` as part of `Cross-Axis Alignment (`align-items`, `align-content`, `align-self`)`."
+        "explanation": "Declares or executes line 1 cleanly for Cross-Axis Alignment (`align-items`, `align-content`, `align-self`)."
       },
       {
         "line": ".cards > div { flex: 1; padding: 12px; background: #ebf0fe; border-radius: 6px; }",
-        "explanation": "Executes or declares `.cards > div { flex: 1; padding: 12px; background: #` as part of `Cross-Axis Alignment (`align-items`, `align-content`, `align-self`)`."
+        "explanation": "Declares or executes line 2 cleanly for Cross-Axis Alignment (`align-items`, `align-content`, `align-self`)."
       }
     ],
     "whenAndWhere": [
@@ -930,7 +930,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Cross-Axis Alignment (`align-items`, `align-content`, `align-self`)`?",
       "options": [
-        "`align-items` aligns items per flex line (defaults to `stretch` equal heights); `align-content` packs multiple wrap",
+        "`align-items` aligns items per flex line (defaults to `stretch` equal heights); `align-content` packs multiple wrapped lines vertically; `align-self` overrides alignment for one child.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -978,15 +978,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".grow-row { display: flex; gap: 6px; }",
-        "explanation": "Executes or declares `.grow-row { display: flex; gap: 6px; }` as part of ``flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math`."
+        "explanation": "Declares or executes line 1 cleanly for `flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math."
       },
       {
         "line": ".g1 { flex: 1 1 80px; background: #2451e6; color: #fff; padding: 10px; }",
-        "explanation": "Executes or declares `.g1 { flex: 1 1 80px; background: #2451e6; color: #f` as part of ``flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math`."
+        "explanation": "Declares or executes line 2 cleanly for `flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math."
       },
       {
         "line": ".g2 { flex: 2 1 80px; background: #0f766e; color: #fff; padding: 10px; }",
-        "explanation": "Executes or declares `.g2 { flex: 2 1 80px; background: #0f766e; color: #f` as part of ``flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math`."
+        "explanation": "Declares or executes line 3 cleanly for `flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math."
       }
     ],
     "whenAndWhere": [
@@ -1163,7 +1163,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Step 1 gives items `flex-basis`; Step 2 shares positive free space proportionally by `flex-grow`; Step 3 shrinks ov",
+        "Step 1 gives items `flex-basis`; Step 2 shares positive free space proportionally by `flex-grow`; Step 3 shrinks overflow proportionally by `flex-shrink × basis`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1211,15 +1211,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".search-group { display: flex; gap: 6px; max-width: 320px; }",
-        "explanation": "Executes or declares `.search-group { display: flex; gap: 6px; max-width: ` as part of `The `flex` Shorthand (`flex: 1`, `auto`, `none`) & `min-width: 0``."
+        "explanation": "Declares or executes line 1 cleanly for The `flex` Shorthand (`flex: 1`, `auto`, `none`) & `min-width: 0`."
       },
       {
         "line": ".search-group input { flex: 1; min-width: 0; padding: 6px; }",
-        "explanation": "Executes or declares `.search-group input { flex: 1; min-width: 0; padding` as part of `The `flex` Shorthand (`flex: 1`, `auto`, `none`) & `min-width: 0``."
+        "explanation": "Declares or executes line 2 cleanly for The `flex` Shorthand (`flex: 1`, `auto`, `none`) & `min-width: 0`."
       },
       {
         "line": ".search-group button { flex: none; padding: 6px 12px; }",
-        "explanation": "Executes or declares `.search-group button { flex: none; padding: 6px 12px` as part of `The `flex` Shorthand (`flex: 1`, `auto`, `none`) & `min-width: 0``."
+        "explanation": "Declares or executes line 3 cleanly for The `flex` Shorthand (`flex: 1`, `auto`, `none`) & `min-width: 0`."
       }
     ],
     "whenAndWhere": [
@@ -1397,7 +1397,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`flex: 1` (`1 1 0%`) makes equal columns; `flex: auto` (`1 1 auto`) sizes from content; `flex: none` (`0 0 auto`) c",
+        "`flex: 1` (`1 1 0%`) makes equal columns; `flex: auto` (`1 1 auto`) sizes from content; `flex: none` (`0 0 auto`) creates rigid non-shrinking items; `min-width: 0` allows overflowing `<pre>`/URL children to shrink.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1443,11 +1443,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".top-nav { display: flex; align-items: center; gap: 14px; padding: 10px 14px; border: 1px solid #cbd5e1; }",
-        "explanation": "Executes or declares `.top-nav { display: flex; align-items: center; gap: ` as part of `Auto Margins in Flexbox (`margin-left: auto` Navbar Push)`."
+        "explanation": "Declares or executes line 1 cleanly for Auto Margins in Flexbox (`margin-left: auto` Navbar Push)."
       },
       {
         "line": ".top-nav .cta { margin-inline-start: auto; background: #2451e6; color: #fff; padding: 6px 12px; border-radius: 6px; }",
-        "explanation": "Executes or declares `.top-nav .cta { margin-inline-start: auto; backgroun` as part of `Auto Margins in Flexbox (`margin-left: auto` Navbar Push)`."
+        "explanation": "Declares or executes line 2 cleanly for Auto Margins in Flexbox (`margin-left: auto` Navbar Push)."
       }
     ],
     "whenAndWhere": [
@@ -1670,7 +1670,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".row { display: flex; gap: 8px; }",
-        "explanation": "Executes or declares `.row { display: flex; gap: 8px; }` as part of `Visual `order` vs DOM Accessibility Order`."
+        "explanation": "Declares or executes line 1 cleanly for Visual `order` vs DOM Accessibility Order."
       }
     ],
     "whenAndWhere": [
@@ -1845,7 +1845,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Visual `order` vs DOM Accessibility Order`?",
       "options": [
-        "`order: <integer>` (default 0) sorts flex items visually within a line while preserving HTML source order for Tab f",
+        "`order: <integer>` (default 0) sorts flex items visually within a line while preserving HTML source order for Tab focus and screen readers.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1893,15 +1893,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".row-cards { display: flex; gap: 12px; }",
-        "explanation": "Executes or declares `.row-cards { display: flex; gap: 12px; }` as part of `Nested Flexbox & Sticky Footer Cards`."
+        "explanation": "Declares or executes line 1 cleanly for Nested Flexbox & Sticky Footer Cards."
       },
       {
         "line": ".flex-card { flex: 1; display: flex; flex-direction: column; border: 1px solid #cbd5e1; padding: 12px; border-radius: 8px; }",
-        "explanation": "Executes or declares `.flex-card { flex: 1; display: flex; flex-direction:` as part of `Nested Flexbox & Sticky Footer Cards`."
+        "explanation": "Declares or executes line 2 cleanly for Nested Flexbox & Sticky Footer Cards."
       },
       {
         "line": ".flex-card p { flex: 1; }",
-        "explanation": "Executes or declares `.flex-card p { flex: 1; }` as part of `Nested Flexbox & Sticky Footer Cards`."
+        "explanation": "Declares or executes line 3 cleanly for Nested Flexbox & Sticky Footer Cards."
       }
     ],
     "whenAndWhere": [
@@ -2078,7 +2078,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Nested Flexbox & Sticky Footer Cards`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "A parent row of equal-height cards paired with inner column flex (`flex: 1` on `.card-body`) pins buttons smoothly ",
+        "A parent row of equal-height cards paired with inner column flex (`flex: 1` on `.card-body`) pins buttons smoothly to the bottom edge.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2125,7 +2125,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }",
-        "explanation": "Executes or declares `.toolbar { display: flex; flex-wrap: wrap; align-ite` as part of `Flexbox vs Grid Decisions & Challenges`."
+        "explanation": "Declares or executes line 1 cleanly for Flexbox vs Grid Decisions & Challenges."
       }
     ],
     "whenAndWhere": [
@@ -2301,7 +2301,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Choose Flexbox for 1D content distribution (navbars, tag clusters, media objects); choose Grid when items need stri",
+        "Choose Flexbox for 1D content distribution (navbars, tag clusters, media objects); choose Grid when items need strict 2D row-and-column alignment across tracks.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

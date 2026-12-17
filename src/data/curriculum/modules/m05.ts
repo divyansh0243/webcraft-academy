@@ -38,23 +38,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form action=\"/enroll\" method=\"POST\">",
-        "explanation": "Executes or declares `<form action=\"/enroll\" method=\"POST\">` as part of `Form Structure, `action`, `method`, `name` & `value``."
+        "explanation": "Declares or executes line 1 cleanly for Form Structure, `action`, `method`, `name` & `value`."
       },
       {
         "line": "<label for=\"roll\">Roll No</label>",
-        "explanation": "Executes or declares `<label for=\"roll\">Roll No</label>` as part of `Form Structure, `action`, `method`, `name` & `value``."
+        "explanation": "Declares or executes line 2 cleanly for Form Structure, `action`, `method`, `name` & `value`."
       },
       {
         "line": "<input id=\"roll\" name=\"rollNo\" value=\"24CSE01\">",
-        "explanation": "Executes or declares `<input id=\"roll\" name=\"rollNo\" value=\"24CSE01\">` as part of `Form Structure, `action`, `method`, `name` & `value``."
+        "explanation": "Declares or executes line 3 cleanly for Form Structure, `action`, `method`, `name` & `value`."
       },
       {
         "line": "<button type=\"submit\">Submit</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Submit</button>` as part of `Form Structure, `action`, `method`, `name` & `value``."
+        "explanation": "Declares or executes line 4 cleanly for Form Structure, `action`, `method`, `name` & `value`."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Form Structure, `action`, `method`, `name` & `value``."
+        "explanation": "Declares or executes line 5 cleanly for Form Structure, `action`, `method`, `name` & `value`."
       }
     ],
     "whenAndWhere": [
@@ -231,7 +231,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Form Structure, `action`, `method`, `name` & `value``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<form action method>` defines where and how inputs submit; only non-disabled controls with a `name` attribute (and",
+        "`<form action method>` defines where and how inputs submit; only non-disabled controls with a `name` attribute (and checked boxes/radios) are transmitted.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -279,23 +279,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form action=\"/search\" method=\"GET\">",
-        "explanation": "Executes or declares `<form action=\"/search\" method=\"GET\">` as part of `GET vs POST & Request Encoding (`enctype`)`."
+        "explanation": "Declares or executes line 1 cleanly for GET vs POST & Request Encoding (`enctype`)."
       },
       {
         "line": "<label for=\"q\">Search</label>",
-        "explanation": "Executes or declares `<label for=\"q\">Search</label>` as part of `GET vs POST & Request Encoding (`enctype`)`."
+        "explanation": "Declares or executes line 2 cleanly for GET vs POST & Request Encoding (`enctype`)."
       },
       {
         "line": "<input id=\"q\" name=\"q\" type=\"search\" placeholder=\"flexbox\">",
-        "explanation": "Executes or declares `<input id=\"q\" name=\"q\" type=\"search\" placeholder=\"fl` as part of `GET vs POST & Request Encoding (`enctype`)`."
+        "explanation": "Declares or executes line 3 cleanly for GET vs POST & Request Encoding (`enctype`)."
       },
       {
         "line": "<button type=\"submit\">Search</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Search</button>` as part of `GET vs POST & Request Encoding (`enctype`)`."
+        "explanation": "Declares or executes line 4 cleanly for GET vs POST & Request Encoding (`enctype`)."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `GET vs POST & Request Encoding (`enctype`)`."
+        "explanation": "Declares or executes line 5 cleanly for GET vs POST & Request Encoding (`enctype`)."
       }
     ],
     "whenAndWhere": [
@@ -473,7 +473,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`GET` appends form data to the URL query string (bookmarkable, ~2000 char practical cap, logged in browser history)",
+        "`GET` appends form data to the URL query string (bookmarkable, ~2000 char practical cap, logged in browser history); `POST` sends data in the HTTP request body using `application/x-www-form-urlencoded` or `multipart/form-data`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -520,23 +520,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<fieldset>",
-        "explanation": "Executes or declares `<fieldset>` as part of `Accessible Labels, `<fieldset>` & `<legend>``."
+        "explanation": "Declares or executes line 1 cleanly for Accessible Labels, `<fieldset>` & `<legend>`."
       },
       {
         "line": "<legend>Exam Track</legend>",
-        "explanation": "Executes or declares `<legend>Exam Track</legend>` as part of `Accessible Labels, `<fieldset>` & `<legend>``."
+        "explanation": "Declares or executes line 2 cleanly for Accessible Labels, `<fieldset>` & `<legend>`."
       },
       {
         "line": "<label><input type=\"radio\" name=\"track\" value=\"mid\" checked> Mid-Sem</label>",
-        "explanation": "Executes or declares `<label><input type=\"radio\" name=\"track\" value=\"mid\" ` as part of `Accessible Labels, `<fieldset>` & `<legend>``."
+        "explanation": "Declares or executes line 3 cleanly for Accessible Labels, `<fieldset>` & `<legend>`."
       },
       {
         "line": "<label><input type=\"radio\" name=\"track\" value=\"end\"> End-Sem</label>",
-        "explanation": "Executes or declares `<label><input type=\"radio\" name=\"track\" value=\"end\">` as part of `Accessible Labels, `<fieldset>` & `<legend>``."
+        "explanation": "Declares or executes line 4 cleanly for Accessible Labels, `<fieldset>` & `<legend>`."
       },
       {
         "line": "</fieldset>",
-        "explanation": "Executes or declares `</fieldset>` as part of `Accessible Labels, `<fieldset>` & `<legend>``."
+        "explanation": "Declares or executes line 5 cleanly for Accessible Labels, `<fieldset>` & `<legend>`."
       }
     ],
     "whenAndWhere": [
@@ -715,7 +715,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<label for=\"id\">` (or wrapping `<label><input> Text</label>`) binds text to a control, enlarging touch target area"
+        "`<label for=\"id\">` (or wrapping `<label><input> Text</label>`) binds text to a control, enlarging touch target area and informing screen readers; `<fieldset>` + `<legend>` groups related controls like radios."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `<label for=\"id\">` (or wrapping `<label><input> Text</label>`) binds text to a control, enlarging touch target area and informing screen readers; `<fieldset>` + `<legend>` groups related controls like radios. (Clicking the label text focuses inputs or toggles checkboxes automatically.)"
@@ -760,27 +760,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form style=\"display:grid;gap:8px;max-width:320px\">",
-        "explanation": "Executes or declares `<form style=\"display:grid;gap:8px;max-width:320px\">` as part of `Text, Password, Email, URL, Search, Tel & Number Inputs`."
+        "explanation": "Declares or executes line 1 cleanly for Text, Password, Email, URL, Search, Tel & Number Inputs."
       },
       {
         "line": "<label>Email <input type=\"email\" name=\"email\" autocomplete=\"email\" required></label>",
-        "explanation": "Executes or declares `<label>Email <input type=\"email\" name=\"email\" autoco` as part of `Text, Password, Email, URL, Search, Tel & Number Inputs`."
+        "explanation": "Declares or executes line 2 cleanly for Text, Password, Email, URL, Search, Tel & Number Inputs."
       },
       {
         "line": "<label>Password <input type=\"password\" name=\"pw\" autocomplete=\"current-password\" minlength=\"8\" required></label>",
-        "explanation": "Executes or declares `<label>Password <input type=\"password\" name=\"pw\" aut` as part of `Text, Password, Email, URL, Search, Tel & Number Inputs`."
+        "explanation": "Declares or executes line 3 cleanly for Text, Password, Email, URL, Search, Tel & Number Inputs."
       },
       {
         "line": "<label>Phone <input type=\"tel\" name=\"phone\" inputmode=\"tel\" pattern=\"[0-9]{10}\"></label>",
-        "explanation": "Executes or declares `<label>Phone <input type=\"tel\" name=\"phone\" inputmod` as part of `Text, Password, Email, URL, Search, Tel & Number Inputs`."
+        "explanation": "Declares or executes line 4 cleanly for Text, Password, Email, URL, Search, Tel & Number Inputs."
       },
       {
         "line": "<label>Credits <input type=\"number\" name=\"credits\" min=\"1\" max=\"24\" value=\"4\"></label>",
-        "explanation": "Executes or declares `<label>Credits <input type=\"number\" name=\"credits\" m` as part of `Text, Password, Email, URL, Search, Tel & Number Inputs`."
+        "explanation": "Declares or executes line 5 cleanly for Text, Password, Email, URL, Search, Tel & Number Inputs."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Text, Password, Email, URL, Search, Tel & Number Inputs`."
+        "explanation": "Declares or executes line 6 cleanly for Text, Password, Email, URL, Search, Tel & Number Inputs."
       }
     ],
     "whenAndWhere": [
@@ -956,7 +956,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Text, Password, Email, URL, Search, Tel & Number Inputs`?",
       "options": [
-        "Typed inputs (`text`, `password`, `email`, `number`, `tel`, `url`, `search`) adapt keyboard layout, masking, and bu",
+        "Typed inputs (`text`, `password`, `email`, `number`, `tel`, `url`, `search`) adapt keyboard layout, masking, and built-in validation rules; combine `inputmode` and `autocomplete` for mobile polish.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1004,23 +1004,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form>",
-        "explanation": "Executes or declares `<form>` as part of `Checkboxes & Radio Buttons (`checked`, Grouping)`."
+        "explanation": "Declares or executes line 1 cleanly for Checkboxes & Radio Buttons (`checked`, Grouping)."
       },
       {
         "line": "<label><input type=\"checkbox\" name=\"terms\" value=\"yes\" required> Agree to honour code</label>",
-        "explanation": "Executes or declares `<label><input type=\"checkbox\" name=\"terms\" value=\"ye` as part of `Checkboxes & Radio Buttons (`checked`, Grouping)`."
+        "explanation": "Declares or executes line 2 cleanly for Checkboxes & Radio Buttons (`checked`, Grouping)."
       },
       {
         "line": "<label><input type=\"radio\" name=\"mode\" value=\"lab\" checked> Practical</label>",
-        "explanation": "Executes or declares `<label><input type=\"radio\" name=\"mode\" value=\"lab\" c` as part of `Checkboxes & Radio Buttons (`checked`, Grouping)`."
+        "explanation": "Declares or executes line 3 cleanly for Checkboxes & Radio Buttons (`checked`, Grouping)."
       },
       {
         "line": "<label><input type=\"radio\" name=\"mode\" value=\"theory\"> Theory</label>",
-        "explanation": "Executes or declares `<label><input type=\"radio\" name=\"mode\" value=\"theory` as part of `Checkboxes & Radio Buttons (`checked`, Grouping)`."
+        "explanation": "Declares or executes line 4 cleanly for Checkboxes & Radio Buttons (`checked`, Grouping)."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Checkboxes & Radio Buttons (`checked`, Grouping)`."
+        "explanation": "Declares or executes line 5 cleanly for Checkboxes & Radio Buttons (`checked`, Grouping)."
       }
     ],
     "whenAndWhere": [
@@ -1197,7 +1197,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Checkboxes & Radio Buttons (`checked`, Grouping)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Sharing the same `name` groups `<input type=\"radio\">` controls into one mutually exclusive selection, whereas `<inp",
+        "Sharing the same `name` groups `<input type=\"radio\">` controls into one mutually exclusive selection, whereas `<input type=\"checkbox\">` toggles independent booleans.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1244,27 +1244,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form oninput=\"scoreOut.value = score.value\">",
-        "explanation": "Executes or declares `<form oninput=\"scoreOut.value = score.value\">` as part of `Date, Time, Color, Range (`<output>`) & Hidden Inputs`."
+        "explanation": "Declares or executes line 1 cleanly for Date, Time, Color, Range (`<output>`) & Hidden Inputs."
       },
       {
         "line": "<label>Date <input type=\"date\" name=\"examDate\"></label>",
-        "explanation": "Executes or declares `<label>Date <input type=\"date\" name=\"examDate\"></lab` as part of `Date, Time, Color, Range (`<output>`) & Hidden Inputs`."
+        "explanation": "Declares or executes line 2 cleanly for Date, Time, Color, Range (`<output>`) & Hidden Inputs."
       },
       {
         "line": "<label>Accent <input type=\"color\" name=\"accent\" value=\"#2451e6\"></label>",
-        "explanation": "Executes or declares `<label>Accent <input type=\"color\" name=\"accent\" valu` as part of `Date, Time, Color, Range (`<output>`) & Hidden Inputs`."
+        "explanation": "Declares or executes line 3 cleanly for Date, Time, Color, Range (`<output>`) & Hidden Inputs."
       },
       {
         "line": "<label>Target Score <input id=\"score\" name=\"score\" type=\"range\" min=\"0\" max=\"100\" value=\"80\"></label>",
-        "explanation": "Executes or declares `<label>Target Score <input id=\"score\" name=\"score\" t` as part of `Date, Time, Color, Range (`<output>`) & Hidden Inputs`."
+        "explanation": "Declares or executes line 4 cleanly for Date, Time, Color, Range (`<output>`) & Hidden Inputs."
       },
       {
         "line": "<output name=\"scoreOut\" for=\"score\">80</output>",
-        "explanation": "Executes or declares `<output name=\"scoreOut\" for=\"score\">80</output>` as part of `Date, Time, Color, Range (`<output>`) & Hidden Inputs`."
+        "explanation": "Declares or executes line 5 cleanly for Date, Time, Color, Range (`<output>`) & Hidden Inputs."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Date, Time, Color, Range (`<output>`) & Hidden Inputs`."
+        "explanation": "Declares or executes line 6 cleanly for Date, Time, Color, Range (`<output>`) & Hidden Inputs."
       }
     ],
     "whenAndWhere": [
@@ -1442,7 +1442,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`date`, `time`, `datetime-local` emit standardized ISO strings; `color` emits `#rrggbb`; `range` slides numbers (pa",
+        "`date`, `time`, `datetime-local` emit standardized ISO strings; `color` emits `#rrggbb`; `range` slides numbers (paired with `<output>`); `hidden` stores non-visible form values (never secrets or trusted prices).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1488,23 +1488,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form action=\"/upload\" method=\"POST\" enctype=\"multipart/form-data\">",
-        "explanation": "Executes or declares `<form action=\"/upload\" method=\"POST\" enctype=\"multip` as part of `File Inputs (`<input type=\"file\">`) & Upload Security`."
+        "explanation": "Declares or executes line 1 cleanly for File Inputs (`<input type=\"file\">`) & Upload Security."
       },
       {
         "line": "<label for=\"doc\">Assignment PDF</label>",
-        "explanation": "Executes or declares `<label for=\"doc\">Assignment PDF</label>` as part of `File Inputs (`<input type=\"file\">`) & Upload Security`."
+        "explanation": "Declares or executes line 2 cleanly for File Inputs (`<input type=\"file\">`) & Upload Security."
       },
       {
         "line": "<input id=\"doc\" name=\"doc\" type=\"file\" accept=\"application/pdf,.pdf\" required>",
-        "explanation": "Executes or declares `<input id=\"doc\" name=\"doc\" type=\"file\" accept=\"appli` as part of `File Inputs (`<input type=\"file\">`) & Upload Security`."
+        "explanation": "Declares or executes line 3 cleanly for File Inputs (`<input type=\"file\">`) & Upload Security."
       },
       {
         "line": "<button type=\"submit\">Upload</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Upload</button>` as part of `File Inputs (`<input type=\"file\">`) & Upload Security`."
+        "explanation": "Declares or executes line 4 cleanly for File Inputs (`<input type=\"file\">`) & Upload Security."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `File Inputs (`<input type=\"file\">`) & Upload Security`."
+        "explanation": "Declares or executes line 5 cleanly for File Inputs (`<input type=\"file\">`) & Upload Security."
       }
     ],
     "whenAndWhere": [
@@ -1683,7 +1683,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<input type=\"file\" accept multiple>` selects client files; `accept` is merely a UI hint so servers must validate f"
+        "`<input type=\"file\" accept multiple>` selects client files; `accept` is merely a UI hint so servers must validate file size, magic bytes, randomized storage filenames, and non-executable paths."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `<input type=\"file\" accept multiple>` selects client files; `accept` is merely a UI hint so servers must validate file size, magic bytes, randomized storage filenames, and non-executable paths. (Uploading `.html` or `.svg` directly into a served origin executes stored XSS scripts.)"
@@ -1728,19 +1728,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<label>Language <select name=\"lang\">",
-        "explanation": "Executes or declares `<label>Language <select name=\"lang\">` as part of ``<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>``."
+        "explanation": "Declares or executes line 1 cleanly for `<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>`."
       },
       {
         "line": "<optgroup label=\"Core\"><option value=\"html\">HTML</option><option value=\"css\">CSS</option></optgroup>",
-        "explanation": "Executes or declares `<optgroup label=\"Core\"><option value=\"html\">HTML</op` as part of ``<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>``."
+        "explanation": "Declares or executes line 2 cleanly for `<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>`."
       },
       {
         "line": "</select></label>",
-        "explanation": "Executes or declares `</select></label>` as part of ``<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>``."
+        "explanation": "Declares or executes line 3 cleanly for `<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>`."
       },
       {
         "line": "<label>Notes <textarea name=\"notes\" rows=\"3\" maxlength=\"300\"></textarea></label>",
-        "explanation": "Executes or declares `<label>Notes <textarea name=\"notes\" rows=\"3\" maxleng` as part of ``<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>``."
+        "explanation": "Declares or executes line 4 cleanly for `<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>`."
       }
     ],
     "whenAndWhere": [
@@ -1916,7 +1916,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes ``<select>`, `<option>`, `<optgroup>`, `<datalist>` & `<textarea>``?",
       "options": [
-        "`<select>` creates a dropdown list (`<optgroup>` groups `<option>`s); `<datalist>` offers filterable suggestions at",
+        "`<select>` creates a dropdown list (`<optgroup>` groups `<option>`s); `<datalist>` offers filterable suggestions attached via `list=\"id\"`; `<textarea>` handles multi-line prose.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1964,27 +1964,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form>",
-        "explanation": "Executes or declares `<form>` as part of `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`."
+        "explanation": "Declares or executes line 1 cleanly for Buttons: `submit`, `reset`, `button` & Disabled vs Readonly."
       },
       {
         "line": "<input name=\"studentId\" value=\"24CSE01\" readonly>",
-        "explanation": "Executes or declares `<input name=\"studentId\" value=\"24CSE01\" readonly>` as part of `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`."
+        "explanation": "Declares or executes line 2 cleanly for Buttons: `submit`, `reset`, `button` & Disabled vs Readonly."
       },
       {
         "line": "<button type=\"button\" id=\"peek\">Show Info</button>",
-        "explanation": "Executes or declares `<button type=\"button\" id=\"peek\">Show Info</button>` as part of `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`."
+        "explanation": "Declares or executes line 3 cleanly for Buttons: `submit`, `reset`, `button` & Disabled vs Readonly."
       },
       {
         "line": "<button type=\"reset\">Clear</button>",
-        "explanation": "Executes or declares `<button type=\"reset\">Clear</button>` as part of `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`."
+        "explanation": "Declares or executes line 4 cleanly for Buttons: `submit`, `reset`, `button` & Disabled vs Readonly."
       },
       {
         "line": "<button type=\"submit\">Save</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Save</button>` as part of `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`."
+        "explanation": "Declares or executes line 5 cleanly for Buttons: `submit`, `reset`, `button` & Disabled vs Readonly."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`."
+        "explanation": "Declares or executes line 6 cleanly for Buttons: `submit`, `reset`, `button` & Disabled vs Readonly."
       }
     ],
     "whenAndWhere": [
@@ -2161,7 +2161,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Buttons: `submit`, `reset`, `button` & Disabled vs Readonly`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<button type=\"submit|reset|button\">` sets action intent; `disabled` dims, blocks focus, and omits values from subm",
+        "`<button type=\"submit|reset|button\">` sets action intent; `disabled` dims, blocks focus, and omits values from submission, while `readonly` preserves focus and transmits values.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2208,19 +2208,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form>",
-        "explanation": "Executes or declares `<form>` as part of `Built-in Validation Attributes, `:user-invalid` & Constraints`."
+        "explanation": "Declares or executes line 1 cleanly for Built-in Validation Attributes, `:user-invalid` & Constraints."
       },
       {
         "line": "<label>Course Code <input name=\"code\" required pattern=\"[A-Z]{3}[0-9]{3}\" title=\"Three uppercase letters then 3 digits\"></label>",
-        "explanation": "Executes or declares `<label>Course Code <input name=\"code\" required patte` as part of `Built-in Validation Attributes, `:user-invalid` & Constraints`."
+        "explanation": "Declares or executes line 2 cleanly for Built-in Validation Attributes, `:user-invalid` & Constraints."
       },
       {
         "line": "<button type=\"submit\">Check</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Check</button>` as part of `Built-in Validation Attributes, `:user-invalid` & Constraints`."
+        "explanation": "Declares or executes line 3 cleanly for Built-in Validation Attributes, `:user-invalid` & Constraints."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Built-in Validation Attributes, `:user-invalid` & Constraints`."
+        "explanation": "Declares or executes line 4 cleanly for Built-in Validation Attributes, `:user-invalid` & Constraints."
       }
     ],
     "whenAndWhere": [
@@ -2398,7 +2398,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "HTML5 validation rules prevent form submission on invalid fields and expose `:valid`, `:invalid`, and modern `:user",
+        "HTML5 validation rules prevent form submission on invalid fields and expose `:valid`, `:invalid`, and modern `:user-invalid` CSS pseudo-classes.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2445,27 +2445,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const form = document.querySelector('#f');",
-        "explanation": "Executes or declares `const form = document.querySelector('#f');` as part of `FormData API & Constraint Validation API`."
+        "explanation": "Declares or executes line 1 cleanly for FormData API & Constraint Validation API."
       },
       {
         "line": "form.addEventListener('submit', (e) => {",
-        "explanation": "Executes or declares `form.addEventListener('submit', (e) => {` as part of `FormData API & Constraint Validation API`."
+        "explanation": "Declares or executes line 2 cleanly for FormData API & Constraint Validation API."
       },
       {
         "line": "e.preventDefault();",
-        "explanation": "Executes or declares `e.preventDefault();` as part of `FormData API & Constraint Validation API`."
+        "explanation": "Declares or executes line 3 cleanly for FormData API & Constraint Validation API."
       },
       {
         "line": "const data = Object.fromEntries(new FormData(form));",
-        "explanation": "Executes or declares `const data = Object.fromEntries(new FormData(form));` as part of `FormData API & Constraint Validation API`."
+        "explanation": "Declares or executes line 4 cleanly for FormData API & Constraint Validation API."
       },
       {
         "line": "document.querySelector('#out').textContent = JSON.stringify(data);",
-        "explanation": "Executes or declares `document.querySelector('#out').textContent = JSON.st` as part of `FormData API & Constraint Validation API`."
+        "explanation": "Declares or executes line 5 cleanly for FormData API & Constraint Validation API."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `FormData API & Constraint Validation API`."
+        "explanation": "Declares or executes line 6 cleanly for FormData API & Constraint Validation API."
       }
     ],
     "whenAndWhere": [
@@ -2644,7 +2644,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`new FormData(form)` extracts name/value pairs of enabled successful controls; `checkValidity()`, `reportValidity()"
+        "`new FormData(form)` extracts name/value pairs of enabled successful controls; `checkValidity()`, `reportValidity()`, and `setCustomValidity(msg)` coordinate custom rules."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `new FormData(form)` extracts name/value pairs of enabled successful controls; `checkValidity()`, `reportValidity()`, and `setCustomValidity(msg)` coordinate custom rules. (Calling `form.submit()` directly skips `submit` event listeners and validation—prefer `form.requestSubmit()`.)"
@@ -2689,15 +2689,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<label for=\"pw\">Password</label>",
-        "explanation": "Executes or declares `<label for=\"pw\">Password</label>` as part of `Placeholder, `autocomplete` Tokens & Accessible Error Messages`."
+        "explanation": "Declares or executes line 1 cleanly for Placeholder, `autocomplete` Tokens & Accessible Error Messages."
       },
       {
         "line": "<input id=\"pw\" name=\"pw\" type=\"password\" autocomplete=\"new-password\" aria-describedby=\"pw-help\" minlength=\"10\" required>",
-        "explanation": "Executes or declares `<input id=\"pw\" name=\"pw\" type=\"password\" autocomplet` as part of `Placeholder, `autocomplete` Tokens & Accessible Error Messages`."
+        "explanation": "Declares or executes line 2 cleanly for Placeholder, `autocomplete` Tokens & Accessible Error Messages."
       },
       {
         "line": "<small id=\"pw-help\">Use at least 10 characters.</small>",
-        "explanation": "Executes or declares `<small id=\"pw-help\">Use at least 10 characters.</sma` as part of `Placeholder, `autocomplete` Tokens & Accessible Error Messages`."
+        "explanation": "Declares or executes line 3 cleanly for Placeholder, `autocomplete` Tokens & Accessible Error Messages."
       }
     ],
     "whenAndWhere": [
@@ -2873,7 +2873,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Placeholder, `autocomplete` Tokens & Accessible Error Messages`?",
       "options": [
-        "Standardized `autocomplete` tokens (`username`, `current-password`, `new-password`, `one-time-code`) satisfy WCAG 1",
+        "Standardized `autocomplete` tokens (`username`, `current-password`, `new-password`, `one-time-code`) satisfy WCAG 1.3.5; `aria-invalid=\"true\"` + `aria-describedby` announce errors cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -2921,27 +2921,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form action=\"/login\" method=\"POST\">",
-        "explanation": "Executes or declares `<form action=\"/login\" method=\"POST\">` as part of `Multipart Uploads, Rate Limits & Form Security`."
+        "explanation": "Declares or executes line 1 cleanly for Multipart Uploads, Rate Limits & Form Security."
       },
       {
         "line": "<input type=\"hidden\" name=\"csrf_token\" value=\"server-issued-random-token\">",
-        "explanation": "Executes or declares `<input type=\"hidden\" name=\"csrf_token\" value=\"server` as part of `Multipart Uploads, Rate Limits & Form Security`."
+        "explanation": "Declares or executes line 2 cleanly for Multipart Uploads, Rate Limits & Form Security."
       },
       {
         "line": "<label for=\"u\">Email <input id=\"u\" name=\"email\" type=\"email\" autocomplete=\"username\" required></label>",
-        "explanation": "Executes or declares `<label for=\"u\">Email <input id=\"u\" name=\"email\" type` as part of `Multipart Uploads, Rate Limits & Form Security`."
+        "explanation": "Declares or executes line 3 cleanly for Multipart Uploads, Rate Limits & Form Security."
       },
       {
         "line": "<label for=\"p\">Password <input id=\"p\" name=\"password\" type=\"password\" autocomplete=\"current-password\" required></label>",
-        "explanation": "Executes or declares `<label for=\"p\">Password <input id=\"p\" name=\"password` as part of `Multipart Uploads, Rate Limits & Form Security`."
+        "explanation": "Declares or executes line 4 cleanly for Multipart Uploads, Rate Limits & Form Security."
       },
       {
         "line": "<button type=\"submit\">Sign in</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Sign in</button>` as part of `Multipart Uploads, Rate Limits & Form Security`."
+        "explanation": "Declares or executes line 5 cleanly for Multipart Uploads, Rate Limits & Form Security."
       },
       {
         "line": "</form>",
-        "explanation": "Executes or declares `</form>` as part of `Multipart Uploads, Rate Limits & Form Security`."
+        "explanation": "Declares or executes line 6 cleanly for Multipart Uploads, Rate Limits & Form Security."
       }
     ],
     "whenAndWhere": [
@@ -3118,7 +3118,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Multipart Uploads, Rate Limits & Form Security`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Attackers using cURL or DevTools delete client attributes trivially; servers must re-validate all types, bounds, CS",
+        "Attackers using cURL or DevTools delete client attributes trivially; servers must re-validate all types, bounds, CSRF tokens, rate limits, and issue generic authentication errors.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -3165,27 +3165,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<form id=\"reg\">",
-        "explanation": "Executes or declares `<form id=\"reg\">` as part of `Forms Capstone: Accessible Student Registration Form`."
+        "explanation": "Declares or executes line 1 cleanly for Forms Capstone: Accessible Student Registration Form."
       },
       {
         "line": "<fieldset><legend>Student Registration</legend>",
-        "explanation": "Executes or declares `<fieldset><legend>Student Registration</legend>` as part of `Forms Capstone: Accessible Student Registration Form`."
+        "explanation": "Declares or executes line 2 cleanly for Forms Capstone: Accessible Student Registration Form."
       },
       {
         "line": "<label for=\"sn\">Name</label><input id=\"sn\" name=\"name\" required>",
-        "explanation": "Executes or declares `<label for=\"sn\">Name</label><input id=\"sn\" name=\"nam` as part of `Forms Capstone: Accessible Student Registration Form`."
+        "explanation": "Declares or executes line 3 cleanly for Forms Capstone: Accessible Student Registration Form."
       },
       {
         "line": "<label for=\"se\">SAU Email</label><input id=\"se\" name=\"email\" type=\"email\" required>",
-        "explanation": "Executes or declares `<label for=\"se\">SAU Email</label><input id=\"se\" name` as part of `Forms Capstone: Accessible Student Registration Form`."
+        "explanation": "Declares or executes line 4 cleanly for Forms Capstone: Accessible Student Registration Form."
       },
       {
         "line": "<button type=\"submit\">Register</button>",
-        "explanation": "Executes or declares `<button type=\"submit\">Register</button>` as part of `Forms Capstone: Accessible Student Registration Form`."
+        "explanation": "Declares or executes line 5 cleanly for Forms Capstone: Accessible Student Registration Form."
       },
       {
         "line": "</fieldset>",
-        "explanation": "Executes or declares `</fieldset>` as part of `Forms Capstone: Accessible Student Registration Form`."
+        "explanation": "Declares or executes line 6 cleanly for Forms Capstone: Accessible Student Registration Form."
       }
     ],
     "whenAndWhere": [
@@ -3363,7 +3363,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "A complete production form combines accessible `<label>` pairing, `<fieldset>` grouping, typed inputs with `autocom",
+        "A complete production form combines accessible `<label>` pairing, `<fieldset>` grouping, typed inputs with `autocomplete`, `:user-invalid` feedback, and a `role=\"status\"` live confirmation message.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

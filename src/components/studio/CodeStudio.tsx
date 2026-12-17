@@ -59,7 +59,7 @@ export function CodeStudio({
   saveState = "saved",
   compact = false,
 }: CodeStudioProps) {
-  const { theme } = useTheme();
+  const { isDark } = useTheme();
   const [files, setFiles] = useState<Record<string, string>>(initialFiles);
   const fileNames = useMemo(() => Object.keys(files).sort(), [files]);
   const [activeFile, setActiveFile] = useState<string>(() =>
@@ -85,8 +85,8 @@ export function CodeStudio({
   filesRef.current = files;
   const onFilesChangeRef = useRef(onFilesChange);
   onFilesChangeRef.current = onFilesChange;
-  const themeRef = useRef(theme);
-  themeRef.current = theme;
+  const themeRef = useRef(isDark);
+  themeRef.current = isDark;
 
   // Sync when caller switches lesson/project
   useEffect(() => {
@@ -203,7 +203,7 @@ export function CodeStudio({
         keymap.of([...defaultKeymap, ...historyKeymap, ...searchKeymap]),
         runShortcut,
         langCompartment.of(langExtension(activeFile)),
-        themeCompartment.of(themeRef.current === "dark" ? oneDark : []),
+        themeCompartment.of(themeRef.current ? oneDark : []),
         updateListener,
       ],
     });
@@ -220,9 +220,9 @@ export function CodeStudio({
   // Sync theme changes live
   useEffect(() => {
     editorViewRef.current?.dispatch({
-      effects: themeCompartment.reconfigure(theme === "dark" ? oneDark : []),
+      effects: themeCompartment.reconfigure(isDark ? oneDark : []),
     });
-  }, [theme, themeCompartment]);
+  }, [isDark, themeCompartment]);
 
   // Trigger auto preview cleanly with debounce
   useEffect(() => {
@@ -313,14 +313,16 @@ export function CodeStudio({
       style={{
         display: "flex",
         flexDirection: "column",
-        height: fullScreen ? "100vh" : compact ? "540px" : "680px",
+        minHeight: fullScreen ? "100dvh" : undefined,
+        height: fullScreen ? "100dvh" : "auto",
         position: fullScreen ? "fixed" : "relative",
         inset: fullScreen ? 0 : undefined,
         zIndex: fullScreen ? 900 : 1,
         border: "1px solid var(--border-subtle)",
         borderRadius: fullScreen ? 0 : "var(--radius-md)",
         background: "var(--bg-surface)",
-        overflow: "hidden",
+        overflow: fullScreen ? "auto" : "visible",
+        minWidth: 0,
       }}
     >
       {/* Studio Toolbar */}
@@ -570,7 +572,7 @@ export function CodeStudio({
               flex: 1,
               border: 0,
               background: "#ffffff",
-              minHeight: "140px",
+              minHeight: compact ? "300px" : "420px",
             }}
           />
 

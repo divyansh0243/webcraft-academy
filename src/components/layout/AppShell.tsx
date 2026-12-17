@@ -15,15 +15,14 @@ import {
   BarChart3,
   Settings,
   ShieldCheck,
-  Sun,
-  Moon,
+  Palette,
   Search,
   LogOut,
   LogIn,
   Menu,
   X,
 } from "lucide-react";
-import { useTheme } from "../../hooks/useTheme";
+import { THEME_OPTIONS, useTheme, type Theme } from "../../hooks/useTheme";
 import { useAuth } from "../../hooks/useAuth";
 import { useStudentStore } from "../../hooks/useStudentStore";
 import type { LearningMode } from "../../types/curriculum";
@@ -59,7 +58,7 @@ export function AppShell({
   children: ReactNode;
   onOpenSearch: () => void;
 }) {
-  const { theme, toggleTheme } = useTheme();
+  const { theme, setTheme } = useTheme();
   const { user, profile, isAdmin, logout } = useAuth();
   const { learningMode, setLearningMode } = useStudentStore();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -165,15 +164,20 @@ export function AppShell({
             <option value="exam">Examination Mode</option>
           </select>
 
-          <button
-            type="button"
-            className="wc-btn wc-btn--sm wc-btn--ghost"
-            onClick={toggleTheme}
-            aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-            title={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-          >
-            {theme === "light" ? <Moon size={16} /> : <Sun size={16} />}
-          </button>
+          <label style={{ display: "inline-flex", alignItems: "center", gap: "4px" }}>
+            <Palette size={14} className="wc-hide-mobile" style={{ color: "var(--accent-primary)" }} />
+            <select
+              aria-label="Color theme mode"
+              className="wc-select"
+              style={{ width: "auto", minHeight: "30px", padding: "2px 8px", fontSize: "0.75rem" }}
+              value={theme}
+              onChange={(e) => setTheme(e.target.value as Theme)}
+            >
+              {THEME_OPTIONS.map((t) => (
+                <option key={t.id} value={t.id}>{t.label}</option>
+              ))}
+            </select>
+          </label>
 
           {user ? (
             <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
@@ -224,6 +228,10 @@ export function AppShell({
             flexDirection: "column",
             gap: "2px",
             overflowY: "auto",
+            position: "sticky",
+            top: "56px",
+            height: "calc(100dvh - 56px)",
+            alignSelf: "start",
           }}
         >
           {NAV_ITEMS.filter((item) => !item.adminOnly || isAdmin).map((item) => (

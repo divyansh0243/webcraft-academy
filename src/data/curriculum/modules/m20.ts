@@ -38,11 +38,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const ul = document.getElementById('list');",
-        "explanation": "Executes or declares `const ul = document.getElementById('list');` as part of `The Document Object Model (DOM) & Nodes vs Elements`."
+        "explanation": "Declares or executes line 1 cleanly for The Document Object Model (DOM) & Nodes vs Elements."
       },
       {
         "line": "console.log('Elements:', ul.children.length, 'All Nodes:', ul.childNodes.length);",
-        "explanation": "Executes or declares `console.log('Elements:', ul.children.length, 'All No` as part of `The Document Object Model (DOM) & Nodes vs Elements`."
+        "explanation": "Declares or executes line 2 cleanly for The Document Object Model (DOM) & Nodes vs Elements."
       }
     ],
     "whenAndWhere": [
@@ -218,7 +218,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `The Document Object Model (DOM) & Nodes vs Elements`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Elements represent HTML tags (`div`, `li`), while text and comments are non-element Nodes; `children` returns eleme",
+        "Elements represent HTML tags (`div`, `li`), while text and comments are non-element Nodes; `children` returns element children only whereas `childNodes` includes whitespace text nodes too.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -266,11 +266,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const items = document.querySelectorAll('.topic');",
-        "explanation": "Executes or declares `const items = document.querySelectorAll('.topic');` as part of `Selecting Elements (`getElementById`, `querySelector`, Static vs Live)`."
+        "explanation": "Declares or executes line 1 cleanly for Selecting Elements (`getElementById`, `querySelector`, Static vs Live)."
       },
       {
         "line": "console.log('Matched:', items.length, 'First:', items[0]?.textContent);",
-        "explanation": "Executes or declares `console.log('Matched:', items.length, 'First:', item` as part of `Selecting Elements (`getElementById`, `querySelector`, Static vs Live)`."
+        "explanation": "Declares or executes line 2 cleanly for Selecting Elements (`getElementById`, `querySelector`, Static vs Live)."
       }
     ],
     "whenAndWhere": [
@@ -447,7 +447,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`getElementById` selects by raw ID (no `#`); `querySelector`/`All` accept any CSS selector returning a static `Node",
+        "`getElementById` selects by raw ID (no `#`); `querySelector`/`All` accept any CSS selector returning a static `NodeList`; `getElementsByClassName`/`TagName` return live `HTMLCollection`s that mutate automatically during loops.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -493,11 +493,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const untrusted = '<img src=x onerror=alert(1)>';",
-        "explanation": "Executes or declares `const untrusted = '<img src=x onerror=alert(1)>';` as part of ``textContent` vs `innerText` vs `innerHTML` Security Risks`."
+        "explanation": "Declares or executes line 1 cleanly for `textContent` vs `innerText` vs `innerHTML` Security Risks."
       },
       {
         "line": "document.getElementById('safe').textContent = untrusted;",
-        "explanation": "Executes or declares `document.getElementById('safe').textContent = untrus` as part of ``textContent` vs `innerText` vs `innerHTML` Security Risks`."
+        "explanation": "Declares or executes line 2 cleanly for `textContent` vs `innerText` vs `innerHTML` Security Risks."
       }
     ],
     "whenAndWhere": [
@@ -675,7 +675,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`textContent` gets/sets raw unstyled text safely without reflow or HTML parsing; `innerText` reads CSS-visible rend"
+        "`textContent` gets/sets raw unstyled text safely without reflow or HTML parsing; `innerText` reads CSS-visible rendered text (forcing layout); `innerHTML` parses HTML markup strings."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `textContent` gets/sets raw unstyled text safely without reflow or HTML parsing; `innerText` reads CSS-visible rendered text (forcing layout); `innerHTML` parses HTML markup strings. (Even `<img src=x onerror=alert(1)>` injected via `innerHTML` executes JavaScript cleanly!)"
@@ -720,19 +720,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const ul = document.getElementById('tasks');",
-        "explanation": "Executes or declares `const ul = document.getElementById('tasks');` as part of `Creating, Appending, Removing & Replacing Elements`."
+        "explanation": "Declares or executes line 1 cleanly for Creating, Appending, Removing & Replacing Elements."
       },
       {
         "line": "const li = document.createElement('li');",
-        "explanation": "Executes or declares `const li = document.createElement('li');` as part of `Creating, Appending, Removing & Replacing Elements`."
+        "explanation": "Declares or executes line 2 cleanly for Creating, Appending, Removing & Replacing Elements."
       },
       {
         "line": "li.textContent = 'Added dynamically via append()';",
-        "explanation": "Executes or declares `li.textContent = 'Added dynamically via append()';` as part of `Creating, Appending, Removing & Replacing Elements`."
+        "explanation": "Declares or executes line 3 cleanly for Creating, Appending, Removing & Replacing Elements."
       },
       {
         "line": "ul.append(li);",
-        "explanation": "Executes or declares `ul.append(li);` as part of `Creating, Appending, Removing & Replacing Elements`."
+        "explanation": "Declares or executes line 4 cleanly for Creating, Appending, Removing & Replacing Elements."
       }
     ],
     "whenAndWhere": [
@@ -908,7 +908,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Creating, Appending, Removing & Replacing Elements`?",
       "options": [
-        "`createElement(tag)` instantiates detached nodes; insert with `append()`, `prepend()`, `before()`, `after()`, `repl",
+        "`createElement(tag)` instantiates detached nodes; insert with `append()`, `prepend()`, `before()`, `after()`, `replaceWith()`, or remove cleanly with `el.remove()` (no parent lookup needed!).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -957,15 +957,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const btn = document.getElementById('b');",
-        "explanation": "Executes or declares `const btn = document.getElementById('b');` as part of `DOM Traversal (`parentElement`, `closest`, Siblings)`."
+        "explanation": "Declares or executes line 1 cleanly for DOM Traversal (`parentElement`, `closest`, Siblings)."
       },
       {
         "line": "const card = btn.closest('.card');",
-        "explanation": "Executes or declares `const card = btn.closest('.card');` as part of `DOM Traversal (`parentElement`, `closest`, Siblings)`."
+        "explanation": "Declares or executes line 2 cleanly for DOM Traversal (`parentElement`, `closest`, Siblings)."
       },
       {
         "line": "card.dataset.active = 'true';",
-        "explanation": "Executes or declares `card.dataset.active = 'true';` as part of `DOM Traversal (`parentElement`, `closest`, Siblings)`."
+        "explanation": "Declares or executes line 3 cleanly for DOM Traversal (`parentElement`, `closest`, Siblings)."
       }
     ],
     "whenAndWhere": [
@@ -1142,7 +1142,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `DOM Traversal (`parentElement`, `closest`, Siblings)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`el.closest(css)` walks upward returning self or nearest matching ancestor; `parentElement`, `nextElementSibling`, ",
+        "`el.closest(css)` walks upward returning self or nearest matching ancestor; `parentElement`, `nextElementSibling`, and `previousElementSibling` walk element relationships skipping text nodes.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1189,15 +1189,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const inp = document.getElementById('box');",
-        "explanation": "Executes or declares `const inp = document.getElementById('box');` as part of `Attributes vs Properties & `dataset``."
+        "explanation": "Declares or executes line 1 cleanly for Attributes vs Properties & `dataset`."
       },
       {
         "line": "inp.value = 'Edited live';",
-        "explanation": "Executes or declares `inp.value = 'Edited live';` as part of `Attributes vs Properties & `dataset``."
+        "explanation": "Declares or executes line 2 cleanly for Attributes vs Properties & `dataset`."
       },
       {
         "line": "console.log('Attr:', inp.getAttribute('value'), 'Prop:', inp.value, 'Data:', inp.dataset.role);",
-        "explanation": "Executes or declares `console.log('Attr:', inp.getAttribute('value'), 'Pro` as part of `Attributes vs Properties & `dataset``."
+        "explanation": "Declares or executes line 3 cleanly for Attributes vs Properties & `dataset`."
       }
     ],
     "whenAndWhere": [
@@ -1375,7 +1375,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Attributes initialize default values; live properties (`value`, `checked`) track user edits; `el.dataset.myKey` map",
+        "Attributes initialize default values; live properties (`value`, `checked`) track user edits; `el.dataset.myKey` maps cleanly to `data-my-key` string attributes.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1421,11 +1421,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const card = document.getElementById('card');",
-        "explanation": "Executes or declares `const card = document.getElementById('card');` as part of ``classList` vs Inline `style` & Layout Thrashing`."
+        "explanation": "Declares or executes line 1 cleanly for `classList` vs Inline `style` & Layout Thrashing."
       },
       {
         "line": "card.classList.toggle('active');",
-        "explanation": "Executes or declares `card.classList.toggle('active');` as part of ``classList` vs Inline `style` & Layout Thrashing`."
+        "explanation": "Declares or executes line 2 cleanly for `classList` vs Inline `style` & Layout Thrashing."
       }
     ],
     "whenAndWhere": [
@@ -1603,7 +1603,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`classList` manages space-separated classes atomically keeping styling inside stylesheets (CSP safe); batch DOM rea"
+        "`classList` manages space-separated classes atomically keeping styling inside stylesheets (CSP safe); batch DOM reads and writes to avoid forced synchronous layout."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `classList` manages space-separated classes atomically keeping styling inside stylesheets (CSP safe); batch DOM reads and writes to avoid forced synchronous layout. (Reading `el.offsetHeight` inside a loop immediately after writing `el.style.width` forces browser layout recalculation on every iteration!)"
@@ -1648,19 +1648,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const tbody = document.getElementById('rows');",
-        "explanation": "Executes or declares `const tbody = document.getElementById('rows');` as part of `Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)`."
+        "explanation": "Declares or executes line 1 cleanly for Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)."
       },
       {
         "line": "const tr = document.createElement('tr');",
-        "explanation": "Executes or declares `const tr = document.createElement('tr');` as part of `Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)`."
+        "explanation": "Declares or executes line 2 cleanly for Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)."
       },
       {
         "line": "['11:00', 'Web Lab'].forEach(txt => { const td = document.createElement('td'); td.textContent = txt; tr.append(td); });",
-        "explanation": "Executes or declares `['11:00', 'Web Lab'].forEach(txt => { const td = doc` as part of `Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)`."
+        "explanation": "Declares or executes line 3 cleanly for Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)."
       },
       {
         "line": "tbody.append(tr);",
-        "explanation": "Executes or declares `tbody.append(tr);` as part of `Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)`."
+        "explanation": "Declares or executes line 4 cleanly for Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)."
       }
     ],
     "whenAndWhere": [
@@ -1836,7 +1836,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Dynamic Timetables & Safe Batch DOM (`DocumentFragment`)`?",
       "options": [
-        "Using `DocumentFragment` or array `append(...nodes)` inserts multiple generated elements in a single DOM mutation w",
+        "Using `DocumentFragment` or array `append(...nodes)` inserts multiple generated elements in a single DOM mutation without extra wrapper nodes.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1884,11 +1884,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const el = document.getElementById('btn');",
-        "explanation": "Executes or declares `const el = document.getElementById('btn');` as part of `Attributes Security & `matches()` Testing`."
+        "explanation": "Declares or executes line 1 cleanly for Attributes Security & `matches()` Testing."
       },
       {
         "line": "console.log('Matches .primary:', el.matches('.primary'));",
-        "explanation": "Executes or declares `console.log('Matches .primary:', el.matches('.primar` as part of `Attributes Security & `matches()` Testing`."
+        "explanation": "Declares or executes line 2 cleanly for Attributes Security & `matches()` Testing."
       }
     ],
     "whenAndWhere": [
@@ -2064,7 +2064,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Attributes Security & `matches()` Testing`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`el.matches(selector)` returns boolean membership cleanly; safe DOM APIs avoid `setAttribute('onclick', ...)` or un",
+        "`el.matches(selector)` returns boolean membership cleanly; safe DOM APIs avoid `setAttribute('onclick', ...)` or untrusted `href` assignments.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2111,15 +2111,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const topics = ['DOM Tree', 'Safe textContent', 'Event Delegation'];",
-        "explanation": "Executes or declares `const topics = ['DOM Tree', 'Safe textContent', 'Eve` as part of `DOM Manipulation Capstone: Synchronized List Builder`."
+        "explanation": "Declares or executes line 1 cleanly for DOM Manipulation Capstone: Synchronized List Builder."
       },
       {
         "line": "const list = document.getElementById('ul');",
-        "explanation": "Executes or declares `const list = document.getElementById('ul');` as part of `DOM Manipulation Capstone: Synchronized List Builder`."
+        "explanation": "Declares or executes line 2 cleanly for DOM Manipulation Capstone: Synchronized List Builder."
       },
       {
         "line": "list.replaceChildren(...topics.map(t => { const li = document.createElement('li'); li.textContent = t; return li; }));",
-        "explanation": "Executes or declares `list.replaceChildren(...topics.map(t => { const li =` as part of `DOM Manipulation Capstone: Synchronized List Builder`."
+        "explanation": "Declares or executes line 3 cleanly for DOM Manipulation Capstone: Synchronized List Builder."
       }
     ],
     "whenAndWhere": [

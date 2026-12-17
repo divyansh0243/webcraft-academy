@@ -4,28 +4,156 @@ import { ArrowRight, BookOpen, Code2, FlaskConical, GraduationCap, Library, Play
 import { ALL_LESSON_METAS, ALL_MODULES, LEARNING_TRACKS } from "../data/curriculum";
 import { useAuth } from "../hooks/useAuth";
 import { CodeBlock } from "../components/ui/CodeBlock";
+import { buildSandboxedSrcDoc } from "../lib/engines/evaluator";
 
-const HERO_DEMOS = [
+interface LiveWebsiteDemo {
+  id: string;
+  label: string;
+  tagline: string;
+  html: string;
+  css: string;
+  js: string;
+}
+
+const LIVE_WEBSITES: LiveWebsiteDemo[] = [
   {
-    id: "grid",
-    label: "CSS Grid Card",
-    lang: "css" as const,
-    code: `.course-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));\n  gap: 0.75rem;\n}\n.tile {\n  border-left: 3px solid #2451E6;\n  padding: 0.75rem;\n}`,
-    previewType: "grid" as const,
+    id: "saas",
+    label: "SaaS Landing Site",
+    tagline: "Responsive nav + feature bento + interactive waitlist form",
+    html: `<header class="site-nav">
+  <div class="logo">NovaCloud</div>
+  <nav><a href="#features">Features</a><a href="#pricing">Pricing</a></nav>
+</header>
+<section class="hero">
+  <span class="pill">v2.4 Released</span>
+  <h1>Ship resilient web apps 10x faster</h1>
+  <p>Zero-config edge routing, automated rollbacks, and live telemetry.</p>
+  <form id="waitlist" class="cta-row">
+    <input id="email" type="email" placeholder="you@studio.dev" required>
+    <button type="submit">Join Beta</button>
+  </form>
+  <p id="status" class="status"></p>
+</section>
+<section id="features" class="bento">
+  <article><h3>99.99% Edge SLA</h3><p>Sub-30ms global distribution.</p></article>
+  <article><h3>Strict Isolation</h3><p>Zero cross-tenant leakage.</p></article>
+</section>`,
+    css: `* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
+.site-nav { display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; background: #ffffff; border-bottom: 1px solid #e2e8f0; }
+.logo { font-weight: 800; color: #2563eb; }
+nav { display: flex; gap: 14px; font-size: 13px; }
+nav a { color: #334155; text-decoration: none; font-weight: 600; }
+.hero { padding: 22px 18px; background: #ffffff; border-bottom: 1px solid #e2e8f0; }
+.pill { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; }
+h1 { margin: 10px 0 6px; font-size: 21px; line-height: 1.2; }
+.hero p { margin: 0 0 12px; font-size: 13px; color: #475569; }
+.cta-row { display: flex; gap: 8px; flex-wrap: wrap; }
+input { flex: 1; min-width: 140px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; }
+button { background: #2563eb; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 13px; }
+.status { margin-top: 8px !important; color: #15803d !important; font-weight: 600; }
+.bento { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 14px 18px; }
+article { background: #fff; border: 1px solid #e2e8f0; border-left: 3px solid #0d9488; border-radius: 8px; padding: 10px; }
+article h3 { margin: 0 0 4px; font-size: 13px; }
+article p { margin: 0; font-size: 12px; color: #475569; }`,
+    js: `document.getElementById('waitlist')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const val = document.getElementById('email').value;
+  document.getElementById('status').textContent = 'Invited cleanly: ' + val;
+});`,
   },
   {
-    id: "dom",
-    label: "XSS-Safe DOM",
-    lang: "javascript" as const,
-    code: `function addComment(list, rawInput) {\n  const li = document.createElement('li');\n  // textContent neutralizes injected tags safely\n  li.textContent = rawInput;\n  list.appendChild(li);\n}`,
-    previewType: "dom" as const,
+    id: "pricing",
+    label: "Pricing & Cart UI",
+    tagline: "Interactive billing switch + live subtotal DOM calculation",
+    html: `<main class="wrap">
+  <div class="top">
+    <h2>Team Engineering Plans</h2>
+    <button id="billing" type="button">Billing: Monthly</button>
+  </div>
+  <div class="plans">
+    <article class="plan">
+      <h3>Starter Studio</h3>
+      <div class="price" data-mo="12">$12<span>/mo</span></div>
+      <button class="pick" data-plan="Starter">Select Plan</button>
+    </article>
+    <article class="plan featured">
+      <h3>Pro Academy</h3>
+      <div class="price" data-mo="29">$29<span>/mo</span></div>
+      <button class="pick" data-plan="Pro">Select Plan</button>
+    </article>
+  </div>
+  <footer id="summary" class="summary">Click any plan or toggle billing cycle.</footer>
+</main>`,
+    css: `body { margin: 0; font-family: system-ui, sans-serif; background: #faf9f6; padding: 16px; color: #18181b; }
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+h2 { margin: 0; font-size: 16px; }
+#billing { padding: 5px 10px; border: 1px solid #d4d4d8; border-radius: 999px; background: #fff; font-size: 12px; font-weight: 600; cursor: pointer; }
+.plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.plan { background: #fff; border: 1px solid #e4e4e7; border-radius: 10px; padding: 12px; display: grid; gap: 8px; }
+.plan.featured { border-color: #ea580c; border-width: 2px; }
+.plan h3 { margin: 0; font-size: 14px; }
+.price { font-size: 22px; font-weight: 800; color: #2563eb; }
+.price span { font-size: 12px; color: #71717a; font-weight: 500; }
+.pick { padding: 7px; border: 0; border-radius: 6px; background: #0f172a; color: #fff; font-weight: 600; cursor: pointer; }
+.featured .pick { background: #ea580c; }
+.summary { margin-top: 12px; padding: 8px 12px; background: #ecfdf5; color: #065f46; border-radius: 6px; font-size: 12px; font-weight: 600; }`,
+    js: `let annual = false;
+document.getElementById('billing').addEventListener('click', (e) => {
+  annual = !annual;
+  e.target.textContent = annual ? 'Billing: Annual (-20%)' : 'Billing: Monthly';
+  document.querySelectorAll('.price').forEach((el) => {
+    const base = Number(el.dataset.mo);
+    const val = annual ? Math.round(base * 0.8) : base;
+    el.firstChild.textContent = '$' + val;
+  });
+});
+document.querySelectorAll('.pick').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    document.getElementById('summary').textContent = 'Selected ' + btn.dataset.plan + (annual ? ' (Annual 20% off)' : ' (Monthly)');
+  });
+});`,
   },
   {
-    id: "html",
-    label: "Semantic Form",
-    lang: "html" as const,
-    code: `<form aria-label="Course Enroll">\n  <label for="code">Course</label>\n  <input id="code" value="CSE-WEB" required>\n  <button type="submit">Enroll</button>\n</form>`,
-    previewType: "html" as const,
+    id: "dashboard",
+    label: "Live Telemetry App",
+    tagline: "Filterable API cards with XSS-safe DOM creation",
+    html: `<section class="dash">
+  <header>
+    <strong>Service Status</strong>
+    <input id="q" placeholder="Filter services...">
+  </header>
+  <div id="grid" class="grid"></div>
+</section>`,
+    css: `body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+input { padding: 6px 10px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #fff; font-size: 12px; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.svc { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 10px; font-size: 12px; }
+.ok { color: #34d399; font-weight: 700; }`,
+    js: `const data = [
+  { name: 'Auth Gateway', latency: '18ms' },
+  { name: 'Edge CDN', latency: '11ms' },
+  { name: 'Firestore Cluster', latency: '24ms' },
+  { name: 'Sandbox Worker', latency: '9ms' },
+];
+function render(filter = '') {
+  const g = document.getElementById('grid');
+  g.textContent = '';
+  data.filter(d => d.name.toLowerCase().includes(filter.toLowerCase())).forEach(item => {
+    const card = document.createElement('div');
+    card.className = 'svc';
+    const title = document.createElement('strong');
+    title.textContent = item.name;
+    const stat = document.createElement('div');
+    stat.className = 'ok';
+    stat.textContent = 'Healthy • ' + item.latency;
+    card.append(title, stat);
+    g.appendChild(card);
+  });
+}
+document.getElementById('q').addEventListener('input', (e) => render(e.target.value));
+render();`,
   },
 ];
 
@@ -39,147 +167,162 @@ const TRACK_COLORS: Record<string, string> = {
 
 export function LandingPage() {
   const { user } = useAuth();
-  const [demoIdx, setDemoIdx] = useState(0);
-  const [domInput, setDomInput] = useState("<img src=x onerror=alert(1)>");
-  const [domList, setDomList] = useState<string[]>(["Validated literal text item"]);
-  const activeDemo = HERO_DEMOS[demoIdx];
+  const [siteIdx, setSiteIdx] = useState(0);
+  const [codeTab, setCodeTab] = useState<"html" | "css" | "javascript">("html");
+  const activeSite = LIVE_WEBSITES[siteIdx];
+
+  const activeCode =
+    codeTab === "html" ? activeSite.html : codeTab === "css" ? activeSite.css : activeSite.js;
 
   return (
-    <div style={{ display: "grid", gap: "2.5rem", paddingBlock: "1rem 3rem" }}>
-      {/* Interactive Editorial Hero */}
-      <section className="wc-card wc-hero-grid" style={{ padding: "clamp(1.35rem, 3vw, 2.5rem)", borderTop: "3px solid var(--accent-primary)" }}>
-        <div style={{ display: "grid", gap: "1.15rem" }}>
+    <div style={{ display: "grid", gap: "2rem", paddingBlock: "0.75rem 3rem" }}>
+      {/* Interactive Editorial Hero + Live Mini Website Studio */}
+      <section className="wc-card wc-hero-grid" style={{ padding: "clamp(1.25rem, 2.8vw, 2.25rem)", borderTop: "3px solid var(--accent-primary)" }}>
+        <div style={{ display: "grid", gap: "1.1rem" }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
             <span className="wc-badge wc-subj-html">HTML5</span>
             <span className="wc-badge wc-subj-css">CSS3 Layout</span>
             <span className="wc-badge wc-subj-javascript">JavaScript</span>
-            <span className="wc-badge wc-subj-browser">DOM &amp; Browser</span>
+            <span className="wc-badge wc-subj-browser">Browser DOM</span>
             <span className="wc-badge wc-subj-security">Web Security</span>
           </div>
 
           <h1 style={{ fontSize: "var(--text-display)", lineHeight: 1.12 }}>
-            Master Web Design &amp; Security by Writing, Breaking &amp; Verifying Real Code
+            Master Web Engineering &amp; Security Inside a Live Interactive Studio
           </h1>
 
           <p style={{ color: "var(--text-secondary)", fontSize: "var(--text-md)" }}>
-            An interactive engineering studio built for deep practical fluency: run code safely in a null-origin sandbox, explore 34 live engine simulators, complete 30 progressive builds, and prepare with 1,132 exam-ready drills.
+            Write multi-file HTML, CSS, and JavaScript inside an isolated live browser sandbox, manipulate 34 engine simulators, build 30 guided projects, and train with 1,132 exam-grade drills.
           </p>
 
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem" }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem" }}>
             <Link to={user ? "/dashboard" : "/auth"} className="wc-btn wc-btn--primary" style={{ minHeight: "42px" }}>
               <Sparkles size={16} />
-              {user ? "Open Student Dashboard" : "Create Free Student Account"}
+              {user ? "Open Dashboard" : "Create Free Student Account"}
               <ArrowRight size={16} />
             </Link>
             <Link to="/learn/m01-l01" className="wc-btn" style={{ minHeight: "42px" }}>
               <Play size={15} /> Start Lesson 1
             </Link>
-            <Link to="/playground" className="wc-btn wc-btn--ghost" style={{ minHeight: "42px" }}>
-              Open Coding Studio
+            <Link to="/playground" className="wc-btn" style={{ minHeight: "42px", borderColor: "var(--border-strong)" }}>
+              <Code2 size={15} /> Full Coding Studio
             </Link>
           </div>
         </div>
 
-        {/* Live Interactive Mini Playground */}
-        <div className="wc-card" style={{ display: "grid", gap: "0.75rem", background: "var(--bg-subtle)", padding: "0.9rem" }}>
+        {/* Interactive Rendered Live Website Card */}
+        <div className="wc-card" style={{ display: "grid", gap: "0.65rem", background: "var(--bg-subtle)", padding: "0.85rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.4rem" }}>
-            <strong style={{ fontSize: "var(--text-xs)", textTransform: "uppercase", letterSpacing: "0.05em", color: "var(--text-muted)" }}>
-              Interactive Preview
-            </strong>
+            <span style={{ fontSize: "var(--text-xs)", fontWeight: 700, color: "var(--text-muted)" }}>LIVE RENDERED MINI-WEBSITES</span>
             <div style={{ display: "flex", gap: "0.3rem", flexWrap: "wrap" }}>
-              {HERO_DEMOS.map((d, i) => (
+              {LIVE_WEBSITES.map((s, i) => (
                 <button
-                  key={d.id}
+                  key={s.id}
                   type="button"
-                  className={`wc-btn wc-btn--sm ${i === demoIdx ? "wc-btn--primary" : ""}`}
-                  onClick={() => setDemoIdx(i)}
+                  className={`wc-btn wc-btn--sm ${i === siteIdx ? "wc-btn--primary" : ""}`}
+                  onClick={() => setSiteIdx(i)}
                 >
-                  {d.label}
+                  {s.label}
                 </button>
               ))}
             </div>
           </div>
 
-          <CodeBlock code={activeDemo.code} language={activeDemo.lang} title={activeDemo.label} />
-
-          <div className="card" style={{ padding: "0.75rem", display: "grid", gap: "0.5rem" }}>
-            {activeDemo.previewType === "grid" && (
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(115px, 1fr))", gap: "0.5rem" }}>
-                <div className="wf-box" style={{ borderLeft: "3px solid var(--track-html)" }}>HTML5 Semantic</div>
-                <div className="wf-box" style={{ borderLeft: "3px solid var(--track-css)" }}>CSS Grid Auto</div>
-                <div className="wf-box" style={{ borderLeft: "3px solid var(--track-js)" }}>JS Event Loop</div>
-              </div>
-            )}
-            {activeDemo.previewType === "dom" && (
-              <div style={{ display: "grid", gap: "0.45rem" }}>
-                <div style={{ display: "flex", gap: "0.4rem" }}>
-                  <input className="wc-input" style={{ minHeight: "32px", fontSize: "0.78rem" }} value={domInput} onChange={(e) => setDomInput(e.target.value)} aria-label="Test XSS safe string" />
-                  <button
-                    type="button"
-                    className="wc-btn wc-btn--sm wc-btn--primary"
-                    onClick={() => { if (domInput.trim()) setDomList((p) => [domInput.trim(), ...p].slice(0, 3)); }}
-                  >
-                    Append
-                  </button>
-                </div>
-                <ul style={{ margin: 0, paddingLeft: "1.1rem", fontSize: "var(--text-xs)" }}>
-                  {domList.map((txt, idx) => <li key={idx}><code>{txt}</code></li>)}
-                </ul>
-              </div>
-            )}
-            {activeDemo.previewType === "html" && (
-              <form onSubmit={(e) => e.preventDefault()} style={{ display: "flex", gap: "0.4rem", alignItems: "center", flexWrap: "wrap" }}>
-                <span style={{ fontSize: "var(--text-xs)", fontWeight: 600 }}>Course</span>
-                <input className="wc-input" style={{ width: "130px", minHeight: "32px", fontSize: "0.78rem" }} defaultValue="CSE-WEB" />
-                <button type="submit" className="wc-btn wc-btn--sm wc-btn--primary">Validated</button>
-              </form>
-            )}
+          <iframe
+            title={`Interactive demo: ${activeSite.label}`}
+            sandbox="allow-scripts"
+            srcDoc={buildSandboxedSrcDoc({
+              runId: activeSite.id,
+              html: activeSite.html,
+              css: activeSite.css,
+              js: activeSite.js,
+            })}
+            style={{
+              width: "100%",
+              height: "310px",
+              border: "1px solid var(--border-strong)",
+              borderRadius: "var(--radius-sm)",
+              background: "#ffffff",
+            }}
+          />
+          <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+            <span>Try typing or clicking inside the live preview above — {activeSite.tagline}</span>
+            <Link to="/playground" style={{ fontWeight: 600 }}>Open in Studio &rarr;</Link>
           </div>
         </div>
       </section>
 
-      {/* Capabilities Grid */}
+      {/* Live Website Source Inspector (Full Code Tabs + Syntax Highlighting) */}
+      <section className="wc-card" style={{ display: "grid", gap: "0.85rem" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+          <div>
+            <h2 style={{ fontSize: "var(--text-lg)" }}>Inspect Complete Live Website Source ({activeSite.label})</h2>
+            <p style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>
+              Switch tabs to read semantic HTML, responsive CSS, and XSS-safe JavaScript powering the live website above.
+            </p>
+          </div>
+          <div style={{ display: "flex", gap: "0.35rem" }}>
+            {(["html", "css", "javascript"] as const).map((tab) => (
+              <button
+                key={tab}
+                type="button"
+                className={`wc-btn wc-btn--sm ${codeTab === tab ? "wc-btn--primary" : ""}`}
+                onClick={() => setCodeTab(tab)}
+              >
+                {tab === "html" ? "index.html" : tab === "css" ? "styles.css" : "app.js"}
+              </button>
+            ))}
+          </div>
+        </div>
+        <CodeBlock
+          code={activeCode}
+          language={codeTab}
+          title={`${activeSite.label} — ${codeTab === "html" ? "index.html" : codeTab === "css" ? "styles.css" : "app.js"}`}
+        />
+      </section>
+
+      {/* 4-Column Symmetric Capabilities Grid */}
       <section style={{ display: "grid", gap: "1rem" }}>
-        <h2 style={{ fontSize: "var(--text-xl)" }}>Built Like a Live Engineering Workshop</h2>
-        <div className="wc-grid-cards">
-          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderLeft: "3px solid var(--track-html)" }}>
+        <h2 style={{ fontSize: "var(--text-xl)" }}>Built Like an Industry Engineering Studio</h2>
+        <div className="wc-caps-grid">
+          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-html)" }}>
             <Code2 size={20} style={{ color: "var(--track-html)" }} />
             <h3 style={{ fontSize: "var(--text-md)" }}>Guided Multi-File Studio</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              CodeMirror 6 HTML, CSS, and JS workspaces inside an isolated null-origin iframe sandbox with loop protection, DOM/CSS/JS evaluators, and progressive hints.
+              CodeMirror 6 HTML, CSS, and JS workspaces inside an isolated null-origin iframe sandbox with loop protection and DOM/CSS evaluators.
             </p>
           </div>
-          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderLeft: "3px solid var(--track-css)" }}>
+          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-css)" }}>
             <FlaskConical size={20} style={{ color: "var(--track-css)" }} />
-            <h3 style={{ fontSize: "var(--text-md)" }}>34 Visual Engine Simulators</h3>
+            <h3 style={{ fontSize: "var(--text-md)" }}>34 Engine Simulators</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              Manipulate Specificity tuples, Box Model layers, Flexbox/Grid tracks, Event Loop queues, Closure environments, WCAG Contrast ratios, and CSP policies directly.
+              Manipulate Specificity tuples, Box Model layers, Flexbox/Grid tracks, Event Loop queues, Closure scopes, WCAG Contrast, and CSP policies.
             </p>
           </div>
-          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderLeft: "3px solid var(--track-exam)" }}>
+          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-exam)" }}>
             <GraduationCap size={20} style={{ color: "var(--track-exam)" }} />
-            <h3 style={{ fontSize: "var(--text-md)" }}>Timed Mock Exams &amp; Viva</h3>
+            <h3 style={{ fontSize: "var(--text-md)" }}>Mock Exams &amp; Viva</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              1,132 representative questions spanning 20 exam formats, timed 30/50/70-mark mock assessments, oral viva drills, and 1/3/7/14/30d spaced-repetition flashcards.
+              1,132 representative questions across 20 exam formats, timed 30/50/70-mark mock assessments, viva prompts, and spaced flashcards.
             </p>
           </div>
-          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderLeft: "3px solid var(--track-security)" }}>
+          <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-security)" }}>
             <ShieldCheck size={20} style={{ color: "var(--track-security)" }} />
-            <h3 style={{ fontSize: "var(--text-md)" }}>Modular Pathways &amp; Safe Labs</h3>
+            <h3 style={{ fontSize: "var(--text-md)" }}>Isolated Safe Security</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              Complete Core University Web Design seamlessly without mandatory backend or security prerequisites; optional Track D security labs run strictly in synthetic isolation.
+              Complete Core University Web Design seamlessly without backend prerequisites; optional Track D security labs run strictly in synthetic isolation.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Track Overview */}
+      {/* Balanced 5-Track Grid (1 featured + 2x2 grid = zero gaps!) */}
       <section style={{ display: "grid", gap: "1rem" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: "0.5rem" }}>
-          <h2 style={{ fontSize: "var(--text-xl)" }}>Five Learning Pathways ({ALL_MODULES.length} Modules &bull; {ALL_LESSON_METAS.length} Lessons)</h2>
+          <h2 style={{ fontSize: "var(--text-xl)" }}>Five Structured Pathways ({ALL_MODULES.length} Modules &bull; {ALL_LESSON_METAS.length} Lessons)</h2>
           <Link to="/roadmap" style={{ fontSize: "var(--text-sm)", fontWeight: 600 }}>Explore full curriculum &rarr;</Link>
         </div>
-        <div className="wc-grid-cards">
+        <div className="wc-tracks-grid">
           {LEARNING_TRACKS.map((track) => (
             <Link
               key={track.id}
@@ -190,7 +333,7 @@ export function LandingPage() {
                 display: "grid",
                 gap: "0.5rem",
                 alignContent: "start",
-                borderTop: `3px solid ${TRACK_COLORS[track.id] ?? "var(--accent-primary)"}`,
+                borderLeft: `4px solid ${TRACK_COLORS[track.id] ?? "var(--accent-primary)"}`,
               }}
             >
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
@@ -208,11 +351,11 @@ export function LandingPage() {
         <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
           <Library size={22} style={{ color: "var(--accent-primary)" }} />
           <div>
-            <strong>Instant HTML, CSS, JS &amp; Security Lookup + 30 Projects</strong>
-            <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>Search 175 crisp syntax cards or evaluate milestone-driven builds inside the sandbox.</div>
+            <strong>175 Searchable Reference Cards &amp; 30 Guided Projects</strong>
+            <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>Run inline reference previews or evaluate milestone-driven builds inside the coding studio.</div>
           </div>
         </div>
-        <div style={{ display: "flex", gap: "0.5rem" }}>
+        <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
           <Link to="/reference" className="wc-btn wc-btn--sm">Master Reference</Link>
           <Link to="/projects" className="wc-btn wc-btn--sm wc-btn--primary"><BookOpen size={14} /> 30 Projects</Link>
         </div>

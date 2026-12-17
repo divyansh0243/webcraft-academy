@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { Download, Save, Settings as SettingsIcon, Trash2 } from "lucide-react";
-import { useTheme } from "../hooks/useTheme";
+import { THEME_OPTIONS, useTheme } from "../hooks/useTheme";
 import { useAuth } from "../hooks/useAuth";
 import { useStudentStore } from "../hooks/useStudentStore";
 import { deleteAllStudentFirestoreRecords, updateStudentProfileFields } from "../lib/firebase/repositories";
@@ -80,14 +80,29 @@ export function SettingsPage() {
       </h1>
 
       <section className="wc-card" style={{ display: "grid", gap: "0.85rem" }}>
-        <h2 style={{ fontSize: "var(--text-md)" }}>Appearance &amp; Accessibility</h2>
-        <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
-          <button type="button" className={`wc-btn wc-btn--sm ${theme === "light" ? "wc-btn--primary" : ""}`} onClick={() => setTheme("light")}>
-            Light — Archival Studio Paper
-          </button>
-          <button type="button" className={`wc-btn wc-btn--sm ${theme === "dark" ? "wc-btn--primary" : ""}`} onClick={() => setTheme("dark")}>
-            Dark — Deep Graphite
-          </button>
+        <h2 style={{ fontSize: "var(--text-md)" }}>Color Theme Mode (5 Presets) &amp; Accessibility</h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "0.55rem" }}>
+          {THEME_OPTIONS.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              className="wc-card"
+              onClick={() => setTheme(t.id)}
+              style={{
+                padding: "0.65rem 0.75rem",
+                cursor: "pointer",
+                textAlign: "left",
+                display: "flex",
+                alignItems: "center",
+                gap: "0.6rem",
+                borderColor: theme === t.id ? "var(--accent-primary)" : "var(--border-subtle)",
+                borderWidth: theme === t.id ? "2px" : "1px",
+              }}
+            >
+              <span style={{ width: 22, height: 22, borderRadius: "6px", background: t.bg, border: `3px solid ${t.swatch}`, flexShrink: 0 }} />
+              <span style={{ fontSize: "var(--text-xs)", fontWeight: 600 }}>{t.label}</span>
+            </button>
+          ))}
         </div>
         <label className="lab-field">
           <span>Reader Font Scale ({Math.round(fontScale * 100)}%)</span>

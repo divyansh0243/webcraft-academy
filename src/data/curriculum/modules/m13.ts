@@ -38,23 +38,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".grid-basic {",
-        "explanation": "Executes or declares `.grid-basic {` as part of `Grid Containers, Tracks, Lines & Cells`."
+        "explanation": "Declares or executes line 1 cleanly for Grid Containers, Tracks, Lines & Cells."
       },
       {
         "line": "display: grid;",
-        "explanation": "Executes or declares `display: grid;` as part of `Grid Containers, Tracks, Lines & Cells`."
+        "explanation": "Declares or executes line 2 cleanly for Grid Containers, Tracks, Lines & Cells."
       },
       {
         "line": "grid-template-columns: repeat(3, minmax(0, 1fr));",
-        "explanation": "Executes or declares `grid-template-columns: repeat(3, minmax(0, 1fr));` as part of `Grid Containers, Tracks, Lines & Cells`."
+        "explanation": "Declares or executes line 3 cleanly for Grid Containers, Tracks, Lines & Cells."
       },
       {
         "line": "gap: 10px;",
-        "explanation": "Executes or declares `gap: 10px;` as part of `Grid Containers, Tracks, Lines & Cells`."
+        "explanation": "Declares or executes line 4 cleanly for Grid Containers, Tracks, Lines & Cells."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Grid Containers, Tracks, Lines & Cells`."
+        "explanation": "Declares or executes line 5 cleanly for Grid Containers, Tracks, Lines & Cells."
       }
     ],
     "whenAndWhere": [
@@ -231,7 +231,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Grid Containers, Tracks, Lines & Cells`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`display: grid` transforms direct children into grid items arranged between numbered Grid Lines (`1, 2, ...`) insid",
+        "`display: grid` transforms direct children into grid items arranged between numbered Grid Lines (`1, 2, ...`) inside horizontal/vertical Tracks separated by `gap`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -279,23 +279,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".split-grid {",
-        "explanation": "Executes or declares `.split-grid {` as part of `Fractional Units (`fr`), `repeat()` & `minmax()``."
+        "explanation": "Declares or executes line 1 cleanly for Fractional Units (`fr`), `repeat()` & `minmax()`."
       },
       {
         "line": "display: grid;",
-        "explanation": "Executes or declares `display: grid;` as part of `Fractional Units (`fr`), `repeat()` & `minmax()``."
+        "explanation": "Declares or executes line 2 cleanly for Fractional Units (`fr`), `repeat()` & `minmax()`."
       },
       {
         "line": "grid-template-columns: 140px minmax(0, 1fr);",
-        "explanation": "Executes or declares `grid-template-columns: 140px minmax(0, 1fr);` as part of `Fractional Units (`fr`), `repeat()` & `minmax()``."
+        "explanation": "Declares or executes line 3 cleanly for Fractional Units (`fr`), `repeat()` & `minmax()`."
       },
       {
         "line": "gap: 12px;",
-        "explanation": "Executes or declares `gap: 12px;` as part of `Fractional Units (`fr`), `repeat()` & `minmax()``."
+        "explanation": "Declares or executes line 4 cleanly for Fractional Units (`fr`), `repeat()` & `minmax()`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Fractional Units (`fr`), `repeat()` & `minmax()``."
+        "explanation": "Declares or executes line 5 cleanly for Fractional Units (`fr`), `repeat()` & `minmax()`."
       }
     ],
     "whenAndWhere": [
@@ -473,7 +473,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`1fr` claims one share of remaining space (`minmax(auto, 1fr)`); `repeat(n, track)` repeats definitions; `minmax(mi",
+        "`1fr` claims one share of remaining space (`minmax(auto, 1fr)`); `repeat(n, track)` repeats definitions; `minmax(min, max)` bounds minimum and maximum track sizes cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -520,23 +520,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".auto-cards {",
-        "explanation": "Executes or declares `.auto-cards {` as part of `Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries`."
+        "explanation": "Declares or executes line 1 cleanly for Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries."
       },
       {
         "line": "display: grid;",
-        "explanation": "Executes or declares `display: grid;` as part of `Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries`."
+        "explanation": "Declares or executes line 2 cleanly for Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries."
       },
       {
         "line": "grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));",
-        "explanation": "Executes or declares `grid-template-columns: repeat(auto-fit, minmax(min(1` as part of `Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries`."
+        "explanation": "Declares or executes line 3 cleanly for Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries."
       },
       {
         "line": "gap: 10px;",
-        "explanation": "Executes or declares `gap: 10px;` as part of `Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries`."
+        "explanation": "Declares or executes line 4 cleanly for Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries`."
+        "explanation": "Declares or executes line 5 cleanly for Responsive Card Grids (`auto-fit` vs `auto-fill`) with Zero Media Queries."
       }
     ],
     "whenAndWhere": [
@@ -715,7 +715,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`repeat(auto-fit, minmax(min(100%, 220px), 1fr))` spawns as many 220px+ columns as fit and stretches items to fill "
+        "`repeat(auto-fit, minmax(min(100%, 220px), 1fr))` spawns as many 220px+ columns as fit and stretches items to fill spare row space (`auto-fit` collapses empty tracks; `auto-fill` keeps empty track slots)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `repeat(auto-fit, minmax(min(100%, 220px), 1fr))` spawns as many 220px+ columns as fit and stretches items to fill spare row space (`auto-fit` collapses empty tracks; `auto-fill` keeps empty track slots). (Adding `min(100%, 220px)` stops overflow even on screens narrower than 220px.)"
@@ -761,27 +761,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".shell {",
-        "explanation": "Executes or declares `.shell {` as part of `Named `grid-template-areas` (ASCII-Art Page Shell)`."
+        "explanation": "Declares or executes line 1 cleanly for Named `grid-template-areas` (ASCII-Art Page Shell)."
       },
       {
         "line": "display: grid;",
-        "explanation": "Executes or declares `display: grid;` as part of `Named `grid-template-areas` (ASCII-Art Page Shell)`."
+        "explanation": "Declares or executes line 2 cleanly for Named `grid-template-areas` (ASCII-Art Page Shell)."
       },
       {
         "line": "grid-template-columns: 120px 1fr;",
-        "explanation": "Executes or declares `grid-template-columns: 120px 1fr;` as part of `Named `grid-template-areas` (ASCII-Art Page Shell)`."
+        "explanation": "Declares or executes line 3 cleanly for Named `grid-template-areas` (ASCII-Art Page Shell)."
       },
       {
         "line": "grid-template-areas: \"hd hd\" \"sb mn\" \"ft ft\";",
-        "explanation": "Executes or declares `grid-template-areas: \"hd hd\" \"sb mn\" \"ft ft\";` as part of `Named `grid-template-areas` (ASCII-Art Page Shell)`."
+        "explanation": "Declares or executes line 4 cleanly for Named `grid-template-areas` (ASCII-Art Page Shell)."
       },
       {
         "line": "gap: 6px;",
-        "explanation": "Executes or declares `gap: 6px;` as part of `Named `grid-template-areas` (ASCII-Art Page Shell)`."
+        "explanation": "Declares or executes line 5 cleanly for Named `grid-template-areas` (ASCII-Art Page Shell)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Named `grid-template-areas` (ASCII-Art Page Shell)`."
+        "explanation": "Declares or executes line 6 cleanly for Named `grid-template-areas` (ASCII-Art Page Shell)."
       }
     ],
     "whenAndWhere": [
@@ -1005,19 +1005,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".span-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }",
-        "explanation": "Executes or declares `.span-grid { display: grid; grid-template-columns: r` as part of `Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)`."
+        "explanation": "Declares or executes line 1 cleanly for Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)."
       },
       {
         "line": ".hero-banner { grid-column: 1 / -1; background: #2451e6; color: #fff; padding: 12px; }",
-        "explanation": "Executes or declares `.hero-banner { grid-column: 1 / -1; background: #245` as part of `Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)`."
+        "explanation": "Declares or executes line 2 cleanly for Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)."
       },
       {
         "line": ".col-2 { grid-column: span 2; background: #0f766e; color: #fff; padding: 12px; }",
-        "explanation": "Executes or declares `.col-2 { grid-column: span 2; background: #0f766e; c` as part of `Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)`."
+        "explanation": "Declares or executes line 3 cleanly for Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)."
       },
       {
         "line": ".cell { background: #e2e8f0; padding: 12px; }",
-        "explanation": "Executes or declares `.cell { background: #e2e8f0; padding: 12px; }` as part of `Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)`."
+        "explanation": "Declares or executes line 4 cleanly for Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)."
       }
     ],
     "whenAndWhere": [
@@ -1194,7 +1194,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Line-Based Placement (`grid-column`, `grid-row`, `span`, `-1`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`grid-column: start / end` (`span 2`, `1 / -1`) places items explicitly across numbered lines (`-1` always denotes ",
+        "`grid-column: start / end` (`span 2`, `1 / -1`) places items explicitly across numbered lines (`-1` always denotes the final explicit column/row line).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1241,27 +1241,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".dense-grid {",
-        "explanation": "Executes or declares `.dense-grid {` as part of `Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)`."
+        "explanation": "Declares or executes line 1 cleanly for Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)."
       },
       {
         "line": "display: grid;",
-        "explanation": "Executes or declares `display: grid;` as part of `Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)`."
+        "explanation": "Declares or executes line 2 cleanly for Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)."
       },
       {
         "line": "grid-template-columns: repeat(3, 1fr);",
-        "explanation": "Executes or declares `grid-template-columns: repeat(3, 1fr);` as part of `Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)`."
+        "explanation": "Declares or executes line 3 cleanly for Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)."
       },
       {
         "line": "grid-auto-rows: 44px;",
-        "explanation": "Executes or declares `grid-auto-rows: 44px;` as part of `Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)`."
+        "explanation": "Declares or executes line 4 cleanly for Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)."
       },
       {
         "line": "grid-auto-flow: dense;",
-        "explanation": "Executes or declares `grid-auto-flow: dense;` as part of `Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)`."
+        "explanation": "Declares or executes line 5 cleanly for Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)."
       },
       {
         "line": "gap: 6px;",
-        "explanation": "Executes or declares `gap: 6px;` as part of `Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)`."
+        "explanation": "Declares or executes line 6 cleanly for Implicit Grid & `grid-auto-flow` (`row`, `column`, `dense`)."
       }
     ],
     "whenAndWhere": [
@@ -1439,7 +1439,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`grid-auto-rows` sizes auto-generated rows; `grid-auto-flow: dense` back-fills smaller items into earlier gaps left",
+        "`grid-auto-rows` sizes auto-generated rows; `grid-auto-flow: dense` back-fills smaller items into earlier gaps left by wide `span 2` blocks.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1485,7 +1485,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".center-grid { display: grid; place-items: center; min-height: 110px; background: #ebf0fe; border: 1px dashed #2451e6; }",
-        "explanation": "Executes or declares `.center-grid { display: grid; place-items: center; m` as part of `Grid Alignment (`place-items`, `place-content`, `*-self`)`."
+        "explanation": "Declares or executes line 1 cleanly for Grid Alignment (`place-items`, `place-content`, `*-self`)."
       }
     ],
     "whenAndWhere": [
@@ -1662,7 +1662,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`place-items: align justify` centers items inside their own cells; `place-content` aligns whole tracks inside a lar"
+        "`place-items: align justify` centers items inside their own cells; `place-content` aligns whole tracks inside a larger container."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `place-items: align justify` centers items inside their own cells; `place-content` aligns whole tracks inside a larger container. (`display: grid; place-items: center;` is the cleanest 2-line vertical & horizontal centering in CSS.)"
@@ -1707,11 +1707,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".sub-parent { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }",
-        "explanation": "Executes or declares `.sub-parent { display: grid; grid-template-columns: ` as part of `Nested Alignment with CSS `subgrid``."
+        "explanation": "Declares or executes line 1 cleanly for Nested Alignment with CSS `subgrid`."
       },
       {
         "line": ".sub-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; border: 1px solid #cbd5e1; padding: 10px; gap: 4px; }",
-        "explanation": "Executes or declares `.sub-card { display: grid; grid-row: span 3; grid-te` as part of `Nested Alignment with CSS `subgrid``."
+        "explanation": "Declares or executes line 2 cleanly for Nested Alignment with CSS `subgrid`."
       }
     ],
     "whenAndWhere": [
@@ -1886,7 +1886,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Nested Alignment with CSS `subgrid``?",
       "options": [
-        "`grid-template-rows: subgrid` allows a nested grid spanning parent tracks (`grid-row: span 3`) to adopt the parent'",
+        "`grid-template-rows: subgrid` allows a nested grid spanning parent tracks (`grid-row: span 3`) to adopt the parent's track sizing directly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1934,15 +1934,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".article-grid { display: grid; grid-template-columns: 1fr min(50ch, 100% - 1rem) 1fr; row-gap: 8px; }",
-        "explanation": "Executes or declares `.article-grid { display: grid; grid-template-columns` as part of `12-Column Grids & Full-Bleed Article Patterns`."
+        "explanation": "Declares or executes line 1 cleanly for 12-Column Grids & Full-Bleed Article Patterns."
       },
       {
         "line": ".article-grid > * { grid-column: 2; margin: 0; }",
-        "explanation": "Executes or declares `.article-grid > * { grid-column: 2; margin: 0; }` as part of `12-Column Grids & Full-Bleed Article Patterns`."
+        "explanation": "Declares or executes line 2 cleanly for 12-Column Grids & Full-Bleed Article Patterns."
       },
       {
         "line": ".article-grid > .bleed { grid-column: 1 / -1; background: #2451e6; color: #fff; padding: 10px; }",
-        "explanation": "Executes or declares `.article-grid > .bleed { grid-column: 1 / -1; backgr` as part of `12-Column Grids & Full-Bleed Article Patterns`."
+        "explanation": "Declares or executes line 3 cleanly for 12-Column Grids & Full-Bleed Article Patterns."
       }
     ],
     "whenAndWhere": [
@@ -2119,7 +2119,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `12-Column Grids & Full-Bleed Article Patterns`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`grid-template-columns: 1fr min(65ch, 100% - 2rem) 1fr` centers reading text in column `2` while `.full { grid-colu",
+        "`grid-template-columns: 1fr min(65ch, 100% - 2rem) 1fr` centers reading text in column `2` while `.full { grid-column: 1 / -1; }` spans edge-to-edge.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2166,11 +2166,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".cols { columns: 2 140px; column-gap: 12px; }",
-        "explanation": "Executes or declares `.cols { columns: 2 140px; column-gap: 12px; }` as part of `Grid Layout Verification & Debugging (`columns` vs Masonry)`."
+        "explanation": "Declares or executes line 1 cleanly for Grid Layout Verification & Debugging (`columns` vs Masonry)."
       },
       {
         "line": ".cols p { break-inside: avoid; background: #f1f5f9; padding: 8px; margin-bottom: 8px; }",
-        "explanation": "Executes or declares `.cols p { break-inside: avoid; background: #f1f5f9; ` as part of `Grid Layout Verification & Debugging (`columns` vs Masonry)`."
+        "explanation": "Declares or executes line 2 cleanly for Grid Layout Verification & Debugging (`columns` vs Masonry)."
       }
     ],
     "whenAndWhere": [
@@ -2347,7 +2347,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Use stable CSS multi-column (`columns: 3 220px`) or dense Grid today; treat emerging `display: grid-lanes` (masonry",
+        "Use stable CSS multi-column (`columns: 3 220px`) or dense Grid today; treat emerging `display: grid-lanes` (masonry) behind `@supports` checks cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

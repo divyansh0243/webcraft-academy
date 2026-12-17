@@ -51,11 +51,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// First Law: Never Trust the Client",
-        "explanation": "Documents `// First Law: Never Trust the Client` as part of `First Law of Web Security, Trust Boundaries & Ethics (Ch 23)`."
+        "explanation": "Documents syntax step 1 for First Law of Web Security, Trust Boundaries & Ethics (Ch 23)."
       },
       {
         "line": "// Browser (Untrusted) --[Trust Boundary]--> Server Validation + Ownership Rules (Trusted)",
-        "explanation": "Documents `// Browser (Untrusted) --[Trust Boundary]--> Server Vali` as part of `First Law of Web Security, Trust Boundaries & Ethics (Ch 23)`."
+        "explanation": "Documents syntax step 2 for First Law of Web Security, Trust Boundaries & Ethics (Ch 23)."
       }
     ],
     "whenAndWhere": [
@@ -231,7 +231,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `First Law of Web Security, Trust Boundaries & Ethics (Ch 23)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Trust boundaries separate untrusted client inputs from trusted server validation, authorization, and persistence; t",
+        "Trust boundaries separate untrusted client inputs from trusted server validation, authorization, and persistence; testing requires explicit written authorization on owned or local lab targets (India IT Act Sec 43/66 & DPDP Act 2023).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -291,11 +291,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// STRIDE Check:",
-        "explanation": "Documents `// STRIDE Check:` as part of `CIA Triad, STRIDE Threat Modeling & OWASP Top 10 (2025)`."
+        "explanation": "Documents syntax step 1 for CIA Triad, STRIDE Threat Modeling & OWASP Top 10 (2025)."
       },
       {
         "line": "// S: MFA/Sessions | T: Validation/CSRF | R: Audit logs | I: Rules/HTTPS | D: Rate limits | E: Admin claims",
-        "explanation": "Documents `// S: MFA/Sessions | T: Validation/CSRF | R: Audit logs ` as part of `CIA Triad, STRIDE Threat Modeling & OWASP Top 10 (2025)`."
+        "explanation": "Documents syntax step 2 for CIA Triad, STRIDE Threat Modeling & OWASP Top 10 (2025)."
       }
     ],
     "whenAndWhere": [
@@ -472,7 +472,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Confidentiality, Integrity, Availability guide defensive engineering; STRIDE classifies Spoofing, Tampering, Repudi",
+        "Confidentiality, Integrity, Availability guide defensive engineering; STRIDE classifies Spoofing, Tampering, Repudiation, Info Disclosure, DoS, Elevation of Privilege; OWASP Top 10 ranks A01 Broken Access Control through A10 Exception Handling.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -531,11 +531,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "# Safe loopback Docker Compose binding (Chapter 24.2):",
-        "explanation": "Documents `# Safe loopback Docker Compose binding (Chapter 24.2):` as part of `Safe Isolated Testing Lab Architecture (Ch 24)`."
+        "explanation": "Documents syntax step 1 for Safe Isolated Testing Lab Architecture (Ch 24)."
       },
       {
         "line": "# ports: [\"127.0.0.1:3000:3000\"]",
-        "explanation": "Documents `# ports: [\"127.0.0.1:3000:3000\"]` as part of `Safe Isolated Testing Lab Architecture (Ch 24)`."
+        "explanation": "Documents syntax step 2 for Safe Isolated Testing Lab Architecture (Ch 24)."
       }
     ],
     "whenAndWhere": [
@@ -713,7 +713,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Bind lab Docker targets strictly to `127.0.0.1:PORT`, run a dedicated test browser profile without real credentials"
+        "Bind lab Docker targets strictly to `127.0.0.1:PORT`, run a dedicated test browser profile without real credentials, and log reproduction notes consistently."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Bind lab Docker targets strictly to `127.0.0.1:PORT`, run a dedicated test browser profile without real credentials, and log reproduction notes consistently. (Omitting `127.0.0.1:` publishes deliberately vulnerable practice apps to everyone on Wi-Fi.)"
@@ -771,11 +771,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// Vite config hardening:",
-        "explanation": "Documents `// Vite config hardening:` as part of `Front-End Recon & Defensive Hardening Checklist (Ch 25)`."
+        "explanation": "Documents syntax step 1 for Front-End Recon & Defensive Hardening Checklist (Ch 25)."
       },
       {
         "line": "// build: { sourcemap: false } + inspect dist/ output for sensitive comments",
-        "explanation": "Documents `// build: { sourcemap: false } + inspect dist/ output fo` as part of `Front-End Recon & Defensive Hardening Checklist (Ch 25)`."
+        "explanation": "Documents syntax step 2 for Front-End Recon & Defensive Hardening Checklist (Ch 25)."
       }
     ],
     "whenAndWhere": [
@@ -950,7 +950,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Front-End Recon & Defensive Hardening Checklist (Ch 25)`?",
       "options": [
-        "Passive recon inspects delivered source and certificate logs without probing; before deploying production apps, str",
+        "Passive recon inspects delivered source and certificate logs without probing; before deploying production apps, strip source maps/comments, remove default paths, and guard admin APIs explicitly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1011,11 +1011,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const sameOrigin = (a, b) => new URL(a).origin === new URL(b).origin;",
-        "explanation": "Executes or declares `const sameOrigin = (a, b) => new URL(a).origin === n` as part of `Same-Origin Policy (SOP), CORS & Protected Sessions (Ch 26)`."
+        "explanation": "Declares or executes line 1 cleanly for Same-Origin Policy (SOP), CORS & Protected Sessions (Ch 26)."
       },
       {
         "line": "console.log(sameOrigin('https://app.edu:443/a', 'https://app.edu/b'));",
-        "explanation": "Executes or declares `console.log(sameOrigin('https://app.edu:443/a', 'htt` as part of `Same-Origin Policy (SOP), CORS & Protected Sessions (Ch 26)`."
+        "explanation": "Declares or executes line 2 cleanly for Same-Origin Policy (SOP), CORS & Protected Sessions (Ch 26)."
       }
     ],
     "whenAndWhere": [
@@ -1192,7 +1192,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Same-Origin Policy (SOP), CORS & Protected Sessions (Ch 26)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "SOP blocks cross-origin response reads by default; CORS headers (`Access-Control-Allow-Origin`) relax it explicitly",
+        "SOP blocks cross-origin response reads by default; CORS headers (`Access-Control-Allow-Origin`) relax it explicitly (NEVER wildcard `*` + credentials or blind `Origin` reflection!); protect cookies with `Secure; HttpOnly; SameSite=Lax` and `__Host-`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1252,19 +1252,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function escapeHtml(s) {",
-        "explanation": "Executes or declares `function escapeHtml(s) {` as part of `Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)`."
+        "explanation": "Declares or executes line 1 cleanly for Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)."
       },
       {
         "line": "return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\"/g,'&quot;').replace(/'/g,'&#39;');",
-        "explanation": "Executes or declares `return String(s).replace(/&/g,'&amp;').replace(/</g,` as part of `Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)`."
+        "explanation": "Declares or executes line 2 cleanly for Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)`."
+        "explanation": "Declares or executes line 3 cleanly for Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)."
       },
       {
         "line": "console.log(escapeHtml('<img src=x onerror=alert(1)>'));",
-        "explanation": "Executes or declares `console.log(escapeHtml('<img src=x onerror=alert(1)>` as part of `Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)`."
+        "explanation": "Declares or executes line 4 cleanly for Cross-Site Scripting (XSS): Reflected, Stored & DOM Sinks (Ch 27)."
       }
     ],
     "whenAndWhere": [
@@ -1442,7 +1442,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Reflected XSS echoes request inputs immediately; Stored XSS persists payloads in databases for future viewers; DOM ",
+        "Reflected XSS echoes request inputs immediately; Stored XSS persists payloads in databases for future viewers; DOM XSS routes client sources (`location.hash`, `postMessage`) directly into dangerous sinks (`innerHTML`, `eval`).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1502,23 +1502,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function isSafeUrl(raw) {",
-        "explanation": "Executes or declares `function isSafeUrl(raw) {` as part of `XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)`."
+        "explanation": "Declares or executes line 1 cleanly for XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)."
       },
       {
         "line": "try { const u = new URL(raw, 'https://example.edu'); return u.protocol === 'http:' || u.protocol === 'https:'; }",
-        "explanation": "Executes or declares `try { const u = new URL(raw, 'https://example.edu');` as part of `XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)`."
+        "explanation": "Declares or executes line 2 cleanly for XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)."
       },
       {
         "line": "catch { return false; }",
-        "explanation": "Executes or declares `catch { return false; }` as part of `XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)`."
+        "explanation": "Declares or executes line 3 cleanly for XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)`."
+        "explanation": "Declares or executes line 4 cleanly for XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)."
       },
       {
         "line": "console.log(isSafeUrl('javascript:alert(1)'), isSafeUrl('https://sau.int'));",
-        "explanation": "Executes or declares `console.log(isSafeUrl('javascript:alert(1)'), isSafe` as part of `XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)`."
+        "explanation": "Declares or executes line 5 cleanly for XSS Defense in Depth (Encoding, DOMPurify, CSP, Trusted Types)."
       }
     ],
     "whenAndWhere": [
@@ -1697,7 +1697,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Layer 1 Context Encoding; Layer 2 Safe DOM APIs (`textContent`, URL scheme allowlist); Layer 3 Strict Allowlist San"
+        "Layer 1 Context Encoding; Layer 2 Safe DOM APIs (`textContent`, URL scheme allowlist); Layer 3 Strict Allowlist Sanitization (`DOMPurify`) when rich HTML is mandatory; Layer 4 Nonce CSP; Layer 5 `HttpOnly` cookies; Layer 6 Input Allowlist; Layer 7 Trusted Types."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Layer 1 Context Encoding; Layer 2 Safe DOM APIs (`textContent`, URL scheme allowlist); Layer 3 Strict Allowlist Sanitization (`DOMPurify`) when rich HTML is mandatory; Layer 4 Nonce CSP; Layer 5 `HttpOnly` cookies; Layer 6 Input Allowlist; Layer 7 Trusted Types. (Framework escape hatches (`dangerouslySetInnerHTML`, `v-html`, `|safe`) bypass default escaping—audit every occurrence explicitly!)"
@@ -1755,11 +1755,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// Anti-CSRF Checklist:",
-        "explanation": "Documents `// Anti-CSRF Checklist:` as part of `CSRF (Cross-Site Request Forgery) & Defenses (Ch 28.4)`."
+        "explanation": "Documents syntax step 1 for CSRF (Cross-Site Request Forgery) & Defenses (Ch 28.4)."
       },
       {
         "line": "// 1. State changes NEVER on GET | 2. SameSite=Lax/Strict cookies | 3. Verifiable CSRF token / Bearer header",
-        "explanation": "Documents `// 1. State changes NEVER on GET | 2. SameSite=Lax/Stric` as part of `CSRF (Cross-Site Request Forgery) & Defenses (Ch 28.4)`."
+        "explanation": "Documents syntax step 2 for CSRF (Cross-Site Request Forgery) & Defenses (Ch 28.4)."
       }
     ],
     "whenAndWhere": [
@@ -1934,7 +1934,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `CSRF (Cross-Site Request Forgery) & Defenses (Ch 28.4)`?",
       "options": [
-        "CSRF exploits automatic credential attachment; defend using unpredictable per-session Anti-CSRF tokens, `SameSite=L",
+        "CSRF exploits automatic credential attachment; defend using unpredictable per-session Anti-CSRF tokens, `SameSite=Lax|Strict` cookies, `Origin` / `Sec-Fetch-Site` verification, and requiring `POST`+JSON with custom headers.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1995,19 +1995,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function safeNext(next) {",
-        "explanation": "Executes or declares `function safeNext(next) {` as part of `Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)`."
+        "explanation": "Declares or executes line 1 cleanly for Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)."
       },
       {
         "line": "return typeof next === 'string' && next.startsWith('/') && !next.startsWith('//') && !next.startsWith('/\\\\') ? next : '/';",
-        "explanation": "Executes or declares `return typeof next === 'string' && next.startsWith('` as part of `Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)`."
+        "explanation": "Declares or executes line 2 cleanly for Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)`."
+        "explanation": "Declares or executes line 3 cleanly for Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)."
       },
       {
         "line": "console.log(safeNext('/dashboard'), safeNext('//evil.example'));",
-        "explanation": "Executes or declares `console.log(safeNext('/dashboard'), safeNext('//evil` as part of `Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)`."
+        "explanation": "Declares or executes line 4 cleanly for Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)."
       }
     ],
     "whenAndWhere": [
@@ -2184,7 +2184,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Clickjacking, Open Redirects & Tabnabbing (Ch 28.1–28.6)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Stop Clickjacking with `Content-Security-Policy: frame-ancestors 'none'` (+ `X-Frame-Options: DENY`); stop Open Red",
+        "Stop Clickjacking with `Content-Security-Policy: frame-ancestors 'none'` (+ `X-Frame-Options: DENY`); stop Open Redirects by requiring relative `/` paths (not `//evil`); stop Reverse Tabnabbing with `rel=\"noopener noreferrer\"`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2244,19 +2244,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "window.addEventListener('message', (event) => {",
-        "explanation": "Executes or declares `window.addEventListener('message', (event) => {` as part of `IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution`."
+        "explanation": "Declares or executes line 1 cleanly for IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution."
       },
       {
         "line": "if (event.origin !== 'https://trusted.example') return;",
-        "explanation": "Executes or declares `if (event.origin !== 'https://trusted.example') retu` as part of `IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution`."
+        "explanation": "Declares or executes line 2 cleanly for IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution."
       },
       {
         "line": "if (typeof event.data?.text !== 'string') return;",
-        "explanation": "Executes or declares `if (typeof event.data?.text !== 'string') return;` as part of `IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution`."
+        "explanation": "Declares or executes line 3 cleanly for IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution`."
+        "explanation": "Declares or executes line 4 cleanly for IDOR, Client-Side Trust Failures, Uploads & Prototype Pollution."
       }
     ],
     "whenAndWhere": [
@@ -2434,7 +2434,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Enforce object ownership (`doc.owner === auth.uid`) on every read/write; verify `event.origin` exactly on `postMess",
+        "Enforce object ownership (`doc.owner === auth.uid`) on every read/write; verify `event.origin` exactly on `postMessage` handlers; block `__proto__`/`constructor`/`prototype` keys on merges; sandbox uploads off-origin with randomized filenames.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2493,15 +2493,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "Content-Security-Policy: default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
-        "explanation": "Executes or declares `Content-Security-Policy: default-src 'self'; object-` as part of `Security Headers, CSP Nonces & SRI (Ch 29)`."
+        "explanation": "Declares or executes line 1 cleanly for Security Headers, CSP Nonces & SRI (Ch 29)."
       },
       {
         "line": "X-Content-Type-Options: nosniff",
-        "explanation": "Executes or declares `X-Content-Type-Options: nosniff` as part of `Security Headers, CSP Nonces & SRI (Ch 29)`."
+        "explanation": "Declares or executes line 2 cleanly for Security Headers, CSP Nonces & SRI (Ch 29)."
       },
       {
         "line": "Referrer-Policy: strict-origin-when-cross-origin",
-        "explanation": "Executes or declares `Referrer-Policy: strict-origin-when-cross-origin` as part of `Security Headers, CSP Nonces & SRI (Ch 29)`."
+        "explanation": "Declares or executes line 3 cleanly for Security Headers, CSP Nonces & SRI (Ch 29)."
       }
     ],
     "whenAndWhere": [
@@ -2680,7 +2680,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Essential headers include `Strict-Transport-Security`, `Content-Security-Policy` (`script-src 'nonce-...' 'strict-d"
+        "Essential headers include `Strict-Transport-Security`, `Content-Security-Policy` (`script-src 'nonce-...' 'strict-dynamic'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'`), `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `COOP`, and `Permissions-Policy`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Essential headers include `Strict-Transport-Security`, `Content-Security-Policy` (`script-src 'nonce-...' 'strict-dynamic'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'`), `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `COOP`, and `Permissions-Policy`. (Omit obsolete `X-XSS-Protection`; generate fresh cryptographically random 128-bit CSP nonces per non-cached response, or use safe static policies + SRI.)"
@@ -2740,19 +2740,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function defangUrl(url) {",
-        "explanation": "Executes or declares `function defangUrl(url) {` as part of `Analysing Suspicious & Phishing Pages Safely (Ch 30)`."
+        "explanation": "Declares or executes line 1 cleanly for Analysing Suspicious & Phishing Pages Safely (Ch 30)."
       },
       {
         "line": "return url.replace(/^http/i, 'hxxp').replace(/\\./g, '[.]');",
-        "explanation": "Executes or declares `return url.replace(/^http/i, 'hxxp').replace(/\\./g, ` as part of `Analysing Suspicious & Phishing Pages Safely (Ch 30)`."
+        "explanation": "Declares or executes line 2 cleanly for Analysing Suspicious & Phishing Pages Safely (Ch 30)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Analysing Suspicious & Phishing Pages Safely (Ch 30)`."
+        "explanation": "Declares or executes line 3 cleanly for Analysing Suspicious & Phishing Pages Safely (Ch 30)."
       },
       {
         "line": "console.log(defangUrl('https://phish-lab.example/login'));",
-        "explanation": "Executes or declares `console.log(defangUrl('https://phish-lab.example/log` as part of `Analysing Suspicious & Phishing Pages Safely (Ch 30)`."
+        "explanation": "Declares or executes line 4 cleanly for Analysing Suspicious & Phishing Pages Safely (Ch 30)."
       }
     ],
     "whenAndWhere": [
@@ -2928,7 +2928,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Analysing Suspicious & Phishing Pages Safely (Ch 30)`?",
       "options": [
-        "Safe incident analysis dissects hostnames right-to-left (checking Punycode `xn--`, `@` credentials, newly registere",
+        "Safe incident analysis dissects hostnames right-to-left (checking Punycode `xn--`, `@` credentials, newly registered domains), fetches as raw text in an isolated VM, hashes evidence (`SHA-256`), checks SPF/DKIM/DMARC headers, and **defangs** URLs (`hxxps://evil[.]example`) in reports.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -2989,19 +2989,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// Key Checks from Chapter 33 Auditor:",
-        "explanation": "Documents `// Key Checks from Chapter 33 Auditor:` as part of `Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)`."
+        "explanation": "Documents syntax step 1 for Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)."
       },
       {
         "line": "// 1. Missing CSP/HSTS/nosniff/frame-ancestors",
-        "explanation": "Documents `// 1. Missing CSP/HSTS/nosniff/frame-ancestors` as part of `Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)`."
+        "explanation": "Documents syntax step 2 for Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)."
       },
       {
         "line": "// 2. Cookies lacking Secure/HttpOnly/SameSite",
-        "explanation": "Documents `// 2. Cookies lacking Secure/HttpOnly/SameSite` as part of `Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)`."
+        "explanation": "Documents syntax step 3 for Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)."
       },
       {
         "line": "// 3. Password forms over GET or missing CSRF / SRI",
-        "explanation": "Documents `// 3. Password forms over GET or missing CSRF / SRI` as part of `Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)`."
+        "explanation": "Documents syntax step 4 for Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)."
       }
     ],
     "whenAndWhere": [
@@ -3178,7 +3178,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Secure Boilerplates & Automated Python Front-End Auditing (Ch 31 & 33)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Read-only defensive auditing parses target HTML/headers cleanly (enforcing explicit permission confirmation, timeou",
+        "Read-only defensive auditing parses target HTML/headers cleanly (enforcing explicit permission confirmation, timeouts, crawl depth/page caps, and severity scoring) to spot missing CSP/HSTS/cookie flags and dangerous sinks.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -3238,27 +3238,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const tasks = new Map([[1, { owner: 7, title: 'HTML' }]]);",
-        "explanation": "Executes or declares `const tasks = new Map([[1, { owner: 7, title: 'HTML'` as part of `Authorization Boundaries & Negative Regression Tests (Ch 60–61)`."
+        "explanation": "Declares or executes line 1 cleanly for Authorization Boundaries & Negative Regression Tests (Ch 60–61)."
       },
       {
         "line": "function rename(actorId, id, input) {",
-        "explanation": "Executes or declares `function rename(actorId, id, input) {` as part of `Authorization Boundaries & Negative Regression Tests (Ch 60–61)`."
+        "explanation": "Declares or executes line 2 cleanly for Authorization Boundaries & Negative Regression Tests (Ch 60–61)."
       },
       {
         "line": "const t = tasks.get(id);",
-        "explanation": "Executes or declares `const t = tasks.get(id);` as part of `Authorization Boundaries & Negative Regression Tests (Ch 60–61)`."
+        "explanation": "Declares or executes line 3 cleanly for Authorization Boundaries & Negative Regression Tests (Ch 60–61)."
       },
       {
         "line": "if (!t || t.owner !== actorId) return false;",
-        "explanation": "Executes or declares `if (!t || t.owner !== actorId) return false;` as part of `Authorization Boundaries & Negative Regression Tests (Ch 60–61)`."
+        "explanation": "Declares or executes line 4 cleanly for Authorization Boundaries & Negative Regression Tests (Ch 60–61)."
       },
       {
         "line": "if (typeof input?.title !== 'string' || !input.title.trim()) return false;",
-        "explanation": "Executes or declares `if (typeof input?.title !== 'string' || !input.title` as part of `Authorization Boundaries & Negative Regression Tests (Ch 60–61)`."
+        "explanation": "Declares or executes line 5 cleanly for Authorization Boundaries & Negative Regression Tests (Ch 60–61)."
       },
       {
         "line": "t.title = input.title.trim(); return true;",
-        "explanation": "Executes or declares `t.title = input.title.trim(); return true;` as part of `Authorization Boundaries & Negative Regression Tests (Ch 60–61)`."
+        "explanation": "Declares or executes line 6 cleanly for Authorization Boundaries & Negative Regression Tests (Ch 60–61)."
       }
     ],
     "whenAndWhere": [
@@ -3436,7 +3436,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Defense-in-depth combines schema validation, explicit field allowlists (blocking `{ ...req.body }` mass assignment)",
+        "Defense-in-depth combines schema validation, explicit field allowlists (blocking `{ ...req.body }` mass assignment), atomic ownership checks, and negative regression tests verified against every endpoint.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -3495,11 +3495,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "// One-Page Summary Checklist (Ch 34.8):",
-        "explanation": "Documents `// One-Page Summary Checklist (Ch 34.8):` as part of `Web Pentest Workflow, Responsible Reporting & Capstone Checklist (Ch 32 & 34)`."
+        "explanation": "Documents syntax step 1 for Web Pentest Workflow, Responsible Reporting & Capstone Checklist (Ch 32 & 34)."
       },
       {
         "line": "// Validate Server | Encode Output | Safe textContent | CSP | Ownership Check Always",
-        "explanation": "Documents `// Validate Server | Encode Output | Safe textContent | ` as part of `Web Pentest Workflow, Responsible Reporting & Capstone Checklist (Ch 32 & 34)`."
+        "explanation": "Documents syntax step 2 for Web Pentest Workflow, Responsible Reporting & Capstone Checklist (Ch 32 & 34)."
       }
     ],
     "whenAndWhere": [
@@ -3677,7 +3677,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Structured reports specify Authorized Scope, Environment, Severity (impact × likelihood / CVSS), Reproduction Steps"
+        "Structured reports specify Authorized Scope, Environment, Severity (impact × likelihood / CVSS), Reproduction Steps, Synthetic Evidence, Root Cause, Concrete Fix, and Retest Confirmation."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Structured reports specify Authorized Scope, Environment, Severity (impact × likelihood / CVSS), Reproduction Steps, Synthetic Evidence, Root Cause, Concrete Fix, and Retest Confirmation. (Remember the one-page summary from Ch 34.8: Trust nothing from browser, Output = Encode, Cookie = Secure/HttpOnly/SameSite, Headers strict, Ethics first.)"

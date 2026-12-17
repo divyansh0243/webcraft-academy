@@ -134,7 +134,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `What Is CSS & Rule Syntax (`selector { property: value; }`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "A CSS ruleset pairs a selector targeting DOM elements with a declaration block `{ property: value; }`; invalid prop",
+      "A CSS ruleset pairs a selector targeting DOM elements with a declaration block `{ property: value; }`; invalid properties or typos are ignored silently without halting later rules.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -211,7 +211,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "External stylesheets via `<link rel=\"stylesheet\" href=\"style.css\">` enable browser caching across pages and strict ",
+      "External stylesheets via `<link rel=\"stylesheet\" href=\"style.css\">` enable browser caching across pages and strict CSP compliance; `<style>` scopes to one page; inline `style=\"\"` applies high-weight styles to one element.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -288,7 +288,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "The Cascade evaluates: (1) Origin & importance (`!important` flips order), (2) Cascade Layers (`@layer`), (3) Selec"
+      "The Cascade evaluates: (1) Origin & importance (`!important` flips order), (2) Cascade Layers (`@layer`), (3) Selector Specificity, and (4) Source Order (later declaration wins)."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: The Cascade evaluates: (1) Origin & importance (`!important` flips order), (2) Cascade Layers (`@layer`), (3) Selector Specificity, and (4) Source Order (later declaration wins). (Debugging crossed-out rules in DevTools becomes trivial once Cascade order is understood.)"
@@ -365,7 +365,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Specificity Weighting `(ID, Class, Type)` & `:where()``?",
     "options": [
-      "Specificity tuple `(ID, Class/Attr/Pseudo-class, Type/Pseudo-element)` compares left-to-right: `(1,0,0)` beats `(0,",
+      "Specificity tuple `(ID, Class/Attr/Pseudo-class, Type/Pseudo-element)` compares left-to-right: `(1,0,0)` beats `(0,99,0)`; `*` and combinators add zero weight, while `:where()` zeroes its argument weight.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -441,7 +441,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Inheritance & Keyword Values (`inherit`, `initial`, `unset`, `revert`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Keywords override cascade inheritance explicitly: `inherit` takes parent computed value, `initial` restores spec de",
+      "Keywords override cascade inheritance explicitly: `inherit` takes parent computed value, `initial` restores spec default, `unset` acts as `inherit` if inherited else `initial`, and `revert` restores user-agent defaults.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -518,7 +518,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`px` defines 1/96in hairline units; `rem` scales relative to root `<html>` font size (default 16px), `em` to local ",
+      "`px` defines 1/96in hairline units; `rem` scales relative to root `<html>` font size (default 16px), `em` to local font size, `ch` to zero-glyph width (65ch reading width), and `dvh` tracks dynamic mobile viewport height.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -595,7 +595,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Custom properties inherit through the DOM, accept fallback values `var(--x, fallback)`, and update live across ligh"
+      "Custom properties inherit through the DOM, accept fallback values `var(--x, fallback)`, and update live across light/dark themes or via JavaScript `setProperty`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Custom properties inherit through the DOM, accept fallback values `var(--x, fallback)`, and update live across light/dark themes or via JavaScript `setProperty`. (Changing `--accent` in `:root` updates an entire interface instantly without rebuilding.)"
@@ -672,7 +672,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``?",
     "options": [
-      "`calc()` evaluates mixed-unit arithmetic; `min()`/`max()` select extreme bounds; `clamp(min, ideal, max)` constrain",
+      "`calc()` evaluates mixed-unit arithmetic; `min()`/`max()` select extreme bounds; `clamp(min, ideal, max)` constrains fluid sizes between safe floor and ceiling limits.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -749,7 +749,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Shorthands (`margin`, `padding`, `font`, `background`, `border`) reset unspecified sub-keys; at-rules (`@media`, `@",
+      "Shorthands (`margin`, `padding`, `font`, `background`, `border`) reset unspecified sub-keys; at-rules (`@media`, `@supports`, `@layer`, `@keyframes`) apply conditional or structural directives.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -826,7 +826,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Browsers resolve values through Declared -> Cascaded -> Specified -> Computed -> Used -> Actual pixel stages, inspe",
+      "Browsers resolve values through Declared -> Cascaded -> Specified -> Computed -> Used -> Actual pixel stages, inspectable live inside the DevTools Computed panel.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -903,7 +903,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Effective CSS debugging inspects Elements -> Styles (strikethroughs) and Computed panels, validates braces/semicolo"
+      "Effective CSS debugging inspects Elements -> Styles (strikethroughs) and Computed panels, validates braces/semicolons, and checks DevTools Network `text/css` status 200."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Effective CSS debugging inspects Elements -> Styles (strikethroughs) and Computed panels, validates braces/semicolons, and checks DevTools Network `text/css` status 200. (A single missing closing `}` silently swallows every rule below it.)"
@@ -980,7 +980,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `CSS Specificity Simulator Capstone`?",
     "options": [
-      "Predicting cascade winners across `:where()`, classes, attributes, and IDs prevents brittle `!important` escalation",
+      "Predicting cascade winners across `:where()`, classes, attributes, and IDs prevents brittle `!important` escalation in multi-developer stylesheets.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1057,7 +1057,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Universal (`*`), Type, Class (`.x`), ID (`#x`) & Grouping`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`*` matches all elements; tag selectors match element names; `.class` matches reusable class tokens; `#id` targets ",
+      "`*` matches all elements; tag selectors match element names; `.class` matches reusable class tokens; `#id` targets one unique node; comma-separated lists apply shared declarations.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1134,7 +1134,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Space matches arbitrary descendants (`A B`), `>` matches direct children (`A > B`), `+` matches the next element si",
+      "Space matches arbitrary descendants (`A B`), `>` matches direct children (`A > B`), `+` matches the next element sibling (`A + B`), and `~` matches all subsequent siblings sharing a parent (`A ~ B`).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1211,7 +1211,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Attribute selectors match presence `[disabled]`, exact match `[type=\"email\"]`, prefix `[href^=\"https\"]`, suffix `[h"
+      "Attribute selectors match presence `[disabled]`, exact match `[type=\"email\"]`, prefix `[href^=\"https\"]`, suffix `[href$=\".pdf\"]`, or substring `[href*=\"lab\"]`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Attribute selectors match presence `[disabled]`, exact match `[type=\"email\"]`, prefix `[href^=\"https\"]`, suffix `[href$=\".pdf\"]`, or substring `[href*=\"lab\"]`. (Automatically badge external HTTPS links or downloadable PDFs cleanly via attribute selectors.)"
@@ -1288,7 +1288,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)`?",
     "options": [
-      "`:hover`, `:focus`, `:focus-visible` (keyboard-only focus outline), and `:active` reflect live user interaction sta",
+      "`:hover`, `:focus`, `:focus-visible` (keyboard-only focus outline), and `:active` reflect live user interaction states; declare links in Link, Visited, Focus, Hover, Active order.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1364,7 +1364,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Form State Pseudo-Classes (`:checked`, `:disabled`, `:valid`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Form state pseudo-classes (`:checked`, `:disabled`, `:required`, `:read-only`, `:user-valid`, `:user-invalid`) resp",
+      "Form state pseudo-classes (`:checked`, `:disabled`, `:required`, `:read-only`, `:user-valid`, `:user-invalid`) respond live to native input validity and user selection.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1441,7 +1441,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`:first-child`, `:last-child`, and `:nth-child(odd | even | an+b)` match elements by index among siblings (note: `:",
+      "`:first-child`, `:last-child`, and `:nth-child(odd | even | an+b)` match elements by index among siblings (note: `:nth-of-type` filters only siblings of that element tag).",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1518,7 +1518,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`::before` and `::after` generate virtual inline children (requiring a `content` property); `::marker` styles list "
+      "`::before` and `::after` generate virtual inline children (requiring a `content` property); `::marker` styles list bullets, and `::placeholder`/`::selection` theme hint/highlight text."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `::before` and `::after` generate virtual inline children (requiring a `content` property); `::marker` styles list bullets, and `::placeholder`/`::selection` theme hint/highlight text. (Important: never place vital screen-reader text exclusively in `::before` `content`, and note void elements (`<img>`, `<input>`) cannot host `::before`/`::after`.)"
@@ -1595,7 +1595,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Logical Combinators: `:not()`, `:is()` & Zero-Specificity `:where()``?",
     "options": [
-      "`:not(sel)` excludes matches; `:is(a, b)` matches any argument taking the **highest** argument specificity; `:where",
+      "`:not(sel)` excludes matches; `:is(a, b)` matches any argument taking the **highest** argument specificity; `:where(a, b)` behaves identically with **zero `(0,0,0)` specificity**.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -1672,7 +1672,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `The Relational Parent Selector `:has()``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "The `:has(relative-selector)` pseudo-class matches a parent (or earlier sibling via `+`) whenever a descendant or s",
+      "The `:has(relative-selector)` pseudo-class matches a parent (or earlier sibling via `+`) whenever a descendant or sibling condition is satisfied.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1749,7 +1749,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "CSS Nesting nests sub-selectors inside a parent block (using `&` for compound states like `&:hover` or parent refer",
+      "CSS Nesting nests sub-selectors inside a parent block (using `&` for compound states like `&:hover` or parent references) while browsers evaluate selectors **right-to-left**.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1824,7 +1824,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `The Four Layers: Content, Padding, Border & Margin`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "From inside out: Content (width/height), Padding (inner background spacing), Border (edge frame), and Margin (outer",
+      "From inside out: Content (width/height), Padding (inner background spacing), Border (edge frame), and Margin (outer transparent separation from neighbors).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -1905,7 +1905,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Under default `content-box`, `width` sets content only (total rendered width = `width + padding-left/right + border",
+      "Under default `content-box`, `width` sets content only (total rendered width = `width + padding-left/right + border-left/right`); under `border-box`, `width` includes padding and border so content shrinks inward.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -1982,7 +1982,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Adjacent vertical block margins collapse into the single larger margin; parent-child top/bottom margins can also co"
+      "Adjacent vertical block margins collapse into the single larger margin; parent-child top/bottom margins can also collapse unless separated by border, padding, or a Block Formatting Context (`display: flow-root`)."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Adjacent vertical block margins collapse into the single larger margin; parent-child top/bottom margins can also collapse unless separated by border, padding, or a Block Formatting Context (`display: flow-root`). (Flex/Grid containers never collapse child margins—another reason modern layouts stay predictable.)"
@@ -2055,7 +2055,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Width, Height, `min-*`, `max-*` & Scrollbars (`overflow`)`?",
     "options": [
-      "`min-width`/`max-width` bound elastic containers cleanly; `overflow` (`visible`, `hidden`, `clip`, `scroll`, `auto`",
+      "`min-width`/`max-width` bound elastic containers cleanly; `overflow` (`visible`, `hidden`, `clip`, `scroll`, `auto`) handles content exceeding box bounds.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2132,7 +2132,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Intrinsic Sizing (`min-content`, `max-content`, `fit-content`)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`min-content` takes the narrowest width without overflowing longest word, `max-content` avoids soft line breaks, an",
+      "`min-content` takes the narrowest width without overflowing longest word, `max-content` avoids soft line breaks, and `fit-content(cap)` grows up to available space or cap.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2213,7 +2213,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`outline` paints outside borders with zero layout impact; `border-radius` rounds corners; `box-shadow` layers offse",
+      "`outline` paints outside borders with zero layout impact; `border-radius` rounds corners; `box-shadow` layers offsets/blur/spread; `aspect-ratio: 16 / 9` preserves media ratios automatically.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2289,7 +2289,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Logical properties map to writing mode flow (`inline-start`/`inline-end`, `block-start`/`block-end`), replacing phy"
+      "Logical properties map to writing mode flow (`inline-start`/`inline-end`, `block-start`/`block-end`), replacing physical `margin-left` or `padding-top/bottom` via `margin-inline` and `padding-block`."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Logical properties map to writing mode flow (`inline-start`/`inline-end`, `block-start`/`block-end`), replacing physical `margin-left` or `padding-top/bottom` via `margin-inline` and `padding-block`. (`margin-inline: auto` horizontally centers blocks cleanly while respecting `dir=\"rtl\"`.)"
@@ -2362,7 +2362,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Shorthand Box Side Clockwise Order (TRouBLe)`?",
     "options": [
-      "`margin: A B C D` maps to Top, Right, Bottom, Left ('TRouBLe'); 2 values map vertical then horizontal (`margin: 12p",
+      "`margin: A B C D` maps to Top, Right, Bottom, Left ('TRouBLe'); 2 values map vertical then horizontal (`margin: 12px 24px`).",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2439,7 +2439,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Block Formatting Contexts & Overflow Containment`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "A BFC (`display: flow-root`, `overflow: auto/hidden`, flex/grid items) contains floated children's height and preve",
+      "A BFC (`display: flow-root`, `overflow: auto/hidden`, flex/grid items) contains floated children's height and prevents outer margin collapse.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2520,7 +2520,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Total horizontal layout footprint equals `width + padding-x + border-x` (when `content-box`) plus `margin-x`; `bord",
+      "Total horizontal layout footprint equals `width + padding-x + border-x` (when `content-box`) plus `margin-x`; `border-box` keeps the border-box total equal to declared `width`.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2595,7 +2595,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Color Formats: HEX, RGB, HSL, OKLCH & Alpha`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "CSS colors express values as `#rrggbb`, `rgb(r g b / a)`, human-tunable `hsl(h s% l%)`, and perceptually uniform `o",
+      "CSS colors express values as `#rrggbb`, `rgb(r g b / a)`, human-tunable `hsl(h s% l%)`, and perceptually uniform `oklch(L C H)` with optional slash alpha transparency.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2672,7 +2672,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`color-mix(in srgb, var(--accent) 20%, white)` blends colors dynamically; color alpha fades only one paint layer wh",
+      "`color-mix(in srgb, var(--accent) 20%, white)` blends colors dynamically; color alpha fades only one paint layer whereas `opacity: 0.4` fades the element plus all children.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -2749,7 +2749,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "WCAG 2.2 AA mandates at least **4.5:1 contrast ratio** for normal body text and **3:1** for large text (>=18pt/24px"
+      "WCAG 2.2 AA mandates at least **4.5:1 contrast ratio** for normal body text and **3:1** for large text (>=18pt/24px or 14pt/18.6px bold) and UI focus borders."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: WCAG 2.2 AA mandates at least **4.5:1 contrast ratio** for normal body text and **3:1** for large text (>=18pt/24px or 14pt/18.6px bold) and UI focus borders. (Color alone must never signal errors—pair red states with icons or explicit helper copy.)"
@@ -2826,7 +2826,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Font Families, Font Stacks & Weights`?",
     "options": [
-      "`font-family` resolves left-to-right from declared font faces; `font-weight` (100–900) and `font-style` (`normal`/`",
+      "`font-family` resolves left-to-right from declared font faces; `font-weight` (100–900) and `font-style` (`normal`/`italic`) pick weight and slant.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -2903,7 +2903,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Typography Rhythm: Line Height, Measure, Tracking & Wrap`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Use **unitless `line-height`** (`1.6`) so children inherit the multiplier instead of a frozen pixel gap; add `text-",
+      "Use **unitless `line-height`** (`1.6`) so children inherit the multiplier instead of a frozen pixel gap; add `text-wrap: balance` on headings and `pretty` on paragraphs.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -2980,7 +2980,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`text-align` sets horizontal alignment (`start` adapts to RTL); `text-underline-offset` refines link underlines; `t",
+      "`text-align` sets horizontal alignment (`start` adapts to RTL); `text-underline-offset` refines link underlines; `text-overflow: ellipsis` truncates clipped single-line overflow.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3057,7 +3057,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`@font-face` loads WOFF2 font files with `font-display: swap` so fallback text appears immediately; variable fonts "
+      "`@font-face` loads WOFF2 font files with `font-display: swap` so fallback text appears immediately; variable fonts pack continuous weight axes (100..900) inside one HTTP request."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `@font-face` loads WOFF2 font files with `font-display: swap` so fallback text appears immediately; variable fonts pack continuous weight axes (100..900) inside one HTTP request. (Preloading primary WOFF2 weights and subsetting unused character sets shrinks font payload by >70%.)"
@@ -3134,7 +3134,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Backgrounds, Layering & `object-fit``?",
     "options": [
-      "`background-size: cover` scales to fill while cropping; `contain` fits completely; for content `<img>` tags, prefer",
+      "`background-size: cover` scales to fill while cropping; `contain` fits completely; for content `<img>` tags, prefer `object-fit: cover` + `object-position` cleanly.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -3210,7 +3210,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`linear-gradient`, `radial-gradient`, `conic-gradient`, and `repeating-*` act as CSS `<image>` values supporting ha",
+      "`linear-gradient`, `radial-gradient`, `conic-gradient`, and `repeating-*` act as CSS `<image>` values supporting hard stops and `in oklch` interpolation.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3287,7 +3287,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`box-shadow: x y blur spread color` frames rectangular boxes, whereas `filter: drop-shadow(...)` traces alpha conto",
+      "`box-shadow: x y blur spread color` frames rectangular boxes, whereas `filter: drop-shadow(...)` traces alpha contours around irregular PNG/SVG icons.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3364,7 +3364,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`filter` alters rendered pixels (`blur`, `grayscale`, `contrast`), `backdrop-filter` filters content behind translu"
+      "`filter` alters rendered pixels (`blur`, `grayscale`, `contrast`), `backdrop-filter` filters content behind translucent overlays, and `mix-blend-mode` composites foreground layers."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `filter` alters rendered pixels (`blur`, `grayscale`, `contrast`), `backdrop-filter` filters content behind translucent overlays, and `mix-blend-mode` composites foreground layers. (Check fallback backgrounds with `@supports not (backdrop-filter: blur(1px))` so text remains legible.)"
@@ -3441,7 +3441,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Masks & `clip-path` Shapes`?",
     "options": [
-      "`clip-path` slices visible and pointer-interactive bounds using geometric functions (`circle()`, `polygon()`, `inse",
+      "`clip-path` slices visible and pointer-interactive bounds using geometric functions (`circle()`, `polygon()`, `inset()`); `mask-image` applies alpha luminance transparency.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -3518,7 +3518,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Normal Document Flow & `display: block | inline | inline-block | none``?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`block` stacks vertically full-width; `inline` wraps inside text ignoring width/height/top-bottom margin; `inline-b",
+      "`block` stacks vertically full-width; `inline` wraps inside text ignoring width/height/top-bottom margin; `inline-block` flows inline while honoring dimensions; `none` removes layout and accessibility presence.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3595,7 +3595,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`display: none` strips box and a11y presence; `visibility: hidden` preserves layout space cleanly unclickable; `opa",
+      "`display: none` strips box and a11y presence; `visibility: hidden` preserves layout space cleanly unclickable; `opacity: 0` keeps element both clickable and focusable.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3672,7 +3672,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`position: static` (default) ignores offsets; `position: relative` shifts relative to normal position preserving fl"
+      "`position: static` (default) ignores offsets; `position: relative` shifts relative to normal position preserving flow space and acting as a containing block."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `position: static` (default) ignores offsets; `position: relative` shifts relative to normal position preserving flow space and acting as a containing block. (Most `absolute` badge overlays attach cleanly inside a `position: relative` card.)"
@@ -3749,7 +3749,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes ``position: absolute` & Containing Blocks`?",
     "options": [
-      "`position: absolute` removes the box from flow and resolves offsets (`top`, `right`, `bottom`, `left`, `inset`) aga",
+      "`position: absolute` removes the box from flow and resolves offsets (`top`, `right`, `bottom`, `left`, `inset`) against its nearest ancestor containing block.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -3826,7 +3826,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes ``position: fixed`, `position: sticky` & `inset` Shorthand`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "`fixed` anchors to the viewport across scroll; `sticky` flows normally until reaching a threshold like `top: 0` ins",
+      "`fixed` anchors to the viewport across scroll; `sticky` flows normally until reaching a threshold like `top: 0` inside its parent; `inset: 0` sets all four physical edges to `0`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -3903,7 +3903,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "A stacking context groups descendants into one paint layer (`position + z-index != auto`, `opacity < 1`, `transform",
+      "A stacking context groups descendants into one paint layer (`position + z-index != auto`, `opacity < 1`, `transform`, `filter`, `isolation: isolate`); children can never paint outside their parent's context order.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -3980,7 +3980,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Browsers place `dialog.showModal()` and `[popover]` in the dedicated Top Layer, ignoring ancestor `overflow: hidden"
+      "Browsers place `dialog.showModal()` and `[popover]` in the dedicated Top Layer, ignoring ancestor `overflow: hidden` and `z-index`; CSS Anchor Positioning (`anchor-name`, `position-anchor`) tethers tooltips natively."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: Browsers place `dialog.showModal()` and `[popover]` in the dedicated Top Layer, ignoring ancestor `overflow: hidden` and `z-index`; CSS Anchor Positioning (`anchor-name`, `position-anchor`) tethers tooltips natively. (Check `caniuse` / `@supports (anchor-name: --x)` before shipping anchor positioning broadly.)"
@@ -4057,7 +4057,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Floats (`float`), `clear` & Modern Layout Role`?",
     "options": [
-      "`float: left|right` shifts an element aside so inline text wraps; `clear: both` drops below floats, and `display: f",
+      "`float: left|right` shifts an element aside so inline text wraps; `clear: both` drops below floats, and `display: flow-root` keeps parents from collapsing.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -4133,7 +4133,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Centering Techniques Comparison`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Block centering uses `margin-inline: auto` on a constrained width; 2D center uses `display: grid; place-items: cent",
+      "Block centering uses `margin-inline: auto` on a constrained width; 2D center uses `display: grid; place-items: center;` or `display: flex; justify-content: center; align-items: center;`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4210,7 +4210,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Combining `sticky` headers with `relative`/`absolute` badge anchors creates modern interfaces with zero layout inte",
+      "Combining `sticky` headers with `relative`/`absolute` badge anchors creates modern interfaces with zero layout interference.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4285,7 +4285,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Flex Containers, Items & Main vs Cross Axes`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Setting `display: flex` turns direct children into flex items flowing along the Main Axis (`flex-direction: row|col",
+      "Setting `display: flex` turns direct children into flex items flowing along the Main Axis (`flex-direction: row|column`), perpendicular to the Cross Axis.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4366,7 +4366,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`flex-direction` sets `row`, `column`, or `*-reverse`; `flex-wrap` enables multi-line wrapping (`wrap`); `flex-flow",
+      "`flex-direction` sets `row`, `column`, or `*-reverse`; `flex-wrap` enables multi-line wrapping (`wrap`); `flex-flow` combines both shorthands.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4443,7 +4443,7 @@ export const QUESTIONS: PracticeQuestion[] = [
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`justify-content` aligns items on the main axis while `gap` inserts gutters strictly between flex items without out"
+      "`justify-content` aligns items on the main axis while `gap` inserts gutters strictly between flex items without outer-edge margins."
     ],
     "correctAnswer": 3,
     "explanation": "Correct: `justify-content` aligns items on the main axis while `gap` inserts gutters strictly between flex items without outer-edge margins. (Replacing margin hacks with `gap` eliminates `:last-child { margin-right: 0 }` workarounds.)"
@@ -4516,7 +4516,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Cross-Axis Alignment (`align-items`, `align-content`, `align-self`)`?",
     "options": [
-      "`align-items` aligns items per flex line (defaults to `stretch` equal heights); `align-content` packs multiple wrap",
+      "`align-items` aligns items per flex line (defaults to `stretch` equal heights); `align-content` packs multiple wrapped lines vertically; `align-self` overrides alignment for one child.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -4593,7 +4593,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes ``flex-grow`, `flex-shrink`, `flex-basis` & Sizing Math`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "Step 1 gives items `flex-basis`; Step 2 shares positive free space proportionally by `flex-grow`; Step 3 shrinks ov",
+      "Step 1 gives items `flex-basis`; Step 2 shares positive free space proportionally by `flex-grow`; Step 3 shrinks overflow proportionally by `flex-shrink × basis`.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4674,7 +4674,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "`flex: 1` (`1 1 0%`) makes equal columns; `flex: auto` (`1 1 auto`) sizes from content; `flex: none` (`0 0 auto`) c",
+      "`flex: 1` (`1 1 0%`) makes equal columns; `flex: auto` (`1 1 auto`) sizes from content; `flex: none` (`0 0 auto`) creates rigid non-shrinking items; `min-width: 0` allows overflowing `<pre>`/URL children to shrink.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,
@@ -4824,7 +4824,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "isRepresentative": true,
     "prompt": "Which statement accurately describes `Visual `order` vs DOM Accessibility Order`?",
     "options": [
-      "`order: <integer>` (default 0) sorts flex items visually within a line while preserving HTML source order for Tab f",
+      "`order: <integer>` (default 0) sorts flex items visually within a line while preserving HTML source order for Tab focus and screen readers.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers."
@@ -4901,7 +4901,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "prompt": "Which statement accurately describes `Nested Flexbox & Sticky Footer Cards`?",
     "options": [
       "It can only be used inside Node.js and never in browsers.",
-      "A parent row of equal-height cards paired with inner column flex (`flex: 1` on `.card-body`) pins buttons smoothly ",
+      "A parent row of equal-height cards paired with inner column flex (`flex: 1` on `.card-body`) pins buttons smoothly to the bottom edge.",
       "It is an obsolete presentational hack that works only in Quirks Mode.",
       "It bypasses browser parsing and server validation automatically."
     ],
@@ -4982,7 +4982,7 @@ export const QUESTIONS: PracticeQuestion[] = [
     "options": [
       "It bypasses browser parsing and server validation automatically.",
       "It can only be used inside Node.js and never in browsers.",
-      "Choose Flexbox for 1D content distribution (navbars, tag clusters, media objects); choose Grid when items need stri",
+      "Choose Flexbox for 1D content distribution (navbars, tag clusters, media objects); choose Grid when items need strict 2D row-and-column alignment across tracks.",
       "It is an obsolete presentational hack that works only in Quirks Mode."
     ],
     "correctAnswer": 2,

@@ -3,6 +3,7 @@ import { Save, RotateCcw } from "lucide-react";
 import { CodeStudio } from "../components/studio/CodeStudio";
 import { useAuth } from "../hooks/useAuth";
 import { useStudentStore } from "../hooks/useStudentStore";
+import { RichText } from "../components/ui/RichText";
 import type { SaveState } from "../types/user";
 
 const PRESETS: Record<string, { label: string; files: Record<string, string> }> = {
@@ -94,7 +95,7 @@ export function PlaygroundPage() {
         <div>
           <h1 style={{ fontSize: "var(--text-xl)" }}>Multi-File Coding Studio</h1>
           <p style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>
-            Executes in an isolated null-origin iframe sandbox (`allow-scripts` only) with loop guard &amp; virtual console. Drafts auto-recover offline.
+            <RichText text={'Executes inside a null-origin iframe sandbox (`sandbox="allow-scripts"`) with loop protection & virtual console. Drafts auto-recover offline.'} />
           </p>
         </div>
 
@@ -107,11 +108,11 @@ export function PlaygroundPage() {
         </div>
       </div>
 
-      <div className="wc-card" style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", alignItems: "center", justifyContent: "space-between" }}>
-        <div style={{ display: "flex", gap: "0.5rem", alignItems: "center", flex: 1, minWidth: 240 }}>
-          <input value={workspaceName} onChange={(e) => setWorkspaceName(e.target.value)} className="wc-input" style={{ maxWidth: 280 }} aria-label="Workspace title" />
-          <button type="button" className="wc-btn wc-btn--sm wc-btn--primary" onClick={() => void handleSaveCloud()} disabled={!user}>
-            <Save size={14} /> {user ? "Save Workspace" : "Sign in to Sync Cloud"}
+      <div className="wc-card" style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", alignItems: "center", justifyContent: "space-between" }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", alignItems: "center", flex: 1, minWidth: 0 }}>
+          <input value={workspaceName} onChange={(e) => setWorkspaceName(e.target.value)} className="wc-input" style={{ flex: "1 1 200px", maxWidth: "280px" }} aria-label="Workspace title" />
+          <button type="button" className="wc-btn wc-btn--sm wc-btn--primary" onClick={() => void handleSaveCloud()} disabled={!user} title={!user ? "Sign in at /auth to save workspaces to your account" : "Save workspace"}>
+            <Save size={14} /> {user ? "Save Workspace" : "Sign in to Sync"}
           </button>
           <button type="button" className="wc-btn wc-btn--sm" onClick={() => loadPreset(presetKey)}>
             <RotateCcw size={14} /> Reset Preset

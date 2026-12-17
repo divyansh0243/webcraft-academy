@@ -40,15 +40,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function square(x) { return x * x; }",
-        "explanation": "Executes or declares `function square(x) { return x * x; }` as part of `Function Declarations vs Expressions vs Arrow Functions`."
+        "explanation": "Declares or executes line 1 cleanly for Function Declarations vs Expressions vs Arrow Functions."
       },
       {
         "line": "const cube = (x) => x ** 3;",
-        "explanation": "Executes or declares `const cube = (x) => x ** 3;` as part of `Function Declarations vs Expressions vs Arrow Functions`."
+        "explanation": "Declares or executes line 2 cleanly for Function Declarations vs Expressions vs Arrow Functions."
       },
       {
         "line": "console.log(square(4), cube(3));",
-        "explanation": "Executes or declares `console.log(square(4), cube(3));` as part of `Function Declarations vs Expressions vs Arrow Functions`."
+        "explanation": "Declares or executes line 3 cleanly for Function Declarations vs Expressions vs Arrow Functions."
       }
     ],
     "whenAndWhere": [
@@ -225,7 +225,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Function Declarations vs Expressions vs Arrow Functions`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Function declarations hoist before execution; expressions follow `const`/`let` TDZ rules; arrow functions (`x => x ",
+        "Function declarations hoist before execution; expressions follow `const`/`let` TDZ rules; arrow functions (`x => x * 2`) offer concise syntax while capturing surrounding lexical `this` (cannot use `new`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -275,15 +275,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const total = (price, tax = 0.18) => +(price * (1 + tax)).toFixed(2);",
-        "explanation": "Executes or declares `const total = (price, tax = 0.18) => +(price * (1 + ` as part of `Parameters, Default Values, Rest (`...`) & Callbacks`."
+        "explanation": "Declares or executes line 1 cleanly for Parameters, Default Values, Rest (`...`) & Callbacks."
       },
       {
         "line": "const sum = (...nums) => nums.reduce((a, b) => a + b, 0);",
-        "explanation": "Executes or declares `const sum = (...nums) => nums.reduce((a, b) => a + b` as part of `Parameters, Default Values, Rest (`...`) & Callbacks`."
+        "explanation": "Declares or executes line 2 cleanly for Parameters, Default Values, Rest (`...`) & Callbacks."
       },
       {
         "line": "console.log(total(100), sum(10, 20, 30));",
-        "explanation": "Executes or declares `console.log(total(100), sum(10, 20, 30));` as part of `Parameters, Default Values, Rest (`...`) & Callbacks`."
+        "explanation": "Declares or executes line 3 cleanly for Parameters, Default Values, Rest (`...`) & Callbacks."
       }
     ],
     "whenAndWhere": [
@@ -461,7 +461,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Default parameters apply only when an argument is `undefined` (not `null`); rest (`...args`) bundles remaining argu",
+        "Default parameters apply only when an argument is `undefined` (not `null`); rest (`...args`) bundles remaining arguments into a real Array; callbacks execute passed functions later.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -509,23 +509,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function factorial(n) {",
-        "explanation": "Executes or declares `function factorial(n) {` as part of `Scope, Hoisting & Recursion Fundamentals`."
+        "explanation": "Declares or executes line 1 cleanly for Scope, Hoisting & Recursion Fundamentals."
       },
       {
         "line": "if (n <= 1) return 1;",
-        "explanation": "Executes or declares `if (n <= 1) return 1;` as part of `Scope, Hoisting & Recursion Fundamentals`."
+        "explanation": "Declares or executes line 2 cleanly for Scope, Hoisting & Recursion Fundamentals."
       },
       {
         "line": "return n * factorial(n - 1);",
-        "explanation": "Executes or declares `return n * factorial(n - 1);` as part of `Scope, Hoisting & Recursion Fundamentals`."
+        "explanation": "Declares or executes line 3 cleanly for Scope, Hoisting & Recursion Fundamentals."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Scope, Hoisting & Recursion Fundamentals`."
+        "explanation": "Declares or executes line 4 cleanly for Scope, Hoisting & Recursion Fundamentals."
       },
       {
         "line": "console.log('5! =', factorial(5));",
-        "explanation": "Executes or declares `console.log('5! =', factorial(5));` as part of `Scope, Hoisting & Recursion Fundamentals`."
+        "explanation": "Declares or executes line 5 cleanly for Scope, Hoisting & Recursion Fundamentals."
       }
     ],
     "whenAndWhere": [
@@ -704,7 +704,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Lexical scope binds variables by where code is authored; hoisting instantiates function/var declarations before eva"
+        "Lexical scope binds variables by where code is authored; hoisting instantiates function/var declarations before evaluation; recursion solves self-similar structures cleanly with an explicit terminating base case."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Lexical scope binds variables by where code is authored; hoisting instantiates function/var declarations before evaluation; recursion solves self-similar structures cleanly with an explicit terminating base case. (Missing a base case in recursion overflows the call stack (`RangeError: Maximum call stack size exceeded`).)"
@@ -751,27 +751,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function createCounter() {",
-        "explanation": "Executes or declares `function createCounter() {` as part of `Closures & Encapsulated Private State`."
+        "explanation": "Declares or executes line 1 cleanly for Closures & Encapsulated Private State."
       },
       {
         "line": "let count = 0;",
-        "explanation": "Executes or declares `let count = 0;` as part of `Closures & Encapsulated Private State`."
+        "explanation": "Declares or executes line 2 cleanly for Closures & Encapsulated Private State."
       },
       {
         "line": "return () => ++count;",
-        "explanation": "Executes or declares `return () => ++count;` as part of `Closures & Encapsulated Private State`."
+        "explanation": "Declares or executes line 3 cleanly for Closures & Encapsulated Private State."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Closures & Encapsulated Private State`."
+        "explanation": "Declares or executes line 4 cleanly for Closures & Encapsulated Private State."
       },
       {
         "line": "const a = createCounter();",
-        "explanation": "Executes or declares `const a = createCounter();` as part of `Closures & Encapsulated Private State`."
+        "explanation": "Declares or executes line 5 cleanly for Closures & Encapsulated Private State."
       },
       {
         "line": "const b = createCounter();",
-        "explanation": "Executes or declares `const b = createCounter();` as part of `Closures & Encapsulated Private State`."
+        "explanation": "Declares or executes line 6 cleanly for Closures & Encapsulated Private State."
       }
     ],
     "whenAndWhere": [
@@ -947,7 +947,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Closures & Encapsulated Private State`?",
       "options": [
-        "A closure combines a function reference with its enclosing lexical environment, enabling private counters, function",
+        "A closure combines a function reference with its enclosing lexical environment, enabling private counters, function factories (`makeDiscount(rate)`), and memoization caches.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -998,15 +998,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const scores = [72, 95, 81, 45];",
-        "explanation": "Executes or declares `const scores = [72, 95, 81, 45];` as part of `Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)`."
+        "explanation": "Declares or executes line 1 cleanly for Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)."
       },
       {
         "line": "const descending = scores.toSorted((a, b) => b - a);",
-        "explanation": "Executes or declares `const descending = scores.toSorted((a, b) => b - a);` as part of `Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)`."
+        "explanation": "Declares or executes line 2 cleanly for Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)."
       },
       {
         "line": "console.log('Original:', scores, 'Sorted:', descending);",
-        "explanation": "Executes or declares `console.log('Original:', scores, 'Sorted:', descendi` as part of `Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)`."
+        "explanation": "Declares or executes line 3 cleanly for Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)."
       }
     ],
     "whenAndWhere": [
@@ -1183,7 +1183,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Arrays, Indexing & Mutating vs Immutable Methods (`slice` vs `splice`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`push/pop/shift/unshift/splice/sort/reverse` mutate the original array, whereas `slice/concat/map/filter/toSorted/t",
+        "`push/pop/shift/unshift/splice/sort/reverse` mutate the original array, whereas `slice/concat/map/filter/toSorted/toReversed` return new shallow copies leaving originals untouched.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1233,19 +1233,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const marks = [48, 82, 91, 64];",
-        "explanation": "Executes or declares `const marks = [48, 82, 91, 64];` as part of ``map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()``."
+        "explanation": "Declares or executes line 1 cleanly for `map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()`."
       },
       {
         "line": "const passed = marks.filter(m => m >= 50);",
-        "explanation": "Executes or declares `const passed = marks.filter(m => m >= 50);` as part of ``map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()``."
+        "explanation": "Declares or executes line 2 cleanly for `map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()`."
       },
       {
         "line": "const avg = passed.reduce((acc, m) => acc + m, 0) / passed.length;",
-        "explanation": "Executes or declares `const avg = passed.reduce((acc, m) => acc + m, 0) / ` as part of ``map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()``."
+        "explanation": "Declares or executes line 3 cleanly for `map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()`."
       },
       {
         "line": "console.log({ passed, avg: +avg.toFixed(1), allHigh: passed.every(m => m >= 60) });",
-        "explanation": "Executes or declares `console.log({ passed, avg: +avg.toFixed(1), allHigh:` as part of ``map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()``."
+        "explanation": "Declares or executes line 4 cleanly for `map()`, `filter()`, `reduce()`, `find()`, `some()` & `every()`."
       }
     ],
     "whenAndWhere": [
@@ -1423,7 +1423,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`map` transforms each element 1:1; `filter` selects matching elements; `reduce` folds items into one summary (alway",
+        "`map` transforms each element 1:1; `filter` selects matching elements; `reduce` folds items into one summary (always pass initial value!); `find` stops at the first match; `some`/`every` short-circuit booleans.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1472,11 +1472,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const title = '  Web Design  ';",
-        "explanation": "Executes or declares `const title = '  Web Design  ';` as part of `Strings & UTF-16 Code Units (Ch 38.1)`."
+        "explanation": "Declares or executes line 1 cleanly for Strings & UTF-16 Code Units (Ch 38.1)."
       },
       {
         "line": "console.log(title.trim().toLowerCase(), '😀'.length, [...'😀'].length, '7'.padStart(3, '0'));",
-        "explanation": "Executes or declares `console.log(title.trim().toLowerCase(), '😀'.length, ` as part of `Strings & UTF-16 Code Units (Ch 38.1)`."
+        "explanation": "Declares or executes line 2 cleanly for Strings & UTF-16 Code Units (Ch 38.1)."
       }
     ],
     "whenAndWhere": [
@@ -1654,7 +1654,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Core methods (`trim()`, `slice(-3)`, `split()`, `includes()`, `replaceAll()`, `padStart()`) always return new strin"
+        "Core methods (`trim()`, `slice(-3)`, `split()`, `includes()`, `replaceAll()`, `padStart()`) always return new strings without mutating; iterate Unicode code points via `for...of` or `[...str]`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Core methods (`trim()`, `slice(-3)`, `split()`, `includes()`, `replaceAll()`, `padStart()`) always return new strings without mutating; iterate Unicode code points via `for...of` or `[...str]`. (Remember template literals `` `Hi ${user}` `` perform NO HTML or SQL escaping.)"
@@ -1701,19 +1701,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const orig = { title: 'CSS', tags: ['layout'] };",
-        "explanation": "Executes or declares `const orig = { title: 'CSS', tags: ['layout'] };` as part of `Objects, Properties, Methods & Object Copying (`structuredClone`)`."
+        "explanation": "Declares or executes line 1 cleanly for Objects, Properties, Methods & Object Copying (`structuredClone`)."
       },
       {
         "line": "const deep = structuredClone(orig);",
-        "explanation": "Executes or declares `const deep = structuredClone(orig);` as part of `Objects, Properties, Methods & Object Copying (`structuredClone`)`."
+        "explanation": "Declares or executes line 2 cleanly for Objects, Properties, Methods & Object Copying (`structuredClone`)."
       },
       {
         "line": "deep.tags.push('grid');",
-        "explanation": "Executes or declares `deep.tags.push('grid');` as part of `Objects, Properties, Methods & Object Copying (`structuredClone`)`."
+        "explanation": "Declares or executes line 3 cleanly for Objects, Properties, Methods & Object Copying (`structuredClone`)."
       },
       {
         "line": "console.log('orig:', orig.tags, 'deep:', deep.tags);",
-        "explanation": "Executes or declares `console.log('orig:', orig.tags, 'deep:', deep.tags);` as part of `Objects, Properties, Methods & Object Copying (`structuredClone`)`."
+        "explanation": "Declares or executes line 4 cleanly for Objects, Properties, Methods & Object Copying (`structuredClone`)."
       }
     ],
     "whenAndWhere": [
@@ -1889,7 +1889,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Objects, Properties, Methods & Object Copying (`structuredClone`)`?",
       "options": [
-        "Access properties cleanly via dot or computed brackets `obj[key]`; inspect own keys with `Object.keys()`/`Object.ha",
+        "Access properties cleanly via dot or computed brackets `obj[key]`; inspect own keys with `Object.keys()`/`Object.hasOwn()`; spread `{ ...obj }` copies top-level shallowly while `structuredClone(obj)` deep-clones nested objects.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1940,19 +1940,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const student = { name: 'Riya', scores: { quiz: 0 } };",
-        "explanation": "Executes or declares `const student = { name: 'Riya', scores: { quiz: 0 } ` as part of `Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)`."
+        "explanation": "Declares or executes line 1 cleanly for Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)."
       },
       {
         "line": "const { name } = student;",
-        "explanation": "Executes or declares `const { name } = student;` as part of `Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)`."
+        "explanation": "Declares or executes line 2 cleanly for Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)."
       },
       {
         "line": "const q = student?.scores?.quiz ?? 'N/A';",
-        "explanation": "Executes or declares `const q = student?.scores?.quiz ?? 'N/A';` as part of `Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)`."
+        "explanation": "Declares or executes line 3 cleanly for Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)."
       },
       {
         "line": "console.log(name, q);",
-        "explanation": "Executes or declares `console.log(name, q);` as part of `Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)`."
+        "explanation": "Declares or executes line 4 cleanly for Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)."
       }
     ],
     "whenAndWhere": [
@@ -2129,7 +2129,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Destructuring, Spread, Optional Chaining (`?.`) & Nullish Coalescing (`??`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Destructuring extracts array/object slots `{ name, score = 0 }`; `?.` short-circuits cleanly to `undefined` on null",
+        "Destructuring extracts array/object slots `{ name, score = 0 }`; `?.` short-circuits cleanly to `undefined` on nullish bases; `??` supplies fallbacks exclusively on `null`/`undefined`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2178,19 +2178,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const tags = new Set(['html', 'css', 'html']);",
-        "explanation": "Executes or declares `const tags = new Set(['html', 'css', 'html']);` as part of ``Set`, `Map`, `WeakMap` & `WeakSet` Collections`."
+        "explanation": "Declares or executes line 1 cleanly for `Set`, `Map`, `WeakMap` & `WeakSet` Collections."
       },
       {
         "line": "const freq = new Map();",
-        "explanation": "Executes or declares `const freq = new Map();` as part of ``Set`, `Map`, `WeakMap` & `WeakSet` Collections`."
+        "explanation": "Declares or executes line 2 cleanly for `Set`, `Map`, `WeakMap` & `WeakSet` Collections."
       },
       {
         "line": "for (const w of ['js', 'css', 'js']) freq.set(w, (freq.get(w) ?? 0) + 1);",
-        "explanation": "Executes or declares `for (const w of ['js', 'css', 'js']) freq.set(w, (fr` as part of ``Set`, `Map`, `WeakMap` & `WeakSet` Collections`."
+        "explanation": "Declares or executes line 3 cleanly for `Set`, `Map`, `WeakMap` & `WeakSet` Collections."
       },
       {
         "line": "console.log([...tags], [...freq.entries()]);",
-        "explanation": "Executes or declares `console.log([...tags], [...freq.entries()]);` as part of ``Set`, `Map`, `WeakMap` & `WeakSet` Collections`."
+        "explanation": "Declares or executes line 4 cleanly for `Set`, `Map`, `WeakMap` & `WeakSet` Collections."
       }
     ],
     "whenAndWhere": [
@@ -2368,7 +2368,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`Set` stores unique values; `Map` binds arbitrary keys to values preserving insertion order with immune prototype l",
+        "`Set` stores unique values; `Map` binds arbitrary keys to values preserving insertion order with immune prototype lookup; `WeakMap`/`WeakSet` hold object keys weakly without blocking garbage collection.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2416,15 +2416,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const price = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(1499);",
-        "explanation": "Executes or declares `const price = new Intl.NumberFormat('en-IN', { style` as part of ``JSON`, `Date`, `Math` & `Intl` Standard Built-Ins`."
+        "explanation": "Declares or executes line 1 cleanly for `JSON`, `Date`, `Math` & `Intl` Standard Built-Ins."
       },
       {
         "line": "const parsed = JSON.parse('{\"course\":\"CSE106\"}');",
-        "explanation": "Executes or declares `const parsed = JSON.parse('{\"course\":\"CSE106\"}');` as part of ``JSON`, `Date`, `Math` & `Intl` Standard Built-Ins`."
+        "explanation": "Declares or executes line 2 cleanly for `JSON`, `Date`, `Math` & `Intl` Standard Built-Ins."
       },
       {
         "line": "console.log(price, parsed.course, Math.max(10, 24));",
-        "explanation": "Executes or declares `console.log(price, parsed.course, Math.max(10, 24));` as part of ``JSON`, `Date`, `Math` & `Intl` Standard Built-Ins`."
+        "explanation": "Declares or executes line 3 cleanly for `JSON`, `Date`, `Math` & `Intl` Standard Built-Ins."
       }
     ],
     "whenAndWhere": [
@@ -2603,7 +2603,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`JSON.parse/stringify` exchanges structured text data (dropping `undefined`, functions, cyclic refs); `Intl.NumberF"
+        "`JSON.parse/stringify` exchanges structured text data (dropping `undefined`, functions, cyclic refs); `Intl.NumberFormat`/`DateTimeFormat` format currencies/dates accurately; `Math.random()` is NEVER cryptographic (use `crypto`)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `JSON.parse/stringify` exchanges structured text data (dropping `undefined`, functions, cyclic refs); `Intl.NumberFormat`/`DateTimeFormat` format currencies/dates accurately; `Math.random()` is NEVER cryptographic (use `crypto`). (Wrap `JSON.parse()` in `try/catch` AND validate fields after parsing—valid JSON can still hold hostile shapes.)"
@@ -2650,15 +2650,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const rows = [{ name: 'Aman', m: 84 }, { name: 'Riya', m: 42 }, { name: 'Dev', m: 91 }];",
-        "explanation": "Executes or declares `const rows = [{ name: 'Aman', m: 84 }, { name: 'Riya` as part of `Immutable Data Pipelines Lab`."
+        "explanation": "Declares or executes line 1 cleanly for Immutable Data Pipelines Lab."
       },
       {
         "line": "const top = rows.filter(r => r.m >= 50).toSorted((a, b) => b.m - a.m).map(r => r.name);",
-        "explanation": "Executes or declares `const top = rows.filter(r => r.m >= 50).toSorted((a,` as part of `Immutable Data Pipelines Lab`."
+        "explanation": "Declares or executes line 2 cleanly for Immutable Data Pipelines Lab."
       },
       {
         "line": "console.log('Top pass list:', top);",
-        "explanation": "Executes or declares `console.log('Top pass list:', top);` as part of `Immutable Data Pipelines Lab`."
+        "explanation": "Declares or executes line 3 cleanly for Immutable Data Pipelines Lab."
       }
     ],
     "whenAndWhere": [
@@ -2884,15 +2884,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const course = { name: 'Web', read() { return `Course: ${this.name}`; } };",
-        "explanation": "Executes or declares `const course = { name: 'Web', read() { return `Cours` as part of `Method Extraction & `this` Binding Trap`."
+        "explanation": "Declares or executes line 1 cleanly for Method Extraction & `this` Binding Trap."
       },
       {
         "line": "const bound = course.read.bind(course);",
-        "explanation": "Executes or declares `const bound = course.read.bind(course);` as part of `Method Extraction & `this` Binding Trap`."
+        "explanation": "Declares or executes line 2 cleanly for Method Extraction & `this` Binding Trap."
       },
       {
         "line": "console.log(bound());",
-        "explanation": "Executes or declares `console.log(bound());` as part of `Method Extraction & `this` Binding Trap`."
+        "explanation": "Declares or executes line 3 cleanly for Method Extraction & `this` Binding Trap."
       }
     ],
     "whenAndWhere": [
@@ -3069,7 +3069,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Method Extraction & `this` Binding Trap`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Regular functions bind `this` dynamically at call-site; extracting a method detaches its object receiver (`this ===",
+        "Regular functions bind `this` dynamically at call-site; extracting a method detaches its object receiver (`this === undefined` in strict modules) unless bound.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -3118,15 +3118,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const submissions = ['html', 'css', 'html', 'js'];",
-        "explanation": "Executes or declares `const submissions = ['html', 'css', 'html', 'js'];` as part of `Array & Object Transformations Quiz Capstone`."
+        "explanation": "Declares or executes line 1 cleanly for Array & Object Transformations Quiz Capstone."
       },
       {
         "line": "const unique = [...new Set(submissions)];",
-        "explanation": "Executes or declares `const unique = [...new Set(submissions)];` as part of `Array & Object Transformations Quiz Capstone`."
+        "explanation": "Declares or executes line 2 cleanly for Array & Object Transformations Quiz Capstone."
       },
       {
         "line": "console.log('Unique modules:', unique.length, unique);",
-        "explanation": "Executes or declares `console.log('Unique modules:', unique.length, unique` as part of `Array & Object Transformations Quiz Capstone`."
+        "explanation": "Declares or executes line 3 cleanly for Array & Object Transformations Quiz Capstone."
       }
     ],
     "whenAndWhere": [
@@ -3304,7 +3304,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Combining `Set` uniqueness, `Map` counting, and pure array pipelines forms the backbone of interactive JS applicati",
+        "Combining `Set` uniqueness, `Map` counting, and pure array pipelines forms the backbone of interactive JS applications.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

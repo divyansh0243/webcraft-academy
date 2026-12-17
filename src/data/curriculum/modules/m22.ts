@@ -41,27 +41,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "async function safeFetchMock() {",
-        "explanation": "Executes or declares `async function safeFetchMock() {` as part of `Fetch API Lifecycle & Checking `response.ok``."
+        "explanation": "Declares or executes line 1 cleanly for Fetch API Lifecycle & Checking `response.ok`."
       },
       {
         "line": "const blob = new Blob([JSON.stringify({ ok: true, courses: 24 })], { type: 'application/json' });",
-        "explanation": "Executes or declares `const blob = new Blob([JSON.stringify({ ok: true, co` as part of `Fetch API Lifecycle & Checking `response.ok``."
+        "explanation": "Declares or executes line 2 cleanly for Fetch API Lifecycle & Checking `response.ok`."
       },
       {
         "line": "const res = new Response(blob, { status: 200 });",
-        "explanation": "Executes or declares `const res = new Response(blob, { status: 200 });` as part of `Fetch API Lifecycle & Checking `response.ok``."
+        "explanation": "Declares or executes line 3 cleanly for Fetch API Lifecycle & Checking `response.ok`."
       },
       {
         "line": "if (!res.ok) throw new Error(`HTTP ${res.status}`);",
-        "explanation": "Executes or declares `if (!res.ok) throw new Error(`HTTP ${res.status}`);` as part of `Fetch API Lifecycle & Checking `response.ok``."
+        "explanation": "Declares or executes line 4 cleanly for Fetch API Lifecycle & Checking `response.ok`."
       },
       {
         "line": "return res.json();",
-        "explanation": "Executes or declares `return res.json();` as part of `Fetch API Lifecycle & Checking `response.ok``."
+        "explanation": "Declares or executes line 5 cleanly for Fetch API Lifecycle & Checking `response.ok`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Fetch API Lifecycle & Checking `response.ok``."
+        "explanation": "Declares or executes line 6 cleanly for Fetch API Lifecycle & Checking `response.ok`."
       }
     ],
     "whenAndWhere": [
@@ -238,7 +238,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Fetch API Lifecycle & Checking `response.ok``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`fetch(url, options)` returns a Promise resolving to a `Response` stream; it rejects only on network errors/CORS/ab",
+        "`fetch(url, options)` returns a Promise resolving to a `Response` stream; it rejects only on network errors/CORS/aborts, requiring `if (!res.ok)` checks and schema validation before reading `await res.json()`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -289,15 +289,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const ctrl = new AbortController();",
-        "explanation": "Executes or declares `const ctrl = new AbortController();` as part of ``AbortController`, Timeouts & Race-Condition Cleanup`."
+        "explanation": "Declares or executes line 1 cleanly for `AbortController`, Timeouts & Race-Condition Cleanup."
       },
       {
         "line": "setTimeout(() => ctrl.abort(), 3000);",
-        "explanation": "Executes or declares `setTimeout(() => ctrl.abort(), 3000);` as part of ``AbortController`, Timeouts & Race-Condition Cleanup`."
+        "explanation": "Declares or executes line 2 cleanly for `AbortController`, Timeouts & Race-Condition Cleanup."
       },
       {
         "line": "console.log('Signal aborted state:', ctrl.signal.aborted);",
-        "explanation": "Executes or declares `console.log('Signal aborted state:', ctrl.signal.abo` as part of ``AbortController`, Timeouts & Race-Condition Cleanup`."
+        "explanation": "Declares or executes line 3 cleanly for `AbortController`, Timeouts & Race-Condition Cleanup."
       }
     ],
     "whenAndWhere": [
@@ -475,7 +475,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Passing `controller.signal` into `fetch(url, { signal })` cancels ongoing requests via `controller.abort()`, avoidi",
+        "Passing `controller.signal` into `fetch(url, { signal })` cancels ongoing requests via `controller.abort()`, avoiding stale state overwrites and timeout hangs.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -524,19 +524,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "try {",
-        "explanation": "Executes or declares `try {` as part of ``localStorage`, `sessionStorage` & Cookies Trust Boundaries`."
+        "explanation": "Declares or executes line 1 cleanly for `localStorage`, `sessionStorage` & Cookies Trust Boundaries."
       },
       {
         "line": "localStorage.setItem('demo_pref', 'light');",
-        "explanation": "Executes or declares `localStorage.setItem('demo_pref', 'light');` as part of ``localStorage`, `sessionStorage` & Cookies Trust Boundaries`."
+        "explanation": "Declares or executes line 2 cleanly for `localStorage`, `sessionStorage` & Cookies Trust Boundaries."
       },
       {
         "line": "console.log('Saved preference:', localStorage.getItem('demo_pref'));",
-        "explanation": "Executes or declares `console.log('Saved preference:', localStorage.getIte` as part of ``localStorage`, `sessionStorage` & Cookies Trust Boundaries`."
+        "explanation": "Declares or executes line 3 cleanly for `localStorage`, `sessionStorage` & Cookies Trust Boundaries."
       },
       {
         "line": "} catch (e) { console.log('Storage blocked'); }",
-        "explanation": "Executes or declares `} catch (e) { console.log('Storage blocked'); }` as part of ``localStorage`, `sessionStorage` & Cookies Trust Boundaries`."
+        "explanation": "Declares or executes line 4 cleanly for `localStorage`, `sessionStorage` & Cookies Trust Boundaries."
       }
     ],
     "whenAndWhere": [
@@ -715,7 +715,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`localStorage` persists string key-value preferences across restarts; `sessionStorage` isolates per-tab session sta"
+        "`localStorage` persists string key-value preferences across restarts; `sessionStorage` isolates per-tab session state; `HttpOnly; Secure; SameSite=Lax` Cookies carry server session tokens invisibly to JS."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `localStorage` persists string key-value preferences across restarts; `sessionStorage` isolates per-tab session state; `HttpOnly; Secure; SameSite=Lax` Cookies carry server session tokens invisibly to JS. (Store UI themes (`wc_theme`) in `localStorage`, offline drafts/structured objects in `IndexedDB`, and server sessions in `HttpOnly` cookies.)"
@@ -764,7 +764,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "console.log('IndexedDB available in context:', typeof indexedDB !== 'undefined');",
-        "explanation": "Executes or declares `console.log('IndexedDB available in context:', typeo` as part of `IndexedDB & Cache API Fundamentals`."
+        "explanation": "Declares or executes line 1 cleanly for IndexedDB & Cache API Fundamentals."
       }
     ],
     "whenAndWhere": [
@@ -938,7 +938,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `IndexedDB & Cache API Fundamentals`?",
       "options": [
-        "`IndexedDB` provides asynchronous transactional object stores per origin cleanly holding structured JS data offline",
+        "`IndexedDB` provides asynchronous transactional object stores per origin cleanly holding structured JS data offline, while `Cache` API pairs `Request`/`Response` objects for offline assets.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -989,11 +989,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const p = new URLSearchParams({ module: 'm22', tab: 'fetch & storage' });",
-        "explanation": "Executes or declares `const p = new URLSearchParams({ module: 'm22', tab: ` as part of ``URL`, `URLSearchParams` & `History` API`."
+        "explanation": "Declares or executes line 1 cleanly for `URL`, `URLSearchParams` & `History` API."
       },
       {
         "line": "console.log('Encoded query:', p.toString());",
-        "explanation": "Executes or declares `console.log('Encoded query:', p.toString());` as part of ``URL`, `URLSearchParams` & `History` API`."
+        "explanation": "Declares or executes line 2 cleanly for `URL`, `URLSearchParams` & `History` API."
       }
     ],
     "whenAndWhere": [
@@ -1169,7 +1169,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``URL`, `URLSearchParams` & `History` API`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`new URL(raw, base)` parses components cleanly; `URLSearchParams` escapes queries cleanly; `history.pushState` upda",
+        "`new URL(raw, base)` parses components cleanly; `URLSearchParams` escapes queries cleanly; `history.pushState` updates URLs without full page reloads (handled via `popstate`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1219,7 +1219,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "console.log('Clipboard API:', Boolean(navigator.clipboard), 'Geo:', Boolean(navigator.geolocation));",
-        "explanation": "Executes or declares `console.log('Clipboard API:', Boolean(navigator.clip` as part of `Clipboard, Geolocation & Permission Boundaries`."
+        "explanation": "Declares or executes line 1 cleanly for Clipboard, Geolocation & Permission Boundaries."
       }
     ],
     "whenAndWhere": [
@@ -1395,7 +1395,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Clipboard (`navigator.clipboard.writeText`), Geolocation (`navigator.geolocation.getCurrentPosition`), and camera p",
+        "Clipboard (`navigator.clipboard.writeText`), Geolocation (`navigator.geolocation.getCurrentPosition`), and camera permissions enforce explicit user gestures and permission prompts—always implement rejection fallbacks.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1444,19 +1444,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const obs = new ResizeObserver(entries => {",
-        "explanation": "Executes or declares `const obs = new ResizeObserver(entries => {` as part of ``IntersectionObserver`, `ResizeObserver` & `MutationObserver``."
+        "explanation": "Declares or executes line 1 cleanly for `IntersectionObserver`, `ResizeObserver` & `MutationObserver`."
       },
       {
         "line": "for (const e of entries) document.getElementById('out').textContent = 'Width: ' + Math.round(e.contentRect.width) + 'px';",
-        "explanation": "Executes or declares `for (const e of entries) document.getElementById('ou` as part of ``IntersectionObserver`, `ResizeObserver` & `MutationObserver``."
+        "explanation": "Declares or executes line 2 cleanly for `IntersectionObserver`, `ResizeObserver` & `MutationObserver`."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of ``IntersectionObserver`, `ResizeObserver` & `MutationObserver``."
+        "explanation": "Declares or executes line 3 cleanly for `IntersectionObserver`, `ResizeObserver` & `MutationObserver`."
       },
       {
         "line": "obs.observe(document.body);",
-        "explanation": "Executes or declares `obs.observe(document.body);` as part of ``IntersectionObserver`, `ResizeObserver` & `MutationObserver``."
+        "explanation": "Declares or executes line 4 cleanly for `IntersectionObserver`, `ResizeObserver` & `MutationObserver`."
       }
     ],
     "whenAndWhere": [
@@ -1635,7 +1635,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`IntersectionObserver` detects element visibility in viewports (lazy loading/infinite scroll); `ResizeObserver` tra"
+        "`IntersectionObserver` detects element visibility in viewports (lazy loading/infinite scroll); `ResizeObserver` tracks container dimension changes; `MutationObserver` watches DOM edits."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `IntersectionObserver` detects element visibility in viewports (lazy loading/infinite scroll); `ResizeObserver` tracks container dimension changes; `MutationObserver` watches DOM edits. (Always `.disconnect()` observers when unmounting components to prevent memory leaks.)"
@@ -1683,27 +1683,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const c = document.getElementById('c');",
-        "explanation": "Executes or declares `const c = document.getElementById('c');` as part of `Canvas 2D Graphics vs Vector SVG`."
+        "explanation": "Declares or executes line 1 cleanly for Canvas 2D Graphics vs Vector SVG."
       },
       {
         "line": "const ctx = c.getContext('2d');",
-        "explanation": "Executes or declares `const ctx = c.getContext('2d');` as part of `Canvas 2D Graphics vs Vector SVG`."
+        "explanation": "Declares or executes line 2 cleanly for Canvas 2D Graphics vs Vector SVG."
       },
       {
         "line": "[45, 85, 70].forEach((v, i) => {",
-        "explanation": "Executes or declares `[45, 85, 70].forEach((v, i) => {` as part of `Canvas 2D Graphics vs Vector SVG`."
+        "explanation": "Declares or executes line 3 cleanly for Canvas 2D Graphics vs Vector SVG."
       },
       {
         "line": "ctx.fillStyle = '#2451e6';",
-        "explanation": "Executes or declares `ctx.fillStyle = '#2451e6';` as part of `Canvas 2D Graphics vs Vector SVG`."
+        "explanation": "Declares or executes line 4 cleanly for Canvas 2D Graphics vs Vector SVG."
       },
       {
         "line": "ctx.fillRect(i * 75 + 10, 90 - v, 45, v);",
-        "explanation": "Executes or declares `ctx.fillRect(i * 75 + 10, 90 - v, 45, v);` as part of `Canvas 2D Graphics vs Vector SVG`."
+        "explanation": "Declares or executes line 5 cleanly for Canvas 2D Graphics vs Vector SVG."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `Canvas 2D Graphics vs Vector SVG`."
+        "explanation": "Declares or executes line 6 cleanly for Canvas 2D Graphics vs Vector SVG."
       }
     ],
     "whenAndWhere": [
@@ -1879,7 +1879,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Canvas 2D Graphics vs Vector SVG`?",
       "options": [
-        "`<canvas>` draws immediate pixels via `getContext('2d')` (scale buffer by `devicePixelRatio` for sharp HiDPI lines ",
+        "`<canvas>` draws immediate pixels via `getContext('2d')` (scale buffer by `devicePixelRatio` for sharp HiDPI lines and supply `aria-label` text fallback); wrap temporary transforms in `ctx.save()`/`restore()`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1930,23 +1930,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const workerSrc = 'self.onmessage = e => self.postMessage(e.data.reduce((a,b)=>a+b,0));';",
-        "explanation": "Executes or declares `const workerSrc = 'self.onmessage = e => self.postMe` as part of `Web Workers, Service Workers & PWA Fundamentals`."
+        "explanation": "Declares or executes line 1 cleanly for Web Workers, Service Workers & PWA Fundamentals."
       },
       {
         "line": "const url = URL.createObjectURL(new Blob([workerSrc], { type: 'text/javascript' }));",
-        "explanation": "Executes or declares `const url = URL.createObjectURL(new Blob([workerSrc]` as part of `Web Workers, Service Workers & PWA Fundamentals`."
+        "explanation": "Declares or executes line 2 cleanly for Web Workers, Service Workers & PWA Fundamentals."
       },
       {
         "line": "const w = new Worker(url);",
-        "explanation": "Executes or declares `const w = new Worker(url);` as part of `Web Workers, Service Workers & PWA Fundamentals`."
+        "explanation": "Declares or executes line 3 cleanly for Web Workers, Service Workers & PWA Fundamentals."
       },
       {
         "line": "w.onmessage = e => { document.getElementById('out').textContent = 'Worker sum = ' + e.data; w.terminate(); };",
-        "explanation": "Executes or declares `w.onmessage = e => { document.getElementById('out').` as part of `Web Workers, Service Workers & PWA Fundamentals`."
+        "explanation": "Declares or executes line 4 cleanly for Web Workers, Service Workers & PWA Fundamentals."
       },
       {
         "line": "w.postMessage([10, 20, 30]);",
-        "explanation": "Executes or declares `w.postMessage([10, 20, 30]);` as part of `Web Workers, Service Workers & PWA Fundamentals`."
+        "explanation": "Declares or executes line 5 cleanly for Web Workers, Service Workers & PWA Fundamentals."
       }
     ],
     "whenAndWhere": [
@@ -2123,7 +2123,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Web Workers, Service Workers & PWA Fundamentals`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Web Workers run isolated background JS threads communicating via `postMessage` without DOM access; Service Workers ",
+        "Web Workers run isolated background JS threads communicating via `postMessage` without DOM access; Service Workers act as programmable network proxies (HTTPS/localhost only) enabling PWAs + versioned offline caches.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2173,7 +2173,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "console.log({ polling: 'periodic HTTP', sse: 'Server->Client stream', ws: 'Bidirectional' });",
-        "explanation": "Executes or declares `console.log({ polling: 'periodic HTTP', sse: 'Server` as part of `Polling vs Server-Sent Events (SSE) vs WebSockets (Ch 47)`."
+        "explanation": "Declares or executes line 1 cleanly for Polling vs Server-Sent Events (SSE) vs WebSockets (Ch 47)."
       }
     ],
     "whenAndWhere": [
@@ -2350,7 +2350,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`EventSource` streams server-to-client text over standard HTTP with automatic reconnects; WebSockets open full-dupl",
+        "`EventSource` streams server-to-client text over standard HTTP with automatic reconnects; WebSockets open full-duplex binary/text sockets—and MUST validate `Origin` on handshake since browsers skip SOP!.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2399,19 +2399,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const t0 = performance.now();",
-        "explanation": "Executes or declares `const t0 = performance.now();` as part of `Browser Performance & Core Web Vitals (LCP, INP, CLS)`."
+        "explanation": "Declares or executes line 1 cleanly for Browser Performance & Core Web Vitals (LCP, INP, CLS)."
       },
       {
         "line": "let sum = 0; for (let i = 0; i < 50000; i++) sum += i;",
-        "explanation": "Executes or declares `let sum = 0; for (let i = 0; i < 50000; i++) sum += ` as part of `Browser Performance & Core Web Vitals (LCP, INP, CLS)`."
+        "explanation": "Declares or executes line 2 cleanly for Browser Performance & Core Web Vitals (LCP, INP, CLS)."
       },
       {
         "line": "const ms = (performance.now() - t0).toFixed(2);",
-        "explanation": "Executes or declares `const ms = (performance.now() - t0).toFixed(2);` as part of `Browser Performance & Core Web Vitals (LCP, INP, CLS)`."
+        "explanation": "Declares or executes line 3 cleanly for Browser Performance & Core Web Vitals (LCP, INP, CLS)."
       },
       {
         "line": "document.getElementById('out').textContent = `50k loop computed sum=${sum} in ${ms}ms`;",
-        "explanation": "Executes or declares `document.getElementById('out').textContent = `50k lo` as part of `Browser Performance & Core Web Vitals (LCP, INP, CLS)`."
+        "explanation": "Declares or executes line 4 cleanly for Browser Performance & Core Web Vitals (LCP, INP, CLS)."
       }
     ],
     "whenAndWhere": [
@@ -2590,7 +2590,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Core Web Vitals track loading (**LCP <= 2.5s**), interaction responsiveness (**INP <= 200ms**), and visual stabilit"
+        "Core Web Vitals track loading (**LCP <= 2.5s**), interaction responsiveness (**INP <= 200ms**), and visual stability (**CLS <= 0.1**)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Core Web Vitals track loading (**LCP <= 2.5s**), interaction responsiveness (**INP <= 200ms**), and visual stability (**CLS <= 0.1**). (Deferring non-critical JS, sizing `<img>`/`width`/`height`, batching DOM reads/writes, and code-splitting modules directly raise all three scores.)"
@@ -2638,27 +2638,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "class CourseBadge extends HTMLElement {",
-        "explanation": "Executes or declares `class CourseBadge extends HTMLElement {` as part of `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`."
+        "explanation": "Declares or executes line 1 cleanly for Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)."
       },
       {
         "line": "connectedCallback() {",
-        "explanation": "Executes or declares `connectedCallback() {` as part of `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`."
+        "explanation": "Declares or executes line 2 cleanly for Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)."
       },
       {
         "line": "if (this.shadowRoot) return;",
-        "explanation": "Executes or declares `if (this.shadowRoot) return;` as part of `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`."
+        "explanation": "Declares or executes line 3 cleanly for Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)."
       },
       {
         "line": "const root = this.attachShadow({ mode: 'open' });",
-        "explanation": "Executes or declares `const root = this.attachShadow({ mode: 'open' });` as part of `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`."
+        "explanation": "Declares or executes line 4 cleanly for Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)."
       },
       {
         "line": "root.innerHTML = `<style>span{background:#2451e6;color:#fff;padding:4px 10px;border-radius:99px;font-size:12px}</style><span><slot></slot></span>`;",
-        "explanation": "Executes or declares `root.innerHTML = `<style>span{background:#2451e6;col` as part of `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`."
+        "explanation": "Declares or executes line 5 cleanly for Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`."
+        "explanation": "Declares or executes line 6 cleanly for Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)."
       }
     ],
     "whenAndWhere": [
@@ -2834,7 +2834,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Web Components (Custom Elements, `<template>`, `<slot>`, Shadow DOM)`?",
       "options": [
-        "Custom elements extend `HTMLElement` (registered with hyphenated names via `customElements.define`), project childr",
+        "Custom elements extend `HTMLElement` (registered with hyphenated names via `customElements.define`), project children via `<slot>`, and isolate styles via Shadow DOM (style encapsulation, NOT a security sandbox!).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

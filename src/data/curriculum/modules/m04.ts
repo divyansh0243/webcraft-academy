@@ -38,23 +38,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<ul>",
-        "explanation": "Executes or declares `<ul>` as part of `Unordered Lists (`<ul>` & `<li>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Unordered Lists (`<ul>` & `<li>`)."
       },
       {
         "line": "<li>Semantic HTML5</li>",
-        "explanation": "Executes or declares `<li>Semantic HTML5</li>` as part of `Unordered Lists (`<ul>` & `<li>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Unordered Lists (`<ul>` & `<li>`)."
       },
       {
         "line": "<li>CSS Layout</li>",
-        "explanation": "Executes or declares `<li>CSS Layout</li>` as part of `Unordered Lists (`<ul>` & `<li>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Unordered Lists (`<ul>` & `<li>`)."
       },
       {
         "line": "<li>DOM Scripting</li>",
-        "explanation": "Executes or declares `<li>DOM Scripting</li>` as part of `Unordered Lists (`<ul>` & `<li>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Unordered Lists (`<ul>` & `<li>`)."
       },
       {
         "line": "</ul>",
-        "explanation": "Executes or declares `</ul>` as part of `Unordered Lists (`<ul>` & `<li>`)`."
+        "explanation": "Declares or executes line 5 cleanly for Unordered Lists (`<ul>` & `<li>`)."
       }
     ],
     "whenAndWhere": [
@@ -278,23 +278,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<ol start=\"3\" type=\"1\">",
-        "explanation": "Executes or declares `<ol start=\"3\" type=\"1\">` as part of `Ordered Lists (`<ol>`, `start`, `type`, `reversed`)`."
+        "explanation": "Declares or executes line 1 cleanly for Ordered Lists (`<ol>`, `start`, `type`, `reversed`)."
       },
       {
         "line": "<li>Parse CSS rules</li>",
-        "explanation": "Executes or declares `<li>Parse CSS rules</li>` as part of `Ordered Lists (`<ol>`, `start`, `type`, `reversed`)`."
+        "explanation": "Declares or executes line 2 cleanly for Ordered Lists (`<ol>`, `start`, `type`, `reversed`)."
       },
       {
         "line": "<li>Build Render Tree</li>",
-        "explanation": "Executes or declares `<li>Build Render Tree</li>` as part of `Ordered Lists (`<ol>`, `start`, `type`, `reversed`)`."
+        "explanation": "Declares or executes line 3 cleanly for Ordered Lists (`<ol>`, `start`, `type`, `reversed`)."
       },
       {
         "line": "<li>Compute Layout</li>",
-        "explanation": "Executes or declares `<li>Compute Layout</li>` as part of `Ordered Lists (`<ol>`, `start`, `type`, `reversed`)`."
+        "explanation": "Declares or executes line 4 cleanly for Ordered Lists (`<ol>`, `start`, `type`, `reversed`)."
       },
       {
         "line": "</ol>",
-        "explanation": "Executes or declares `</ol>` as part of `Ordered Lists (`<ol>`, `start`, `type`, `reversed`)`."
+        "explanation": "Declares or executes line 5 cleanly for Ordered Lists (`<ol>`, `start`, `type`, `reversed`)."
       }
     ],
     "whenAndWhere": [
@@ -472,7 +472,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<ol>` renders sequential items controlled by `start`, `type` (`1`, `a`, `A`, `i`, `I`), `reversed`, or per-item `v",
+        "`<ol>` renders sequential items controlled by `start`, `type` (`1`, `a`, `A`, `i`, `I`), `reversed`, or per-item `value` attributes.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -518,27 +518,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<dl>",
-        "explanation": "Executes or declares `<dl>` as part of `Description Lists (`<dl>`, `<dt>`, `<dd>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Description Lists (`<dl>`, `<dt>`, `<dd>`)."
       },
       {
         "line": "<dt>DOM</dt>",
-        "explanation": "Executes or declares `<dt>DOM</dt>` as part of `Description Lists (`<dl>`, `<dt>`, `<dd>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Description Lists (`<dl>`, `<dt>`, `<dd>`)."
       },
       {
         "line": "<dd>Document Object Model tree built by the HTML parser.</dd>",
-        "explanation": "Executes or declares `<dd>Document Object Model tree built by the HTML par` as part of `Description Lists (`<dl>`, `<dt>`, `<dd>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Description Lists (`<dl>`, `<dt>`, `<dd>`)."
       },
       {
         "line": "<dt>CSSOM</dt>",
-        "explanation": "Executes or declares `<dt>CSSOM</dt>` as part of `Description Lists (`<dl>`, `<dt>`, `<dd>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Description Lists (`<dl>`, `<dt>`, `<dd>`)."
       },
       {
         "line": "<dd>CSS Object Model mapping computed style rules.</dd>",
-        "explanation": "Executes or declares `<dd>CSS Object Model mapping computed style rules.</` as part of `Description Lists (`<dl>`, `<dt>`, `<dd>`)`."
+        "explanation": "Declares or executes line 5 cleanly for Description Lists (`<dl>`, `<dt>`, `<dd>`)."
       },
       {
         "line": "</dl>",
-        "explanation": "Executes or declares `</dl>` as part of `Description Lists (`<dl>`, `<dt>`, `<dd>`)`."
+        "explanation": "Declares or executes line 6 cleanly for Description Lists (`<dl>`, `<dt>`, `<dd>`)."
       }
     ],
     "whenAndWhere": [
@@ -717,7 +717,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<dl>` pairs terms (`<dt>`) with one or more descriptions (`<dd>`), ideal for definitions and metadata key-value ta"
+        "`<dl>` pairs terms (`<dt>`) with one or more descriptions (`<dd>`), ideal for definitions and metadata key-value tables."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `<dl>` pairs terms (`<dt>`) with one or more descriptions (`<dd>`), ideal for definitions and metadata key-value tables. (Preserves clear term-definition pairing cleanly without table overhead.)"
@@ -762,27 +762,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<nav aria-label=\"Course menu\">",
-        "explanation": "Executes or declares `<nav aria-label=\"Course menu\">` as part of `Nested Lists & Multi-Level Navigation Menus`."
+        "explanation": "Declares or executes line 1 cleanly for Nested Lists & Multi-Level Navigation Menus."
       },
       {
         "line": "<ul>",
-        "explanation": "Executes or declares `<ul>` as part of `Nested Lists & Multi-Level Navigation Menus`."
+        "explanation": "Declares or executes line 2 cleanly for Nested Lists & Multi-Level Navigation Menus."
       },
       {
         "line": "<li><a href=\"#html\">HTML</a>",
-        "explanation": "Executes or declares `<li><a href=\"#html\">HTML</a>` as part of `Nested Lists & Multi-Level Navigation Menus`."
+        "explanation": "Declares or executes line 3 cleanly for Nested Lists & Multi-Level Navigation Menus."
       },
       {
         "line": "<ul>",
-        "explanation": "Executes or declares `<ul>` as part of `Nested Lists & Multi-Level Navigation Menus`."
+        "explanation": "Declares or executes line 4 cleanly for Nested Lists & Multi-Level Navigation Menus."
       },
       {
         "line": "<li><a href=\"#forms\">Forms</a></li>",
-        "explanation": "Executes or declares `<li><a href=\"#forms\">Forms</a></li>` as part of `Nested Lists & Multi-Level Navigation Menus`."
+        "explanation": "Declares or executes line 5 cleanly for Nested Lists & Multi-Level Navigation Menus."
       },
       {
         "line": "<li><a href=\"#tables\">Tables</a></li>",
-        "explanation": "Executes or declares `<li><a href=\"#tables\">Tables</a></li>` as part of `Nested Lists & Multi-Level Navigation Menus`."
+        "explanation": "Declares or executes line 6 cleanly for Nested Lists & Multi-Level Navigation Menus."
       }
     ],
     "whenAndWhere": [
@@ -958,7 +958,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Nested Lists & Multi-Level Navigation Menus`?",
       "options": [
-        "A nested list must always be placed inside an `<li>` element of its parent `<ul>` or `<ol>`, never directly as a si",
+        "A nested list must always be placed inside an `<li>` element of its parent `<ul>` or `<ol>`, never directly as a sibling inside `<ul>`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1006,23 +1006,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<table>",
-        "explanation": "Executes or declares `<table>` as part of `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`."
+        "explanation": "Declares or executes line 1 cleanly for Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)."
       },
       {
         "line": "<caption>CSE106 Internal Marks</caption>",
-        "explanation": "Executes or declares `<caption>CSE106 Internal Marks</caption>` as part of `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`."
+        "explanation": "Declares or executes line 2 cleanly for Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)."
       },
       {
         "line": "<tr><th scope=\"col\">Student</th><th scope=\"col\">Score</th></tr>",
-        "explanation": "Executes or declares `<tr><th scope=\"col\">Student</th><th scope=\"col\">Scor` as part of `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`."
+        "explanation": "Declares or executes line 3 cleanly for Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)."
       },
       {
         "line": "<tr><td>Aman</td><td>92</td></tr>",
-        "explanation": "Executes or declares `<tr><td>Aman</td><td>92</td></tr>` as part of `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`."
+        "explanation": "Declares or executes line 4 cleanly for Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)."
       },
       {
         "line": "</table>",
-        "explanation": "Executes or declares `</table>` as part of `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`."
+        "explanation": "Declares or executes line 5 cleanly for Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)."
       }
     ],
     "whenAndWhere": [
@@ -1199,7 +1199,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Data Table Foundations (`<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`<table>` wraps an optional descriptive `<caption>`, table rows (`<tr>`), semantic header cells (`<th>`), and data ",
+        "`<table>` wraps an optional descriptive `<caption>`, table rows (`<tr>`), semantic header cells (`<th>`), and data cells (`<td>`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1246,27 +1246,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<table>",
-        "explanation": "Executes or declares `<table>` as part of `Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>``."
+        "explanation": "Declares or executes line 1 cleanly for Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>`."
       },
       {
         "line": "<caption>Semester Fee Breakdown</caption>",
-        "explanation": "Executes or declares `<caption>Semester Fee Breakdown</caption>` as part of `Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>``."
+        "explanation": "Declares or executes line 2 cleanly for Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>`."
       },
       {
         "line": "<colgroup><col><col style=\"background:#f8fafc\"></colgroup>",
-        "explanation": "Executes or declares `<colgroup><col><col style=\"background:#f8fafc\"></col` as part of `Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>``."
+        "explanation": "Declares or executes line 3 cleanly for Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>`."
       },
       {
         "line": "<thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Amount</th></tr></thead>",
-        "explanation": "Executes or declares `<thead><tr><th scope=\"col\">Item</th><th scope=\"col\">` as part of `Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>``."
+        "explanation": "Declares or executes line 4 cleanly for Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>`."
       },
       {
         "line": "<tbody><tr><td>Lab</td><td>₹1200</td></tr></tbody>",
-        "explanation": "Executes or declares `<tbody><tr><td>Lab</td><td>₹1200</td></tr></tbody>` as part of `Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>``."
+        "explanation": "Declares or executes line 5 cleanly for Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>`."
       },
       {
         "line": "<tfoot><tr><th scope=\"row\">Total</th><td>₹1200</td></tr></tfoot>",
-        "explanation": "Executes or declares `<tfoot><tr><th scope=\"row\">Total</th><td>₹1200</td><` as part of `Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>``."
+        "explanation": "Declares or executes line 6 cleanly for Row Groups (`<thead>`, `<tbody>`, `<tfoot>`) & `<colgroup>`."
       }
     ],
     "whenAndWhere": [
@@ -1444,7 +1444,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`<thead>` holds column headings, `<tbody>` wraps main data rows, `<tfoot>` holds column totals, and `<colgroup>`/`<",
+        "`<thead>` holds column headings, `<tbody>` wraps main data rows, `<tfoot>` holds column totals, and `<colgroup>`/`<col>` style whole columns cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1490,27 +1490,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<table>",
-        "explanation": "Executes or declares `<table>` as part of `Merging Cells with `colspan` & `rowspan` (University Timetable)`."
+        "explanation": "Declares or executes line 1 cleanly for Merging Cells with `colspan` & `rowspan` (University Timetable)."
       },
       {
         "line": "<caption>Monday Timetable</caption>",
-        "explanation": "Executes or declares `<caption>Monday Timetable</caption>` as part of `Merging Cells with `colspan` & `rowspan` (University Timetable)`."
+        "explanation": "Declares or executes line 2 cleanly for Merging Cells with `colspan` & `rowspan` (University Timetable)."
       },
       {
         "line": "<thead><tr><th>Time</th><th>09:30</th><th>10:30</th></tr></thead>",
-        "explanation": "Executes or declares `<thead><tr><th>Time</th><th>09:30</th><th>10:30</th>` as part of `Merging Cells with `colspan` & `rowspan` (University Timetable)`."
+        "explanation": "Declares or executes line 3 cleanly for Merging Cells with `colspan` & `rowspan` (University Timetable)."
       },
       {
         "line": "<tbody>",
-        "explanation": "Executes or declares `<tbody>` as part of `Merging Cells with `colspan` & `rowspan` (University Timetable)`."
+        "explanation": "Declares or executes line 4 cleanly for Merging Cells with `colspan` & `rowspan` (University Timetable)."
       },
       {
         "line": "<tr><th scope=\"row\">CSE-A</th><td colspan=\"2\">Web Design Lab (2 hrs)</td></tr>",
-        "explanation": "Executes or declares `<tr><th scope=\"row\">CSE-A</th><td colspan=\"2\">Web De` as part of `Merging Cells with `colspan` & `rowspan` (University Timetable)`."
+        "explanation": "Declares or executes line 5 cleanly for Merging Cells with `colspan` & `rowspan` (University Timetable)."
       },
       {
         "line": "<tr><th scope=\"row\" rowspan=\"2\">Room</th><td>Hall 1</td><td>Lab 3</td></tr>",
-        "explanation": "Executes or declares `<tr><th scope=\"row\" rowspan=\"2\">Room</th><td>Hall 1<` as part of `Merging Cells with `colspan` & `rowspan` (University Timetable)`."
+        "explanation": "Declares or executes line 6 cleanly for Merging Cells with `colspan` & `rowspan` (University Timetable)."
       }
     ],
     "whenAndWhere": [
@@ -1689,7 +1689,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`colspan=\"n\"` merges a cell horizontally across `n` columns; `rowspan=\"n\"` merges vertically across `n` rows—omitti"
+        "`colspan=\"n\"` merges a cell horizontally across `n` columns; `rowspan=\"n\"` merges vertically across `n` rows—omitting displaced cells in subsequent rows."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `colspan=\"n\"` merges a cell horizontally across `n` columns; `rowspan=\"n\"` merges vertically across `n` rows—omitting displaced cells in subsequent rows. (Counting merged slots accurately prevents shifted, ragged table columns.)"
@@ -1735,23 +1735,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<table>",
-        "explanation": "Executes or declares `<table>` as part of `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`."
+        "explanation": "Declares or executes line 1 cleanly for Accessible Tables (`scope`, `headers`/`id`) & CSV Security."
       },
       {
         "line": "<caption>Student Marks</caption>",
-        "explanation": "Executes or declares `<caption>Student Marks</caption>` as part of `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`."
+        "explanation": "Declares or executes line 2 cleanly for Accessible Tables (`scope`, `headers`/`id`) & CSV Security."
       },
       {
         "line": "<thead><tr><th scope=\"col\">ID</th><th scope=\"col\">HTML</th><th scope=\"col\">CSS</th></tr></thead>",
-        "explanation": "Executes or declares `<thead><tr><th scope=\"col\">ID</th><th scope=\"col\">HT` as part of `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`."
+        "explanation": "Declares or executes line 3 cleanly for Accessible Tables (`scope`, `headers`/`id`) & CSV Security."
       },
       {
         "line": "<tbody><tr><th scope=\"row\">24CSE01</th><td>94</td><td>91</td></tr></tbody>",
-        "explanation": "Executes or declares `<tbody><tr><th scope=\"row\">24CSE01</th><td>94</td><t` as part of `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`."
+        "explanation": "Declares or executes line 4 cleanly for Accessible Tables (`scope`, `headers`/`id`) & CSV Security."
       },
       {
         "line": "</table>",
-        "explanation": "Executes or declares `</table>` as part of `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`."
+        "explanation": "Declares or executes line 5 cleanly for Accessible Tables (`scope`, `headers`/`id`) & CSV Security."
       }
     ],
     "whenAndWhere": [
@@ -1927,7 +1927,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Accessible Tables (`scope`, `headers`/`id`) & CSV Security`?",
       "options": [
-        "`scope=\"col|row|colgroup|rowgroup\"` maps headers to cells in assistive tech; complex multi-level headers use `heade",
+        "`scope=\"col|row|colgroup|rowgroup\"` maps headers to cells in assistive tech; complex multi-level headers use `headers=\"id1 id2\"`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1975,27 +1975,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<div style=\"overflow-x:auto\">",
-        "explanation": "Executes or declares `<div style=\"overflow-x:auto\">` as part of `Responsive Data Tables on Mobile Viewports`."
+        "explanation": "Declares or executes line 1 cleanly for Responsive Data Tables on Mobile Viewports."
       },
       {
         "line": "<table style=\"min-width:500px;border-collapse:collapse\">",
-        "explanation": "Executes or declares `<table style=\"min-width:500px;border-collapse:collap` as part of `Responsive Data Tables on Mobile Viewports`."
+        "explanation": "Declares or executes line 2 cleanly for Responsive Data Tables on Mobile Viewports."
       },
       {
         "line": "<caption>Course Comparison</caption>",
-        "explanation": "Executes or declares `<caption>Course Comparison</caption>` as part of `Responsive Data Tables on Mobile Viewports`."
+        "explanation": "Declares or executes line 3 cleanly for Responsive Data Tables on Mobile Viewports."
       },
       {
         "line": "<thead><tr><th>Track</th><th>Hours</th><th>Exam</th></tr></thead>",
-        "explanation": "Executes or declares `<thead><tr><th>Track</th><th>Hours</th><th>Exam</th>` as part of `Responsive Data Tables on Mobile Viewports`."
+        "explanation": "Declares or executes line 4 cleanly for Responsive Data Tables on Mobile Viewports."
       },
       {
         "line": "<tbody><tr><td>Core A</td><td>45h</td><td>70 Marks</td></tr></tbody>",
-        "explanation": "Executes or declares `<tbody><tr><td>Core A</td><td>45h</td><td>70 Marks</` as part of `Responsive Data Tables on Mobile Viewports`."
+        "explanation": "Declares or executes line 5 cleanly for Responsive Data Tables on Mobile Viewports."
       },
       {
         "line": "</table>",
-        "explanation": "Executes or declares `</table>` as part of `Responsive Data Tables on Mobile Viewports`."
+        "explanation": "Declares or executes line 6 cleanly for Responsive Data Tables on Mobile Viewports."
       }
     ],
     "whenAndWhere": [
@@ -2172,7 +2172,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Responsive Data Tables on Mobile Viewports`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Wrap wide tables in a scrollable `<div class=\"table-wrap\">` with `overflow-x: auto`, or stack cells below a breakpo",
+        "Wrap wide tables in a scrollable `<div class=\"table-wrap\">` with `overflow-x: auto`, or stack cells below a breakpoint using `data-label` + `td::before { content: attr(data-label) }`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2219,27 +2219,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<div class=\"wrap\">",
-        "explanation": "Executes or declares `<div class=\"wrap\">` as part of `Lists & Tables Project: Academic Marksheet & Course Catalog`."
+        "explanation": "Declares or executes line 1 cleanly for Lists & Tables Project: Academic Marksheet & Course Catalog."
       },
       {
         "line": "<table>",
-        "explanation": "Executes or declares `<table>` as part of `Lists & Tables Project: Academic Marksheet & Course Catalog`."
+        "explanation": "Declares or executes line 2 cleanly for Lists & Tables Project: Academic Marksheet & Course Catalog."
       },
       {
         "line": "<caption>Term Gradesheet</caption>",
-        "explanation": "Executes or declares `<caption>Term Gradesheet</caption>` as part of `Lists & Tables Project: Academic Marksheet & Course Catalog`."
+        "explanation": "Declares or executes line 3 cleanly for Lists & Tables Project: Academic Marksheet & Course Catalog."
       },
       {
         "line": "<thead><tr><th scope=\"col\">Code</th><th scope=\"col\">Course</th><th scope=\"col\">Grade</th></tr></thead>",
-        "explanation": "Executes or declares `<thead><tr><th scope=\"col\">Code</th><th scope=\"col\">` as part of `Lists & Tables Project: Academic Marksheet & Course Catalog`."
+        "explanation": "Declares or executes line 4 cleanly for Lists & Tables Project: Academic Marksheet & Course Catalog."
       },
       {
         "line": "<tbody><tr><td>CSE106</td><td>Web Design</td><td>A+</td></tr></tbody>",
-        "explanation": "Executes or declares `<tbody><tr><td>CSE106</td><td>Web Design</td><td>A+<` as part of `Lists & Tables Project: Academic Marksheet & Course Catalog`."
+        "explanation": "Declares or executes line 5 cleanly for Lists & Tables Project: Academic Marksheet & Course Catalog."
       },
       {
         "line": "<tfoot><tr><th scope=\"row\" colspan=\"2\">SGPA</th><td>9.6</td></tr></tfoot>",
-        "explanation": "Executes or declares `<tfoot><tr><th scope=\"row\" colspan=\"2\">SGPA</th><td>` as part of `Lists & Tables Project: Academic Marksheet & Course Catalog`."
+        "explanation": "Declares or executes line 6 cleanly for Lists & Tables Project: Academic Marksheet & Course Catalog."
       }
     ],
     "whenAndWhere": [
@@ -2417,7 +2417,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Production academic tables integrate `<caption>`, `<thead>`/`<tbody>`/`<tfoot>`, `scope`, `border-collapse`, and mo",
+        "Production academic tables integrate `<caption>`, `<thead>`/`<tbody>`/`<tfoot>`, `scope`, `border-collapse`, and mobile overflow containers.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

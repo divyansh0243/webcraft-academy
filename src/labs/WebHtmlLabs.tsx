@@ -1,4 +1,6 @@
 import { useMemo, useState } from "react";
+import { RichText } from "../components/ui/RichText";
+import { CodeBlock } from "../components/ui/CodeBlock";
 
 export function HtmlStructureLab() {
   const [hasHeader, setHasHeader] = useState(true);
@@ -30,7 +32,9 @@ export function HtmlStructureLab() {
         <label className="lab-check"><input type="checkbox" checked={hasNav} onChange={(e) => setHasNav(e.target.checked)} /> Include <code>&lt;nav&gt;</code> links</label>
         <label className="lab-check"><input type="checkbox" checked={hasAside} onChange={(e) => setHasAside(e.target.checked)} /> Include <code>&lt;aside&gt;</code> sidebar</label>
         <label className="lab-check"><input type="checkbox" checked={hasFooter} onChange={(e) => setHasFooter(e.target.checked)} /> Include <code>&lt;footer&gt;</code></label>
-        <p className="muted-note">Screen readers expose landmarks (`banner`, `navigation`, `main`, `complementary`, `contentinfo`) so keyboard users jump straight to content.</p>
+        <p className="muted-note">
+          <RichText text="Screen readers expose landmarks (`banner`, `navigation`, `main`, `complementary`, `contentinfo`) so keyboard users jump straight to content." />
+        </p>
       </div>
       <div className="lab-stage card">
         <div className="wireframe-shell">
@@ -42,7 +46,7 @@ export function HtmlStructureLab() {
           </div>
           {hasFooter && <div className="wf-box">&lt;footer&gt; contentinfo</div>}
         </div>
-        <pre className="lab-code"><code>{generated}</code></pre>
+        <CodeBlock code={generated} language="html" title="Generated Landmarks HTML" />
       </div>
     </div>
   );
@@ -76,7 +80,7 @@ export function RequestFlowLab() {
       </div>
       <div className="card">
         <strong>{steps[step].name}</strong>
-        <p style={{ marginTop: 6 }}>{steps[step].detail}</p>
+        <p style={{ marginTop: 6 }}><RichText text={steps[step].detail} /></p>
       </div>
     </div>
   );

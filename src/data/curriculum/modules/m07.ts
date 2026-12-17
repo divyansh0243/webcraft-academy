@@ -38,19 +38,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "h1 {",
-        "explanation": "Executes or declares `h1 {` as part of `What Is CSS & Rule Syntax (`selector { property: value; }`)`."
+        "explanation": "Declares or executes line 1 cleanly for What Is CSS & Rule Syntax (`selector { property: value; }`)."
       },
       {
         "line": "color: #2451e6;",
-        "explanation": "Executes or declares `color: #2451e6;` as part of `What Is CSS & Rule Syntax (`selector { property: value; }`)`."
+        "explanation": "Declares or executes line 2 cleanly for What Is CSS & Rule Syntax (`selector { property: value; }`)."
       },
       {
         "line": "font-size: 1.75rem;",
-        "explanation": "Executes or declares `font-size: 1.75rem;` as part of `What Is CSS & Rule Syntax (`selector { property: value; }`)`."
+        "explanation": "Declares or executes line 3 cleanly for What Is CSS & Rule Syntax (`selector { property: value; }`)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `What Is CSS & Rule Syntax (`selector { property: value; }`)`."
+        "explanation": "Declares or executes line 4 cleanly for What Is CSS & Rule Syntax (`selector { property: value; }`)."
       }
     ],
     "whenAndWhere": [
@@ -227,7 +227,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `What Is CSS & Rule Syntax (`selector { property: value; }`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "A CSS ruleset pairs a selector targeting DOM elements with a declaration block `{ property: value; }`; invalid prop",
+        "A CSS ruleset pairs a selector targeting DOM elements with a declaration block `{ property: value; }`; invalid properties or typos are ignored silently without halting later rules.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -274,11 +274,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<link rel=\"stylesheet\" href=\"style.css\">",
-        "explanation": "Executes or declares `<link rel=\"stylesheet\" href=\"style.css\">` as part of `Inline, Internal `<style>` & External `<link>` CSS`."
+        "explanation": "Declares or executes line 1 cleanly for Inline, Internal `<style>` & External `<link>` CSS."
       },
       {
         "line": "<p class=\"lead\">Prefer external stylesheets for caching and strict CSP safety.</p>",
-        "explanation": "Executes or declares `<p class=\"lead\">Prefer external stylesheets for cach` as part of `Inline, Internal `<style>` & External `<link>` CSS`."
+        "explanation": "Declares or executes line 2 cleanly for Inline, Internal `<style>` & External `<link>` CSS."
       }
     ],
     "whenAndWhere": [
@@ -455,7 +455,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "External stylesheets via `<link rel=\"stylesheet\" href=\"style.css\">` enable browser caching across pages and strict ",
+        "External stylesheets via `<link rel=\"stylesheet\" href=\"style.css\">` enable browser caching across pages and strict CSP compliance; `<style>` scopes to one page; inline `style=\"\"` applies high-weight styles to one element.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -501,11 +501,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "p { color: #64748b; }",
-        "explanation": "Executes or declares `p { color: #64748b; }` as part of `The CSS Cascade Algorithm (Origin, Layer, Specificity, Order)`."
+        "explanation": "Declares or executes line 1 cleanly for The CSS Cascade Algorithm (Origin, Layer, Specificity, Order)."
       },
       {
         "line": ".highlight { color: #0f766e; }",
-        "explanation": "Executes or declares `.highlight { color: #0f766e; }` as part of `The CSS Cascade Algorithm (Origin, Layer, Specificity, Order)`."
+        "explanation": "Declares or executes line 2 cleanly for The CSS Cascade Algorithm (Origin, Layer, Specificity, Order)."
       }
     ],
     "whenAndWhere": [
@@ -684,7 +684,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "The Cascade evaluates: (1) Origin & importance (`!important` flips order), (2) Cascade Layers (`@layer`), (3) Selec"
+        "The Cascade evaluates: (1) Origin & importance (`!important` flips order), (2) Cascade Layers (`@layer`), (3) Selector Specificity, and (4) Source Order (later declaration wins)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: The Cascade evaluates: (1) Origin & importance (`!important` flips order), (2) Cascade Layers (`@layer`), (3) Selector Specificity, and (4) Source Order (later declaration wins). (Debugging crossed-out rules in DevTools becomes trivial once Cascade order is understood.)"
@@ -730,11 +730,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".item a      { color: #0f766e; } /* (0,1,1) */",
-        "explanation": "Executes or declares `.item a      { color: #0f766e; } /* (0,1,1) */` as part of `Specificity Weighting `(ID, Class, Type)` & `:where()``."
+        "explanation": "Declares or executes line 1 cleanly for Specificity Weighting `(ID, Class, Type)` & `:where()`."
       },
       {
         "line": ":where(#nav) a { color: #b45309; } /* (0,0,1) zeroed ID weight! */",
-        "explanation": "Executes or declares `:where(#nav) a { color: #b45309; } /* (0,0,1) zeroed` as part of `Specificity Weighting `(ID, Class, Type)` & `:where()``."
+        "explanation": "Declares or executes line 2 cleanly for Specificity Weighting `(ID, Class, Type)` & `:where()`."
       }
     ],
     "whenAndWhere": [
@@ -910,7 +910,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Specificity Weighting `(ID, Class, Type)` & `:where()``?",
       "options": [
-        "Specificity tuple `(ID, Class/Attr/Pseudo-class, Type/Pseudo-element)` compares left-to-right: `(1,0,0)` beats `(0,",
+        "Specificity tuple `(ID, Class/Attr/Pseudo-class, Type/Pseudo-element)` compares left-to-right: `(1,0,0)` beats `(0,99,0)`; `*` and combinators add zero weight, while `:where()` zeroes its argument weight.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -959,11 +959,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "body { color: #1e293b; }",
-        "explanation": "Executes or declares `body { color: #1e293b; }` as part of `Inheritance & Keyword Values (`inherit`, `initial`, `unset`, `revert`)`."
+        "explanation": "Declares or executes line 1 cleanly for Inheritance & Keyword Values (`inherit`, `initial`, `unset`, `revert`)."
       },
       {
         "line": "a { color: inherit; border-bottom: 1px solid currentColor; }",
-        "explanation": "Executes or declares `a { color: inherit; border-bottom: 1px solid current` as part of `Inheritance & Keyword Values (`inherit`, `initial`, `unset`, `revert`)`."
+        "explanation": "Declares or executes line 2 cleanly for Inheritance & Keyword Values (`inherit`, `initial`, `unset`, `revert`)."
       }
     ],
     "whenAndWhere": [
@@ -1139,7 +1139,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Inheritance & Keyword Values (`inherit`, `initial`, `unset`, `revert`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Keywords override cascade inheritance explicitly: `inherit` takes parent computed value, `initial` restores spec de",
+        "Keywords override cascade inheritance explicitly: `inherit` takes parent computed value, `initial` restores spec default, `unset` acts as `inherit` if inherited else `initial`, and `revert` restores user-agent defaults.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1186,27 +1186,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".prose {",
-        "explanation": "Executes or declares `.prose {` as part of `CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh``."
+        "explanation": "Declares or executes line 1 cleanly for CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh`."
       },
       {
         "line": "font-size: 1.05rem;",
-        "explanation": "Executes or declares `font-size: 1.05rem;` as part of `CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh``."
+        "explanation": "Declares or executes line 2 cleanly for CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh`."
       },
       {
         "line": "max-width: 60ch;",
-        "explanation": "Executes or declares `max-width: 60ch;` as part of `CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh``."
+        "explanation": "Declares or executes line 3 cleanly for CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh`."
       },
       {
         "line": "padding: 1rem;",
-        "explanation": "Executes or declares `padding: 1rem;` as part of `CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh``."
+        "explanation": "Declares or executes line 4 cleanly for CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh`."
       },
       {
         "line": "border: 1px solid #cbd5e1;",
-        "explanation": "Executes or declares `border: 1px solid #cbd5e1;` as part of `CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh``."
+        "explanation": "Declares or executes line 5 cleanly for CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh``."
+        "explanation": "Declares or executes line 6 cleanly for CSS Units: `px`, `%`, `em`, `rem`, `ch`, `lh` & `dvh`."
       }
     ],
     "whenAndWhere": [
@@ -1384,7 +1384,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`px` defines 1/96in hairline units; `rem` scales relative to root `<html>` font size (default 16px), `em` to local ",
+        "`px` defines 1/96in hairline units; `rem` scales relative to root `<html>` font size (default 16px), `em` to local font size, `ch` to zero-glyph width (65ch reading width), and `dvh` tracks dynamic mobile viewport height.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1431,27 +1431,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ":root { --accent: #2451e6; --bg: #faf9f6; }",
-        "explanation": "Executes or declares `:root { --accent: #2451e6; --bg: #faf9f6; }` as part of `CSS Custom Properties (Variables) & Dynamic Theming`."
+        "explanation": "Declares or executes line 1 cleanly for CSS Custom Properties (Variables) & Dynamic Theming."
       },
       {
         "line": ".theme-btn {",
-        "explanation": "Executes or declares `.theme-btn {` as part of `CSS Custom Properties (Variables) & Dynamic Theming`."
+        "explanation": "Declares or executes line 2 cleanly for CSS Custom Properties (Variables) & Dynamic Theming."
       },
       {
         "line": "background: var(--accent);",
-        "explanation": "Executes or declares `background: var(--accent);` as part of `CSS Custom Properties (Variables) & Dynamic Theming`."
+        "explanation": "Declares or executes line 3 cleanly for CSS Custom Properties (Variables) & Dynamic Theming."
       },
       {
         "line": "color: var(--btn-fg, #ffffff);",
-        "explanation": "Executes or declares `color: var(--btn-fg, #ffffff);` as part of `CSS Custom Properties (Variables) & Dynamic Theming`."
+        "explanation": "Declares or executes line 4 cleanly for CSS Custom Properties (Variables) & Dynamic Theming."
       },
       {
         "line": "padding: 8px 14px;",
-        "explanation": "Executes or declares `padding: 8px 14px;` as part of `CSS Custom Properties (Variables) & Dynamic Theming`."
+        "explanation": "Declares or executes line 5 cleanly for CSS Custom Properties (Variables) & Dynamic Theming."
       },
       {
         "line": "border: 0;",
-        "explanation": "Executes or declares `border: 0;` as part of `CSS Custom Properties (Variables) & Dynamic Theming`."
+        "explanation": "Declares or executes line 6 cleanly for CSS Custom Properties (Variables) & Dynamic Theming."
       }
     ],
     "whenAndWhere": [
@@ -1630,7 +1630,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Custom properties inherit through the DOM, accept fallback values `var(--x, fallback)`, and update live across ligh"
+        "Custom properties inherit through the DOM, accept fallback values `var(--x, fallback)`, and update live across light/dark themes or via JavaScript `setProperty`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Custom properties inherit through the DOM, accept fallback values `var(--x, fallback)`, and update live across light/dark themes or via JavaScript `setProperty`. (Changing `--accent` in `:root` updates an entire interface instantly without rebuilding.)"
@@ -1675,27 +1675,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".fluid-box {",
-        "explanation": "Executes or declares `.fluid-box {` as part of `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``."
+        "explanation": "Declares or executes line 1 cleanly for CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()`."
       },
       {
         "line": "width: min(100% - 2rem, 480px);",
-        "explanation": "Executes or declares `width: min(100% - 2rem, 480px);` as part of `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``."
+        "explanation": "Declares or executes line 2 cleanly for CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()`."
       },
       {
         "line": "font-size: clamp(1.1rem, 0.9rem + 1vw, 1.75rem);",
-        "explanation": "Executes or declares `font-size: clamp(1.1rem, 0.9rem + 1vw, 1.75rem);` as part of `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``."
+        "explanation": "Declares or executes line 3 cleanly for CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()`."
       },
       {
         "line": "padding: calc(0.5rem + 8px);",
-        "explanation": "Executes or declares `padding: calc(0.5rem + 8px);` as part of `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``."
+        "explanation": "Declares or executes line 4 cleanly for CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()`."
       },
       {
         "line": "background: #ebf0fe;",
-        "explanation": "Executes or declares `background: #ebf0fe;` as part of `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``."
+        "explanation": "Declares or executes line 5 cleanly for CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``."
+        "explanation": "Declares or executes line 6 cleanly for CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()`."
       }
     ],
     "whenAndWhere": [
@@ -1871,7 +1871,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `CSS Math Functions: `calc()`, `min()`, `max()` & `clamp()``?",
       "options": [
-        "`calc()` evaluates mixed-unit arithmetic; `min()`/`max()` select extreme bounds; `clamp(min, ideal, max)` constrain",
+        "`calc()` evaluates mixed-unit arithmetic; `min()`/`max()` select extreme bounds; `clamp(min, ideal, max)` constrains fluid sizes between safe floor and ceiling limits.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1919,23 +1919,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".card {",
-        "explanation": "Executes or declares `.card {` as part of `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`."
+        "explanation": "Declares or executes line 1 cleanly for Shorthand Reset Traps & Cascade `@import`/`@supports` Rules."
       },
       {
         "line": "background: linear-gradient(135deg, #ebf0fe, #f8fafc) #ffffff;",
-        "explanation": "Executes or declares `background: linear-gradient(135deg, #ebf0fe, #f8fafc` as part of `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`."
+        "explanation": "Declares or executes line 2 cleanly for Shorthand Reset Traps & Cascade `@import`/`@supports` Rules."
       },
       {
         "line": "padding: 12px 16px;",
-        "explanation": "Executes or declares `padding: 12px 16px;` as part of `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`."
+        "explanation": "Declares or executes line 3 cleanly for Shorthand Reset Traps & Cascade `@import`/`@supports` Rules."
       },
       {
         "line": "border: 1px solid #cbd5e1;",
-        "explanation": "Executes or declares `border: 1px solid #cbd5e1;` as part of `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`."
+        "explanation": "Declares or executes line 4 cleanly for Shorthand Reset Traps & Cascade `@import`/`@supports` Rules."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`."
+        "explanation": "Declares or executes line 5 cleanly for Shorthand Reset Traps & Cascade `@import`/`@supports` Rules."
       }
     ],
     "whenAndWhere": [
@@ -2112,7 +2112,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Shorthand Reset Traps & Cascade `@import`/`@supports` Rules`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Shorthands (`margin`, `padding`, `font`, `background`, `border`) reset unspecified sub-keys; at-rules (`@media`, `@",
+        "Shorthands (`margin`, `padding`, `font`, `background`, `border`) reset unspecified sub-keys; at-rules (`@media`, `@supports`, `@layer`, `@keyframes`) apply conditional or structural directives.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2159,11 +2159,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".parent { font-size: 16px; }",
-        "explanation": "Executes or declares `.parent { font-size: 16px; }` as part of `Source Order & Computed Style Resolution Stages`."
+        "explanation": "Declares or executes line 1 cleanly for Source Order & Computed Style Resolution Stages."
       },
       {
         "line": ".child { font-size: 1.25rem; border-left: 4px solid #2451e6; padding-left: 10px; }",
-        "explanation": "Executes or declares `.child { font-size: 1.25rem; border-left: 4px solid ` as part of `Source Order & Computed Style Resolution Stages`."
+        "explanation": "Declares or executes line 2 cleanly for Source Order & Computed Style Resolution Stages."
       }
     ],
     "whenAndWhere": [
@@ -2340,7 +2340,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Browsers resolve values through Declared -> Cascaded -> Specified -> Computed -> Used -> Actual pixel stages, inspe",
+        "Browsers resolve values through Declared -> Cascaded -> Specified -> Computed -> Used -> Actual pixel stages, inspectable live inside the DevTools Computed panel.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2386,7 +2386,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".status-ok { color: #15803d; font-weight: 600; }",
-        "explanation": "Executes or declares `.status-ok { color: #15803d; font-weight: 600; }` as part of `Cascade Debugging Playbook & Valid CSS Comments`."
+        "explanation": "Declares or executes line 1 cleanly for Cascade Debugging Playbook & Valid CSS Comments."
       }
     ],
     "whenAndWhere": [
@@ -2564,7 +2564,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Effective CSS debugging inspects Elements -> Styles (strikethroughs) and Computed panels, validates braces/semicolo"
+        "Effective CSS debugging inspects Elements -> Styles (strikethroughs) and Computed panels, validates braces/semicolons, and checks DevTools Network `text/css` status 200."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Effective CSS debugging inspects Elements -> Styles (strikethroughs) and Computed panels, validates braces/semicolons, and checks DevTools Network `text/css` status 200. (A single missing closing `}` silently swallows every rule below it.)"
@@ -2609,11 +2609,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ":where(#wrap) .msg { color: #b91c1c; } /* (0,1,0) */",
-        "explanation": "Executes or declares `:where(#wrap) .msg { color: #b91c1c; } /* (0,1,0) */` as part of `CSS Specificity Simulator Capstone`."
+        "explanation": "Declares or executes line 1 cleanly for CSS Specificity Simulator Capstone."
       },
       {
         "line": ".wrap .msg.priority { color: #15803d; } /* (0,2,0) <- wins! */",
-        "explanation": "Executes or declares `.wrap .msg.priority { color: #15803d; } /* (0,2,0) <` as part of `CSS Specificity Simulator Capstone`."
+        "explanation": "Declares or executes line 2 cleanly for CSS Specificity Simulator Capstone."
       }
     ],
     "whenAndWhere": [
@@ -2788,7 +2788,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `CSS Specificity Simulator Capstone`?",
       "options": [
-        "Predicting cascade winners across `:where()`, classes, attributes, and IDs prevents brittle `!important` escalation",
+        "Predicting cascade winners across `:where()`, classes, attributes, and IDs prevents brittle `!important` escalation in multi-developer stylesheets.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

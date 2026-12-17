@@ -39,11 +39,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const btn = document.getElementById('act');",
-        "explanation": "Executes or declares `const btn = document.getElementById('act');` as part of ``addEventListener`, Listener Options & Cleanup`."
+        "explanation": "Declares or executes line 1 cleanly for `addEventListener`, Listener Options & Cleanup."
       },
       {
         "line": "btn.addEventListener('click', () => { document.getElementById('res').textContent = 'Clicked via addEventListener!'; }, { once: true });",
-        "explanation": "Executes or declares `btn.addEventListener('click', () => { document.getEl` as part of ``addEventListener`, Listener Options & Cleanup`."
+        "explanation": "Declares or executes line 2 cleanly for `addEventListener`, Listener Options & Cleanup."
       }
     ],
     "whenAndWhere": [
@@ -219,7 +219,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``addEventListener`, Listener Options & Cleanup`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`target.addEventListener(type, listener, options)` registers handlers cleanly; passing an `AbortController` `signal",
+        "`target.addEventListener(type, listener, options)` registers handlers cleanly; passing an `AbortController` `signal` or matching `{ capture }` flag removes listeners without memory leaks.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -267,11 +267,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const inp = document.getElementById('q');",
-        "explanation": "Executes or declares `const inp = document.getElementById('q');` as part of `Mouse, Keyboard, `input`, `change` & `submit` Events`."
+        "explanation": "Declares or executes line 1 cleanly for Mouse, Keyboard, `input`, `change` & `submit` Events."
       },
       {
         "line": "inp.addEventListener('input', (e) => { document.getElementById('cnt').textContent = e.currentTarget.value.length + ' chars'; });",
-        "explanation": "Executes or declares `inp.addEventListener('input', (e) => { document.getE` as part of `Mouse, Keyboard, `input`, `change` & `submit` Events`."
+        "explanation": "Declares or executes line 2 cleanly for Mouse, Keyboard, `input`, `change` & `submit` Events."
       }
     ],
     "whenAndWhere": [
@@ -448,7 +448,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`input` updates live counters/previews continuously; `change` fires when focus leaves or selects change; `submit` b",
+        "`input` updates live counters/previews continuously; `change` fires when focus leaves or selects change; `submit` belongs to the `<form>` element; `keydown` reads `e.key` (`Escape`, `Enter`).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -495,15 +495,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "document.getElementById('outer').addEventListener('click', (e) => {",
-        "explanation": "Executes or declares `document.getElementById('outer').addEventListener('c` as part of `Event Bubbling, Capturing & `target` vs `currentTarget``."
+        "explanation": "Declares or executes line 1 cleanly for Event Bubbling, Capturing & `target` vs `currentTarget`."
       },
       {
         "line": "document.getElementById('out').textContent = `target=${e.target.tagName}, current=${e.currentTarget.id}`;",
-        "explanation": "Executes or declares `document.getElementById('out').textContent = `target` as part of `Event Bubbling, Capturing & `target` vs `currentTarget``."
+        "explanation": "Declares or executes line 2 cleanly for Event Bubbling, Capturing & `target` vs `currentTarget`."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `Event Bubbling, Capturing & `target` vs `currentTarget``."
+        "explanation": "Declares or executes line 3 cleanly for Event Bubbling, Capturing & `target` vs `currentTarget`."
       }
     ],
     "whenAndWhere": [
@@ -682,7 +682,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`event.target` is the deepest origin clicked element, while `event.currentTarget` is the element whose listener is "
+        "`event.target` is the deepest origin clicked element, while `event.currentTarget` is the element whose listener is currently running; most events bubble upward (`focus`/`blur` don't—use `focusin`/`focusout`)."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `event.target` is the deepest origin clicked element, while `event.currentTarget` is the element whose listener is currently running; most events bubble upward (`focus`/`blur` don't—use `focusin`/`focusout`). (Clicking an `<i>` icon inside a `<button>` makes `e.target` the `<i>` while `e.currentTarget` stays `<button>`!)"
@@ -729,27 +729,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const list = document.getElementById('tasks');",
-        "explanation": "Executes or declares `const list = document.getElementById('tasks');` as part of `Event Delegation with `closest()``."
+        "explanation": "Declares or executes line 1 cleanly for Event Delegation with `closest()`."
       },
       {
         "line": "list.addEventListener('click', (e) => {",
-        "explanation": "Executes or declares `list.addEventListener('click', (e) => {` as part of `Event Delegation with `closest()``."
+        "explanation": "Declares or executes line 2 cleanly for Event Delegation with `closest()`."
       },
       {
         "line": "const btn = e.target.closest('button');",
-        "explanation": "Executes or declares `const btn = e.target.closest('button');` as part of `Event Delegation with `closest()``."
+        "explanation": "Declares or executes line 3 cleanly for Event Delegation with `closest()`."
       },
       {
         "line": "if (!btn || !list.contains(btn)) return;",
-        "explanation": "Executes or declares `if (!btn || !list.contains(btn)) return;` as part of `Event Delegation with `closest()``."
+        "explanation": "Declares or executes line 4 cleanly for Event Delegation with `closest()`."
       },
       {
         "line": "btn.closest('li').style.textDecoration = 'line-through';",
-        "explanation": "Executes or declares `btn.closest('li').style.textDecoration = 'line-throu` as part of `Event Delegation with `closest()``."
+        "explanation": "Declares or executes line 5 cleanly for Event Delegation with `closest()`."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `Event Delegation with `closest()``."
+        "explanation": "Declares or executes line 6 cleanly for Event Delegation with `closest()`."
       }
     ],
     "whenAndWhere": [
@@ -925,7 +925,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Event Delegation with `closest()``?",
       "options": [
-        "Event delegation registers a single bubbling listener on a stable container (`#tasks`), locating clicked controls v",
+        "Event delegation registers a single bubbling listener on a stable container (`#tasks`), locating clicked controls via `e.target.closest('button')` and confirming `container.contains(btn)`.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -975,19 +975,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "document.getElementById('f').addEventListener('submit', (e) => {",
-        "explanation": "Executes or declares `document.getElementById('f').addEventListener('submi` as part of ``preventDefault()`, `stopPropagation()` & Custom Events`."
+        "explanation": "Declares or executes line 1 cleanly for `preventDefault()`, `stopPropagation()` & Custom Events."
       },
       {
         "line": "e.preventDefault();",
-        "explanation": "Executes or declares `e.preventDefault();` as part of ``preventDefault()`, `stopPropagation()` & Custom Events`."
+        "explanation": "Declares or executes line 2 cleanly for `preventDefault()`, `stopPropagation()` & Custom Events."
       },
       {
         "line": "document.getElementById('msg').textContent = 'Handled SPA submission cleanly!';",
-        "explanation": "Executes or declares `document.getElementById('msg').textContent = 'Handle` as part of ``preventDefault()`, `stopPropagation()` & Custom Events`."
+        "explanation": "Declares or executes line 3 cleanly for `preventDefault()`, `stopPropagation()` & Custom Events."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of ``preventDefault()`, `stopPropagation()` & Custom Events`."
+        "explanation": "Declares or executes line 4 cleanly for `preventDefault()`, `stopPropagation()` & Custom Events."
       }
     ],
     "whenAndWhere": [
@@ -1164,7 +1164,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes ``preventDefault()`, `stopPropagation()` & Custom Events`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`e.preventDefault()` cancels cancelable browser actions (like form page navigation); `e.stopPropagation()` halts pa",
+        "`e.preventDefault()` cancels cancelable browser actions (like form page navigation); `e.stopPropagation()` halts parent bubbling; `new CustomEvent('topic:saved', { detail })` broadcasts clean decoupled events.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1212,27 +1212,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "const f = document.getElementById('sf');",
-        "explanation": "Executes or declares `const f = document.getElementById('sf');` as part of `Dynamic Form Validation & Accessible Error UX`."
+        "explanation": "Declares or executes line 1 cleanly for Dynamic Form Validation & Accessible Error UX."
       },
       {
         "line": "f.addEventListener('submit', (e) => {",
-        "explanation": "Executes or declares `f.addEventListener('submit', (e) => {` as part of `Dynamic Form Validation & Accessible Error UX`."
+        "explanation": "Declares or executes line 2 cleanly for Dynamic Form Validation & Accessible Error UX."
       },
       {
         "line": "e.preventDefault();",
-        "explanation": "Executes or declares `e.preventDefault();` as part of `Dynamic Form Validation & Accessible Error UX`."
+        "explanation": "Declares or executes line 3 cleanly for Dynamic Form Validation & Accessible Error UX."
       },
       {
         "line": "const score = Number(new FormData(f).get('score'));",
-        "explanation": "Executes or declares `const score = Number(new FormData(f).get('score'));` as part of `Dynamic Form Validation & Accessible Error UX`."
+        "explanation": "Declares or executes line 4 cleanly for Dynamic Form Validation & Accessible Error UX."
       },
       {
         "line": "document.getElementById('st').textContent = score >= 50 ? `Saved ${score}` : 'Need >= 50';",
-        "explanation": "Executes or declares `document.getElementById('st').textContent = score >=` as part of `Dynamic Form Validation & Accessible Error UX`."
+        "explanation": "Declares or executes line 5 cleanly for Dynamic Form Validation & Accessible Error UX."
       },
       {
         "line": "});",
-        "explanation": "Executes or declares `});` as part of `Dynamic Form Validation & Accessible Error UX`."
+        "explanation": "Declares or executes line 6 cleanly for Dynamic Form Validation & Accessible Error UX."
       }
     ],
     "whenAndWhere": [
@@ -1410,7 +1410,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Use `setCustomValidity(msg)` to integrate custom checks (matching passwords, trimmed names) into native `:user-inva",
+        "Use `setCustomValidity(msg)` to integrate custom checks (matching passwords, trimmed names) into native `:user-invalid` styling and `reportValidity()`, clearing with `setCustomValidity('')`.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1457,11 +1457,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<button type=\"button\" id=\"vis\" aria-pressed=\"false\">Show Secret Tip</button>",
-        "explanation": "Executes or declares `<button type=\"button\" id=\"vis\" aria-pressed=\"false\">` as part of `Accessible Interaction: Native Buttons vs Div Clicks`."
+        "explanation": "Declares or executes line 1 cleanly for Accessible Interaction: Native Buttons vs Div Clicks."
       },
       {
         "line": "<p id=\"tip\" hidden>Native buttons support Space & Enter automatically!</p>",
-        "explanation": "Executes or declares `<p id=\"tip\" hidden>Native buttons support Space & En` as part of `Accessible Interaction: Native Buttons vs Div Clicks`."
+        "explanation": "Declares or executes line 2 cleanly for Accessible Interaction: Native Buttons vs Div Clicks."
       }
     ],
     "whenAndWhere": [
@@ -1639,7 +1639,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Native `<button type=\"button\">` and `<a href>` supply built-in focus, Space/Enter activation, and screen-reader rol"
+        "Native `<button type=\"button\">` and `<a href>` supply built-in focus, Space/Enter activation, and screen-reader roles automatically."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Native `<button type=\"button\">` and `<a href>` supply built-in focus, Space/Enter activation, and screen-reader roles automatically. (If you ever must build a custom widget, support Arrow keys, Esc, `tabindex`, and ARIA states.)"
@@ -1685,23 +1685,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "function debounce(fn, ms) {",
-        "explanation": "Executes or declares `function debounce(fn, ms) {` as part of `Debouncing & Throttling High-Frequency Events`."
+        "explanation": "Declares or executes line 1 cleanly for Debouncing & Throttling High-Frequency Events."
       },
       {
         "line": "let id;",
-        "explanation": "Executes or declares `let id;` as part of `Debouncing & Throttling High-Frequency Events`."
+        "explanation": "Declares or executes line 2 cleanly for Debouncing & Throttling High-Frequency Events."
       },
       {
         "line": "return (...args) => { clearTimeout(id); id = setTimeout(() => fn(...args), ms); };",
-        "explanation": "Executes or declares `return (...args) => { clearTimeout(id); id = setTime` as part of `Debouncing & Throttling High-Frequency Events`."
+        "explanation": "Declares or executes line 3 cleanly for Debouncing & Throttling High-Frequency Events."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Debouncing & Throttling High-Frequency Events`."
+        "explanation": "Declares or executes line 4 cleanly for Debouncing & Throttling High-Frequency Events."
       },
       {
         "line": "console.log('Debounce utility ready');",
-        "explanation": "Executes or declares `console.log('Debounce utility ready');` as part of `Debouncing & Throttling High-Frequency Events`."
+        "explanation": "Declares or executes line 5 cleanly for Debouncing & Throttling High-Frequency Events."
       }
     ],
     "whenAndWhere": [
@@ -1877,7 +1877,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Debouncing & Throttling High-Frequency Events`?",
       "options": [
-        "Debouncing resets a timer on every call until quiet for `delay` ms (ideal for search inputs & cloud autosave); thro",
+        "Debouncing resets a timer on every call until quiet for `delay` ms (ideal for search inputs & cloud autosave); throttling invokes at most once per `interval` ms (scroll/resize handlers).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1926,11 +1926,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "<label>Pass <input id=\"pw\" type=\"password\" value=\"secret123\"></label>",
-        "explanation": "Executes or declares `<label>Pass <input id=\"pw\" type=\"password\" value=\"se` as part of `Interactive Mini App: Password Toggle & Calculator`."
+        "explanation": "Declares or executes line 1 cleanly for Interactive Mini App: Password Toggle & Calculator."
       },
       {
         "line": "<button type=\"button\" id=\"eye\" aria-pressed=\"false\">Show</button>",
-        "explanation": "Executes or declares `<button type=\"button\" id=\"eye\" aria-pressed=\"false\">` as part of `Interactive Mini App: Password Toggle & Calculator`."
+        "explanation": "Declares or executes line 2 cleanly for Interactive Mini App: Password Toggle & Calculator."
       }
     ],
     "whenAndWhere": [

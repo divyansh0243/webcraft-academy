@@ -100,7 +100,7 @@ export function RoadmapPage() {
                 <div className="wc-progress-bar__fill" style={{ width: `${Math.round((doneCount / Math.max(1, mod.lessons.length)) * 100)}%` }} />
               </div>
 
-              <div className="kv-grid">
+              <div className="kv-grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 260px), 1fr))" }}>
                 {mod.lessons.map((les) => {
                   const isDone = progress[les.id]?.status === "completed";
                   return (
@@ -112,14 +112,14 @@ export function RoadmapPage() {
                         textDecoration: "none",
                         color: "inherit",
                         flexDirection: "row",
-                        alignItems: "center",
+                        alignItems: "flex-start",
                         justifyContent: "space-between",
                         gap: "0.5rem",
                       }}
                     >
-                      <span style={{ display: "flex", alignItems: "center", gap: "0.45rem", color: "var(--text-primary)", fontWeight: 500 }}>
-                        {isDone ? <CheckCircle2 size={15} style={{ color: "var(--status-success)", flexShrink: 0 }} /> : <Circle size={15} style={{ color: "var(--text-muted)", flexShrink: 0 }} />}
-                        {les.order}. {les.title}
+                      <span style={{ display: "flex", alignItems: "flex-start", gap: "0.45rem", color: "var(--text-primary)", fontWeight: 500, minWidth: 0 }}>
+                        {isDone ? <CheckCircle2 size={15} style={{ color: "var(--status-success)", flexShrink: 0, marginTop: 2 }} /> : <Circle size={15} style={{ color: "var(--text-muted)", flexShrink: 0, marginTop: 2 }} />}
+                        <span>{les.order}. <RichText text={les.title} /></span>
                       </span>
                       <span style={{ color: "var(--text-muted)", fontSize: "0.7rem", whiteSpace: "nowrap" }}>{les.estimatedMinutes}m</span>
                     </Link>

@@ -39,19 +39,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".stack { display: grid; gap: 10px; }",
-        "explanation": "Executes or declares `.stack { display: grid; gap: 10px; }` as part of `Mobile-First Design & The `<meta name=\"viewport\">` Tag`."
+        "explanation": "Declares or executes line 1 cleanly for Mobile-First Design & The `<meta name=\"viewport\">` Tag."
       },
       {
         "line": "@media (width >= 420px) {",
-        "explanation": "Executes or declares `@media (width >= 420px) {` as part of `Mobile-First Design & The `<meta name=\"viewport\">` Tag`."
+        "explanation": "Declares or executes line 2 cleanly for Mobile-First Design & The `<meta name=\"viewport\">` Tag."
       },
       {
         "line": ".stack { grid-template-columns: 1fr 1fr; }",
-        "explanation": "Executes or declares `.stack { grid-template-columns: 1fr 1fr; }` as part of `Mobile-First Design & The `<meta name=\"viewport\">` Tag`."
+        "explanation": "Declares or executes line 3 cleanly for Mobile-First Design & The `<meta name=\"viewport\">` Tag."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Mobile-First Design & The `<meta name=\"viewport\">` Tag`."
+        "explanation": "Declares or executes line 4 cleanly for Mobile-First Design & The `<meta name=\"viewport\">` Tag."
       }
     ],
     "whenAndWhere": [
@@ -228,7 +228,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Mobile-First Design & The `<meta name=\"viewport\">` Tag`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Mobile-first writes single-column base CSS cleanly for narrow phones and layers wider multi-column rules via `min-w",
+        "Mobile-first writes single-column base CSS cleanly for narrow phones and layers wider multi-column rules via `min-width` (`width >= 768px`) upward.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -277,11 +277,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".adaptive-bar { padding: 10px; background: #f1f5f9; }",
-        "explanation": "Executes or declares `.adaptive-bar { padding: 10px; background: #f1f5f9; ` as part of `Breakpoints, Content-Driven Media Queries & Range Syntax`."
+        "explanation": "Declares or executes line 1 cleanly for Breakpoints, Content-Driven Media Queries & Range Syntax."
       },
       {
         "line": "@media (width >= 360px) { .adaptive-bar { border-left: 4px solid #2451e6; } }",
-        "explanation": "Executes or declares `@media (width >= 360px) { .adaptive-bar { border-lef` as part of `Breakpoints, Content-Driven Media Queries & Range Syntax`."
+        "explanation": "Declares or executes line 2 cleanly for Breakpoints, Content-Driven Media Queries & Range Syntax."
       }
     ],
     "whenAndWhere": [
@@ -458,7 +458,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Media Queries Level 4 permits intuitive comparisons (`@media (width >= 768px)`, `@media (600px <= width <= 900px)`)",
+        "Media Queries Level 4 permits intuitive comparisons (`@media (width >= 768px)`, `@media (600px <= width <= 900px)`) using `em` or `px` thresholds determined by content wrapping.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -506,23 +506,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".card-host { container-type: inline-size; border: 1px dashed #2451e6; padding: 8px; }",
-        "explanation": "Executes or declares `.card-host { container-type: inline-size; border: 1p` as part of `Container Queries (`container-type: inline-size` & `@container`)`."
+        "explanation": "Declares or executes line 1 cleanly for Container Queries (`container-type: inline-size` & `@container`)."
       },
       {
         "line": ".c-inner { display: grid; gap: 8px; }",
-        "explanation": "Executes or declares `.c-inner { display: grid; gap: 8px; }` as part of `Container Queries (`container-type: inline-size` & `@container`)`."
+        "explanation": "Declares or executes line 2 cleanly for Container Queries (`container-type: inline-size` & `@container`)."
       },
       {
         "line": "@container (width >= 320px) {",
-        "explanation": "Executes or declares `@container (width >= 320px) {` as part of `Container Queries (`container-type: inline-size` & `@container`)`."
+        "explanation": "Declares or executes line 3 cleanly for Container Queries (`container-type: inline-size` & `@container`)."
       },
       {
         "line": ".c-inner { grid-template-columns: 100px 1fr; align-items: center; }",
-        "explanation": "Executes or declares `.c-inner { grid-template-columns: 100px 1fr; align-i` as part of `Container Queries (`container-type: inline-size` & `@container`)`."
+        "explanation": "Declares or executes line 4 cleanly for Container Queries (`container-type: inline-size` & `@container`)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Container Queries (`container-type: inline-size` & `@container`)`."
+        "explanation": "Declares or executes line 5 cleanly for Container Queries (`container-type: inline-size` & `@container`)."
       }
     ],
     "whenAndWhere": [
@@ -701,7 +701,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Declaring `container-type: inline-size` on a wrapper lets `@container (width >= 300px)` morph a card from stacked m"
+        "Declaring `container-type: inline-size` on a wrapper lets `@container (width >= 300px)` morph a card from stacked mobile to side-by-side anywhere it's placed—even inside narrow sidebars."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Declaring `container-type: inline-size` on a wrapper lets `@container (width >= 300px)` morph a card from stacked mobile to side-by-side anywhere it's placed—even inside narrow sidebars. (True reusable component portability without knowing page layout beforehand.)"
@@ -748,7 +748,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".page-wrap { width: min(100% - 1rem, 680px); margin-inline: auto; padding: clamp(0.75rem, 3vw, 2rem); background: #ebf0fe; }",
-        "explanation": "Executes or declares `.page-wrap { width: min(100% - 1rem, 680px); margin-` as part of `Intrinsic Layouts, Fluid Type (`clamp()`) & Spacing`."
+        "explanation": "Declares or executes line 1 cleanly for Intrinsic Layouts, Fluid Type (`clamp()`) & Spacing."
       }
     ],
     "whenAndWhere": [
@@ -922,7 +922,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Intrinsic Layouts, Fluid Type (`clamp()`) & Spacing`?",
       "options": [
-        "Intrinsic design replaces rigid breakpoints with elastic primitives (`width: min(100% - 2rem, 70rem)`, `clamp(1.25r",
+        "Intrinsic design replaces rigid breakpoints with elastic primitives (`width: min(100% - 2rem, 70rem)`, `clamp(1.25rem, 3vw, 2.5rem)`, flexible sidebar `flex: 999 1 20rem`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -971,19 +971,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@media (prefers-reduced-motion: reduce) {",
-        "explanation": "Executes or declares `@media (prefers-reduced-motion: reduce) {` as part of `Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)`."
+        "explanation": "Declares or executes line 1 cleanly for Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)."
       },
       {
         "line": "* { animation: none !important; transition: none !important; }",
-        "explanation": "Executes or declares `* { animation: none !important; transition: none !im` as part of `Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)`."
+        "explanation": "Declares or executes line 2 cleanly for Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)`."
+        "explanation": "Declares or executes line 3 cleanly for Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)."
       },
       {
         "line": "@media (pointer: coarse) { button { min-height: 44px; min-width: 44px; } }",
-        "explanation": "Executes or declares `@media (pointer: coarse) { button { min-height: 44px` as part of `Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)`."
+        "explanation": "Declares or executes line 4 cleanly for Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)."
       }
     ],
     "whenAndWhere": [
@@ -1160,7 +1160,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Adaptive User Preferences (`prefers-color-scheme`, `reduced-motion`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Preference queries detect dark mode (`prefers-color-scheme`), vestibular sensitivity (`prefers-reduced-motion: redu",
+        "Preference queries detect dark mode (`prefers-color-scheme`), vestibular sensitivity (`prefers-reduced-motion: reduce`), touch vs mouse (`pointer: coarse`, `hover: hover`), and Windows high contrast (`forced-colors`).",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1208,11 +1208,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".mobile-nav { display: flex; flex-wrap: wrap; gap: 8px; }",
-        "explanation": "Executes or declares `.mobile-nav { display: flex; flex-wrap: wrap; gap: 8` as part of `Responsive Navigation & Touch Target Sizing`."
+        "explanation": "Declares or executes line 1 cleanly for Responsive Navigation & Touch Target Sizing."
       },
       {
         "line": ".mobile-nav a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; background: #ebf0fe; border-radius: 6px; }",
-        "explanation": "Executes or declares `.mobile-nav a { min-height: 44px; display: inline-fl` as part of `Responsive Navigation & Touch Target Sizing`."
+        "explanation": "Declares or executes line 2 cleanly for Responsive Navigation & Touch Target Sizing."
       }
     ],
     "whenAndWhere": [
@@ -1389,7 +1389,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Enforce >= `24×24px` (ideally `44–48px`) tap areas via padding, collapsible nav menus with `aria-expanded`, and saf",
+        "Enforce >= `24×24px` (ideally `44–48px`) tap areas via padding, collapsible nav menus with `aria-expanded`, and safe-area padding (`env(safe-area-inset-*)`).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1436,15 +1436,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ":root { --surface: #faf9f6; --ink: #141413; }",
-        "explanation": "Executes or declares `:root { --surface: #faf9f6; --ink: #141413; }` as part of `Dark Mode Implementation (`color-scheme`, `[data-theme]`)`."
+        "explanation": "Declares or executes line 1 cleanly for Dark Mode Implementation (`color-scheme`, `[data-theme]`)."
       },
       {
         "line": ".preview-dark { --surface: #0e0f12; --ink: #f3f4f6; }",
-        "explanation": "Executes or declares `.preview-dark { --surface: #0e0f12; --ink: #f3f4f6; ` as part of `Dark Mode Implementation (`color-scheme`, `[data-theme]`)`."
+        "explanation": "Declares or executes line 2 cleanly for Dark Mode Implementation (`color-scheme`, `[data-theme]`)."
       },
       {
         "line": ".box { background: var(--surface); color: var(--ink); padding: 12px; border: 1px solid #475569; }",
-        "explanation": "Executes or declares `.box { background: var(--surface); color: var(--ink)` as part of `Dark Mode Implementation (`color-scheme`, `[data-theme]`)`."
+        "explanation": "Declares or executes line 3 cleanly for Dark Mode Implementation (`color-scheme`, `[data-theme]`)."
       }
     ],
     "whenAndWhere": [
@@ -1623,7 +1623,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Define surface/ink tokens on `:root` for light mode, override under `@media (prefers-color-scheme: dark)` (unless u"
+        "Define surface/ink tokens on `:root` for light mode, override under `@media (prefers-color-scheme: dark)` (unless user picks `[data-theme=\"light\"]`), and toggle `[data-theme=\"dark\"]` manually."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Define surface/ink tokens on `:root` for light mode, override under `@media (prefers-color-scheme: dark)` (unless user picks `[data-theme=\"light\"]`), and toggle `[data-theme=\"dark\"]` manually. (Persisting manual override cleanly in `localStorage` prevents theme flicker on reload.)"
@@ -1669,23 +1669,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "@media print {",
-        "explanation": "Executes or declares `@media print {` as part of `Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)`."
+        "explanation": "Declares or executes line 1 cleanly for Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)."
       },
       {
         "line": "nav, .no-print { display: none; }",
-        "explanation": "Executes or declares `nav, .no-print { display: none; }` as part of `Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)`."
+        "explanation": "Declares or executes line 2 cleanly for Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)."
       },
       {
         "line": "pre, figure { break-inside: avoid; }",
-        "explanation": "Executes or declares `pre, figure { break-inside: avoid; }` as part of `Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)`."
+        "explanation": "Declares or executes line 3 cleanly for Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)."
       },
       {
         "line": "body { background: #fff; color: #000; }",
-        "explanation": "Executes or declares `body { background: #fff; color: #000; }` as part of `Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)`."
+        "explanation": "Declares or executes line 4 cleanly for Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)`."
+        "explanation": "Declares or executes line 5 cleanly for Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)."
       }
     ],
     "whenAndWhere": [
@@ -1861,7 +1861,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Print Stylesheets (`@media print` & Fragmentation · Ch 36.2)`?",
       "options": [
-        "`@media print` strips navigation/controls (`display: none`), resets high-contrast black-on-white, sets `@page` marg",
+        "`@media print` strips navigation/controls (`display: none`), resets high-contrast black-on-white, sets `@page` margins, and uses `break-inside: avoid` on figures and code blocks.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1910,11 +1910,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".strip { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; }",
-        "explanation": "Executes or declares `.strip { display: flex; gap: 10px; overflow-x: auto;` as part of `Scroll Snap, Overscroll Behavior & Responsive Media`."
+        "explanation": "Declares or executes line 1 cleanly for Scroll Snap, Overscroll Behavior & Responsive Media."
       },
       {
         "line": ".strip > div { flex: 0 0 75%; scroll-snap-align: start; background: #ebf0fe; padding: 16px; border-radius: 8px; }",
-        "explanation": "Executes or declares `.strip > div { flex: 0 0 75%; scroll-snap-align: sta` as part of `Scroll Snap, Overscroll Behavior & Responsive Media`."
+        "explanation": "Declares or executes line 2 cleanly for Scroll Snap, Overscroll Behavior & Responsive Media."
       }
     ],
     "whenAndWhere": [
@@ -2090,7 +2090,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Scroll Snap, Overscroll Behavior & Responsive Media`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`scroll-snap-type: x proximity` settles touch scrolls cleanly on child edges (`scroll-snap-align: start`); `overscr",
+        "`scroll-snap-type: x proximity` settles touch scrolls cleanly on child edges (`scroll-snap-align: start`); `overscroll-behavior: contain` stops inner modal scrolling from dragging the outer page.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2138,7 +2138,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".safe-form-wrap { max-width: 100%; padding-bottom: env(safe-area-inset-bottom); }",
-        "explanation": "Executes or declares `.safe-form-wrap { max-width: 100%; padding-bottom: e` as part of `Responsive Verification & 400% Reflow Testing`."
+        "explanation": "Declares or executes line 1 cleanly for Responsive Verification & 400% Reflow Testing."
       }
     ],
     "whenAndWhere": [
@@ -2314,7 +2314,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Responsive testing validates zero horizontal scrollbar across viewports, readable contrast, open keyboard clearance",
+        "Responsive testing validates zero horizontal scrollbar across viewports, readable contrast, open keyboard clearance on fixed forms, and non-hover accessibility.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,

@@ -39,19 +39,19 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".swatch-row { display: flex; gap: 8px; }",
-        "explanation": "Executes or declares `.swatch-row { display: flex; gap: 8px; }` as part of `Color Formats: HEX, RGB, HSL, OKLCH & Alpha`."
+        "explanation": "Declares or executes line 1 cleanly for Color Formats: HEX, RGB, HSL, OKLCH & Alpha."
       },
       {
         "line": ".s1 { background: #2451e6; color: #fff; padding: 10px; }",
-        "explanation": "Executes or declares `.s1 { background: #2451e6; color: #fff; padding: 10p` as part of `Color Formats: HEX, RGB, HSL, OKLCH & Alpha`."
+        "explanation": "Declares or executes line 2 cleanly for Color Formats: HEX, RGB, HSL, OKLCH & Alpha."
       },
       {
         "line": ".s2 { background: hsl(174 75% 28%); color: #fff; padding: 10px; }",
-        "explanation": "Executes or declares `.s2 { background: hsl(174 75% 28%); color: #fff; pad` as part of `Color Formats: HEX, RGB, HSL, OKLCH & Alpha`."
+        "explanation": "Declares or executes line 3 cleanly for Color Formats: HEX, RGB, HSL, OKLCH & Alpha."
       },
       {
         "line": ".s3 { background: oklch(55% 0.19 260); color: #fff; padding: 10px; }",
-        "explanation": "Executes or declares `.s3 { background: oklch(55% 0.19 260); color: #fff; ` as part of `Color Formats: HEX, RGB, HSL, OKLCH & Alpha`."
+        "explanation": "Declares or executes line 4 cleanly for Color Formats: HEX, RGB, HSL, OKLCH & Alpha."
       }
     ],
     "whenAndWhere": [
@@ -228,7 +228,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Color Formats: HEX, RGB, HSL, OKLCH & Alpha`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "CSS colors express values as `#rrggbb`, `rgb(r g b / a)`, human-tunable `hsl(h s% l%)`, and perceptually uniform `o",
+        "CSS colors express values as `#rrggbb`, `rgb(r g b / a)`, human-tunable `hsl(h s% l%)`, and perceptually uniform `oklch(L C H)` with optional slash alpha transparency.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -277,27 +277,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".tint-card {",
-        "explanation": "Executes or declares `.tint-card {` as part of `Color Mixing (`color-mix()`) & `opacity` vs Alpha`."
+        "explanation": "Declares or executes line 1 cleanly for Color Mixing (`color-mix()`) & `opacity` vs Alpha."
       },
       {
         "line": "background: color-mix(in srgb, #2451e6 12%, #ffffff);",
-        "explanation": "Executes or declares `background: color-mix(in srgb, #2451e6 12%, #ffffff)` as part of `Color Mixing (`color-mix()`) & `opacity` vs Alpha`."
+        "explanation": "Declares or executes line 2 cleanly for Color Mixing (`color-mix()`) & `opacity` vs Alpha."
       },
       {
         "line": "color: #141413;",
-        "explanation": "Executes or declares `color: #141413;` as part of `Color Mixing (`color-mix()`) & `opacity` vs Alpha`."
+        "explanation": "Declares or executes line 3 cleanly for Color Mixing (`color-mix()`) & `opacity` vs Alpha."
       },
       {
         "line": "padding: 12px;",
-        "explanation": "Executes or declares `padding: 12px;` as part of `Color Mixing (`color-mix()`) & `opacity` vs Alpha`."
+        "explanation": "Declares or executes line 4 cleanly for Color Mixing (`color-mix()`) & `opacity` vs Alpha."
       },
       {
         "line": "border-radius: 8px;",
-        "explanation": "Executes or declares `border-radius: 8px;` as part of `Color Mixing (`color-mix()`) & `opacity` vs Alpha`."
+        "explanation": "Declares or executes line 5 cleanly for Color Mixing (`color-mix()`) & `opacity` vs Alpha."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Color Mixing (`color-mix()`) & `opacity` vs Alpha`."
+        "explanation": "Declares or executes line 6 cleanly for Color Mixing (`color-mix()`) & `opacity` vs Alpha."
       }
     ],
     "whenAndWhere": [
@@ -475,7 +475,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`color-mix(in srgb, var(--accent) 20%, white)` blends colors dynamically; color alpha fades only one paint layer wh",
+        "`color-mix(in srgb, var(--accent) 20%, white)` blends colors dynamically; color alpha fades only one paint layer whereas `opacity: 0.4` fades the element plus all children.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -522,27 +522,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".high-contrast {",
-        "explanation": "Executes or declares `.high-contrast {` as part of `WCAG Color Contrast & Accessible Palettes`."
+        "explanation": "Declares or executes line 1 cleanly for WCAG Color Contrast & Accessible Palettes."
       },
       {
         "line": "background: #ffffff;",
-        "explanation": "Executes or declares `background: #ffffff;` as part of `WCAG Color Contrast & Accessible Palettes`."
+        "explanation": "Declares or executes line 2 cleanly for WCAG Color Contrast & Accessible Palettes."
       },
       {
         "line": "color: #141413;",
-        "explanation": "Executes or declares `color: #141413;` as part of `WCAG Color Contrast & Accessible Palettes`."
+        "explanation": "Declares or executes line 3 cleanly for WCAG Color Contrast & Accessible Palettes."
       },
       {
         "line": "border: 2px solid #2451e6;",
-        "explanation": "Executes or declares `border: 2px solid #2451e6;` as part of `WCAG Color Contrast & Accessible Palettes`."
+        "explanation": "Declares or executes line 4 cleanly for WCAG Color Contrast & Accessible Palettes."
       },
       {
         "line": "padding: 10px 14px;",
-        "explanation": "Executes or declares `padding: 10px 14px;` as part of `WCAG Color Contrast & Accessible Palettes`."
+        "explanation": "Declares or executes line 5 cleanly for WCAG Color Contrast & Accessible Palettes."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `WCAG Color Contrast & Accessible Palettes`."
+        "explanation": "Declares or executes line 6 cleanly for WCAG Color Contrast & Accessible Palettes."
       }
     ],
     "whenAndWhere": [
@@ -721,7 +721,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "WCAG 2.2 AA mandates at least **4.5:1 contrast ratio** for normal body text and **3:1** for large text (>=18pt/24px"
+        "WCAG 2.2 AA mandates at least **4.5:1 contrast ratio** for normal body text and **3:1** for large text (>=18pt/24px or 14pt/18.6px bold) and UI focus borders."
       ],
       "correctIndex": 3,
       "explanation": "Correct: WCAG 2.2 AA mandates at least **4.5:1 contrast ratio** for normal body text and **3:1** for large text (>=18pt/24px or 14pt/18.6px bold) and UI focus borders. (Color alone must never signal errors—pair red states with icons or explicit helper copy.)"
@@ -768,11 +768,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "body { font-family: \"Plus Jakarta Sans\", system-ui, -apple-system, sans-serif; }",
-        "explanation": "Executes or declares `body { font-family: \"Plus Jakarta Sans\", system-ui, ` as part of `Font Families, Font Stacks & Weights`."
+        "explanation": "Declares or executes line 1 cleanly for Font Families, Font Stacks & Weights."
       },
       {
         "line": "code { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-weight: 500; }",
-        "explanation": "Executes or declares `code { font-family: \"JetBrains Mono\", ui-monospace, ` as part of `Font Families, Font Stacks & Weights`."
+        "explanation": "Declares or executes line 2 cleanly for Font Families, Font Stacks & Weights."
       }
     ],
     "whenAndWhere": [
@@ -947,7 +947,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Font Families, Font Stacks & Weights`?",
       "options": [
-        "`font-family` resolves left-to-right from declared font faces; `font-weight` (100–900) and `font-style` (`normal`/`",
+        "`font-family` resolves left-to-right from declared font faces; `font-weight` (100–900) and `font-style` (`normal`/`italic`) pick weight and slant.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -996,27 +996,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".editorial {",
-        "explanation": "Executes or declares `.editorial {` as part of `Typography Rhythm: Line Height, Measure, Tracking & Wrap`."
+        "explanation": "Declares or executes line 1 cleanly for Typography Rhythm: Line Height, Measure, Tracking & Wrap."
       },
       {
         "line": "max-width: 60ch;",
-        "explanation": "Executes or declares `max-width: 60ch;` as part of `Typography Rhythm: Line Height, Measure, Tracking & Wrap`."
+        "explanation": "Declares or executes line 2 cleanly for Typography Rhythm: Line Height, Measure, Tracking & Wrap."
       },
       {
         "line": "line-height: 1.65;",
-        "explanation": "Executes or declares `line-height: 1.65;` as part of `Typography Rhythm: Line Height, Measure, Tracking & Wrap`."
+        "explanation": "Declares or executes line 3 cleanly for Typography Rhythm: Line Height, Measure, Tracking & Wrap."
       },
       {
         "line": "letter-spacing: -0.01em;",
-        "explanation": "Executes or declares `letter-spacing: -0.01em;` as part of `Typography Rhythm: Line Height, Measure, Tracking & Wrap`."
+        "explanation": "Declares or executes line 4 cleanly for Typography Rhythm: Line Height, Measure, Tracking & Wrap."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Typography Rhythm: Line Height, Measure, Tracking & Wrap`."
+        "explanation": "Declares or executes line 5 cleanly for Typography Rhythm: Line Height, Measure, Tracking & Wrap."
       },
       {
         "line": ".editorial h2 { text-wrap: balance; line-height: 1.25; }",
-        "explanation": "Executes or declares `.editorial h2 { text-wrap: balance; line-height: 1.2` as part of `Typography Rhythm: Line Height, Measure, Tracking & Wrap`."
+        "explanation": "Declares or executes line 6 cleanly for Typography Rhythm: Line Height, Measure, Tracking & Wrap."
       }
     ],
     "whenAndWhere": [
@@ -1193,7 +1193,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Typography Rhythm: Line Height, Measure, Tracking & Wrap`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Use **unitless `line-height`** (`1.6`) so children inherit the multiplier instead of a frozen pixel gap; add `text-",
+        "Use **unitless `line-height`** (`1.6`) so children inherit the multiplier instead of a frozen pixel gap; add `text-wrap: balance` on headings and `pretty` on paragraphs.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1242,27 +1242,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".truncate {",
-        "explanation": "Executes or declares `.truncate {` as part of `Text Alignment, Decoration, Transform & Overflow Ellipsis`."
+        "explanation": "Declares or executes line 1 cleanly for Text Alignment, Decoration, Transform & Overflow Ellipsis."
       },
       {
         "line": "width: 220px;",
-        "explanation": "Executes or declares `width: 220px;` as part of `Text Alignment, Decoration, Transform & Overflow Ellipsis`."
+        "explanation": "Declares or executes line 2 cleanly for Text Alignment, Decoration, Transform & Overflow Ellipsis."
       },
       {
         "line": "overflow: hidden;",
-        "explanation": "Executes or declares `overflow: hidden;` as part of `Text Alignment, Decoration, Transform & Overflow Ellipsis`."
+        "explanation": "Declares or executes line 3 cleanly for Text Alignment, Decoration, Transform & Overflow Ellipsis."
       },
       {
         "line": "white-space: nowrap;",
-        "explanation": "Executes or declares `white-space: nowrap;` as part of `Text Alignment, Decoration, Transform & Overflow Ellipsis`."
+        "explanation": "Declares or executes line 4 cleanly for Text Alignment, Decoration, Transform & Overflow Ellipsis."
       },
       {
         "line": "text-overflow: ellipsis;",
-        "explanation": "Executes or declares `text-overflow: ellipsis;` as part of `Text Alignment, Decoration, Transform & Overflow Ellipsis`."
+        "explanation": "Declares or executes line 5 cleanly for Text Alignment, Decoration, Transform & Overflow Ellipsis."
       },
       {
         "line": "border: 1px solid #cbd5e1;",
-        "explanation": "Executes or declares `border: 1px solid #cbd5e1;` as part of `Text Alignment, Decoration, Transform & Overflow Ellipsis`."
+        "explanation": "Declares or executes line 6 cleanly for Text Alignment, Decoration, Transform & Overflow Ellipsis."
       }
     ],
     "whenAndWhere": [
@@ -1440,7 +1440,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`text-align` sets horizontal alignment (`start` adapts to RTL); `text-underline-offset` refines link underlines; `t",
+        "`text-align` sets horizontal alignment (`start` adapts to RTL); `text-underline-offset` refines link underlines; `text-overflow: ellipsis` truncates clipped single-line overflow.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1487,7 +1487,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".specimen { font-variation-settings: \"wght\" 550; font-size: 1.25rem; }",
-        "explanation": "Executes or declares `.specimen { font-variation-settings: \"wght\" 550; fon` as part of `Web Fonts, Variable Fonts & `font-display: swap``."
+        "explanation": "Declares or executes line 1 cleanly for Web Fonts, Variable Fonts & `font-display: swap`."
       }
     ],
     "whenAndWhere": [
@@ -1665,7 +1665,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`@font-face` loads WOFF2 font files with `font-display: swap` so fallback text appears immediately; variable fonts "
+        "`@font-face` loads WOFF2 font files with `font-display: swap` so fallback text appears immediately; variable fonts pack continuous weight axes (100..900) inside one HTTP request."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `@font-face` loads WOFF2 font files with `font-display: swap` so fallback text appears immediately; variable fonts pack continuous weight axes (100..900) inside one HTTP request. (Preloading primary WOFF2 weights and subsetting unused character sets shrinks font payload by >70%.)"
@@ -1711,27 +1711,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".banner {",
-        "explanation": "Executes or declares `.banner {` as part of `Backgrounds, Layering & `object-fit``."
+        "explanation": "Declares or executes line 1 cleanly for Backgrounds, Layering & `object-fit`."
       },
       {
         "line": "padding: 24px;",
-        "explanation": "Executes or declares `padding: 24px;` as part of `Backgrounds, Layering & `object-fit``."
+        "explanation": "Declares or executes line 2 cleanly for Backgrounds, Layering & `object-fit`."
       },
       {
         "line": "color: #fff;",
-        "explanation": "Executes or declares `color: #fff;` as part of `Backgrounds, Layering & `object-fit``."
+        "explanation": "Declares or executes line 3 cleanly for Backgrounds, Layering & `object-fit`."
       },
       {
         "line": "border-radius: 10px;",
-        "explanation": "Executes or declares `border-radius: 10px;` as part of `Backgrounds, Layering & `object-fit``."
+        "explanation": "Declares or executes line 4 cleanly for Backgrounds, Layering & `object-fit`."
       },
       {
         "line": "background: linear-gradient(to right, rgb(20 20 19 / 0.85), rgb(36 81 230 / 0.7)), #141413;",
-        "explanation": "Executes or declares `background: linear-gradient(to right, rgb(20 20 19 /` as part of `Backgrounds, Layering & `object-fit``."
+        "explanation": "Declares or executes line 5 cleanly for Backgrounds, Layering & `object-fit`."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Backgrounds, Layering & `object-fit``."
+        "explanation": "Declares or executes line 6 cleanly for Backgrounds, Layering & `object-fit`."
       }
     ],
     "whenAndWhere": [
@@ -1907,7 +1907,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Backgrounds, Layering & `object-fit``?",
       "options": [
-        "`background-size: cover` scales to fill while cropping; `contain` fits completely; for content `<img>` tags, prefer",
+        "`background-size: cover` scales to fill while cropping; `contain` fits completely; for content `<img>` tags, prefer `object-fit: cover` + `object-position` cleanly.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1956,23 +1956,23 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".ring {",
-        "explanation": "Executes or declares `.ring {` as part of `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`."
+        "explanation": "Declares or executes line 1 cleanly for CSS Gradients (`linear`, `radial`, `conic`, Patterns)."
       },
       {
         "line": "width: 72px; height: 72px; border-radius: 50%;",
-        "explanation": "Executes or declares `width: 72px; height: 72px; border-radius: 50%;` as part of `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`."
+        "explanation": "Declares or executes line 2 cleanly for CSS Gradients (`linear`, `radial`, `conic`, Patterns)."
       },
       {
         "line": "background: conic-gradient(#2451e6 0 72%, #e2e8f0 72% 100%);",
-        "explanation": "Executes or declares `background: conic-gradient(#2451e6 0 72%, #e2e8f0 72` as part of `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`."
+        "explanation": "Declares or executes line 3 cleanly for CSS Gradients (`linear`, `radial`, `conic`, Patterns)."
       },
       {
         "line": "display: grid; place-items: center;",
-        "explanation": "Executes or declares `display: grid; place-items: center;` as part of `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`."
+        "explanation": "Declares or executes line 4 cleanly for CSS Gradients (`linear`, `radial`, `conic`, Patterns)."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`."
+        "explanation": "Declares or executes line 5 cleanly for CSS Gradients (`linear`, `radial`, `conic`, Patterns)."
       }
     ],
     "whenAndWhere": [
@@ -2149,7 +2149,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `CSS Gradients (`linear`, `radial`, `conic`, Patterns)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`linear-gradient`, `radial-gradient`, `conic-gradient`, and `repeating-*` act as CSS `<image>` values supporting ha",
+        "`linear-gradient`, `radial-gradient`, `conic-gradient`, and `repeating-*` act as CSS `<image>` values supporting hard stops and `in oklch` interpolation.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2197,27 +2197,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".subtle-card {",
-        "explanation": "Executes or declares `.subtle-card {` as part of `Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders`."
+        "explanation": "Declares or executes line 1 cleanly for Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders."
       },
       {
         "line": "border: 1px solid #e4e2dc;",
-        "explanation": "Executes or declares `border: 1px solid #e4e2dc;` as part of `Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders`."
+        "explanation": "Declares or executes line 2 cleanly for Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders."
       },
       {
         "line": "border-radius: 10px;",
-        "explanation": "Executes or declares `border-radius: 10px;` as part of `Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders`."
+        "explanation": "Declares or executes line 3 cleanly for Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders."
       },
       {
         "line": "padding: 14px;",
-        "explanation": "Executes or declares `padding: 14px;` as part of `Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders`."
+        "explanation": "Declares or executes line 4 cleanly for Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders."
       },
       {
         "line": "box-shadow: 0 4px 16px rgb(20 20 19 / 0.06);",
-        "explanation": "Executes or declares `box-shadow: 0 4px 16px rgb(20 20 19 / 0.06);` as part of `Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders`."
+        "explanation": "Declares or executes line 5 cleanly for Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders`."
+        "explanation": "Declares or executes line 6 cleanly for Shadows (`box-shadow`, `drop-shadow`) & Hairline Borders."
       }
     ],
     "whenAndWhere": [
@@ -2395,7 +2395,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`box-shadow: x y blur spread color` frames rectangular boxes, whereas `filter: drop-shadow(...)` traces alpha conto",
+        "`box-shadow: x y blur spread color` frames rectangular boxes, whereas `filter: drop-shadow(...)` traces alpha contours around irregular PNG/SVG icons.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -2442,27 +2442,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".pill-glass {",
-        "explanation": "Executes or declares `.pill-glass {` as part of `CSS Filters, Backdrop Blur & Blend Modes`."
+        "explanation": "Declares or executes line 1 cleanly for CSS Filters, Backdrop Blur & Blend Modes."
       },
       {
         "line": "background: rgb(255 255 255 / 0.85);",
-        "explanation": "Executes or declares `background: rgb(255 255 255 / 0.85);` as part of `CSS Filters, Backdrop Blur & Blend Modes`."
+        "explanation": "Declares or executes line 2 cleanly for CSS Filters, Backdrop Blur & Blend Modes."
       },
       {
         "line": "backdrop-filter: blur(8px);",
-        "explanation": "Executes or declares `backdrop-filter: blur(8px);` as part of `CSS Filters, Backdrop Blur & Blend Modes`."
+        "explanation": "Declares or executes line 3 cleanly for CSS Filters, Backdrop Blur & Blend Modes."
       },
       {
         "line": "border: 1px solid #cbd5e1;",
-        "explanation": "Executes or declares `border: 1px solid #cbd5e1;` as part of `CSS Filters, Backdrop Blur & Blend Modes`."
+        "explanation": "Declares or executes line 4 cleanly for CSS Filters, Backdrop Blur & Blend Modes."
       },
       {
         "line": "padding: 10px 14px;",
-        "explanation": "Executes or declares `padding: 10px 14px;` as part of `CSS Filters, Backdrop Blur & Blend Modes`."
+        "explanation": "Declares or executes line 5 cleanly for CSS Filters, Backdrop Blur & Blend Modes."
       },
       {
         "line": "border-radius: 8px;",
-        "explanation": "Executes or declares `border-radius: 8px;` as part of `CSS Filters, Backdrop Blur & Blend Modes`."
+        "explanation": "Declares or executes line 6 cleanly for CSS Filters, Backdrop Blur & Blend Modes."
       }
     ],
     "whenAndWhere": [
@@ -2641,7 +2641,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`filter` alters rendered pixels (`blur`, `grayscale`, `contrast`), `backdrop-filter` filters content behind translu"
+        "`filter` alters rendered pixels (`blur`, `grayscale`, `contrast`), `backdrop-filter` filters content behind translucent overlays, and `mix-blend-mode` composites foreground layers."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `filter` alters rendered pixels (`blur`, `grayscale`, `contrast`), `backdrop-filter` filters content behind translucent overlays, and `mix-blend-mode` composites foreground layers. (Check fallback backgrounds with `@supports not (backdrop-filter: blur(1px))` so text remains legible.)"
@@ -2687,27 +2687,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".diamond {",
-        "explanation": "Executes or declares `.diamond {` as part of `Masks & `clip-path` Shapes`."
+        "explanation": "Declares or executes line 1 cleanly for Masks & `clip-path` Shapes."
       },
       {
         "line": "width: 90px; height: 90px;",
-        "explanation": "Executes or declares `width: 90px; height: 90px;` as part of `Masks & `clip-path` Shapes`."
+        "explanation": "Declares or executes line 2 cleanly for Masks & `clip-path` Shapes."
       },
       {
         "line": "background: #2451e6;",
-        "explanation": "Executes or declares `background: #2451e6;` as part of `Masks & `clip-path` Shapes`."
+        "explanation": "Declares or executes line 3 cleanly for Masks & `clip-path` Shapes."
       },
       {
         "line": "clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);",
-        "explanation": "Executes or declares `clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50` as part of `Masks & `clip-path` Shapes`."
+        "explanation": "Declares or executes line 4 cleanly for Masks & `clip-path` Shapes."
       },
       {
         "line": "color: #fff; display: grid; place-items: center; font-size: 12px;",
-        "explanation": "Executes or declares `color: #fff; display: grid; place-items: center; fon` as part of `Masks & `clip-path` Shapes`."
+        "explanation": "Declares or executes line 5 cleanly for Masks & `clip-path` Shapes."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Masks & `clip-path` Shapes`."
+        "explanation": "Declares or executes line 6 cleanly for Masks & `clip-path` Shapes."
       }
     ],
     "whenAndWhere": [
@@ -2883,7 +2883,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Masks & `clip-path` Shapes`?",
       "options": [
-        "`clip-path` slices visible and pointer-interactive bounds using geometric functions (`circle()`, `polygon()`, `inse",
+        "`clip-path` slices visible and pointer-interactive bounds using geometric functions (`circle()`, `polygon()`, `inset()`); `mask-image` applies alpha luminance transparency.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."

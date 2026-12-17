@@ -38,11 +38,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".card, .panel { border: 1px solid #cbd5e1; padding: 12px; border-radius: 8px; }",
-        "explanation": "Executes or declares `.card, .panel { border: 1px solid #cbd5e1; padding: ` as part of `Universal (`*`), Type, Class (`.x`), ID (`#x`) & Grouping`."
+        "explanation": "Declares or executes line 1 cleanly for Universal (`*`), Type, Class (`.x`), ID (`#x`) & Grouping."
       },
       {
         "line": ".card.featured { border-color: #2451e6; }",
-        "explanation": "Executes or declares `.card.featured { border-color: #2451e6; }` as part of `Universal (`*`), Type, Class (`.x`), ID (`#x`) & Grouping`."
+        "explanation": "Declares or executes line 2 cleanly for Universal (`*`), Type, Class (`.x`), ID (`#x`) & Grouping."
       }
     ],
     "whenAndWhere": [
@@ -218,7 +218,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Universal (`*`), Type, Class (`.x`), ID (`#x`) & Grouping`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "`*` matches all elements; tag selectors match element names; `.class` matches reusable class tokens; `#id` targets ",
+        "`*` matches all elements; tag selectors match element names; `.class` matches reusable class tokens; `#id` targets one unique node; comma-separated lists apply shared declarations.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -266,11 +266,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".stack > h2 + p { color: #2451e6; font-weight: 600; }",
-        "explanation": "Executes or declares `.stack > h2 + p { color: #2451e6; font-weight: 600; ` as part of `Combinators (` `, `>`, `+`, `~`)`."
+        "explanation": "Declares or executes line 1 cleanly for Combinators (` `, `>`, `+`, `~`)."
       },
       {
         "line": ".stack > p ~ p { color: #475569; }",
-        "explanation": "Executes or declares `.stack > p ~ p { color: #475569; }` as part of `Combinators (` `, `>`, `+`, `~`)`."
+        "explanation": "Declares or executes line 2 cleanly for Combinators (` `, `>`, `+`, `~`)."
       }
     ],
     "whenAndWhere": [
@@ -447,7 +447,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Space matches arbitrary descendants (`A B`), `>` matches direct children (`A > B`), `+` matches the next element si",
+        "Space matches arbitrary descendants (`A B`), `>` matches direct children (`A > B`), `+` matches the next element sibling (`A + B`), and `~` matches all subsequent siblings sharing a parent (`A ~ B`).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -494,11 +494,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "a[href^=\"https\"]::after { content: \" ↗\"; }",
-        "explanation": "Executes or declares `a[href^=\"https\"]::after { content: \" ↗\"; }` as part of `Attribute Selectors (`[attr]`, `^=`, `$=`, `*=`)`."
+        "explanation": "Declares or executes line 1 cleanly for Attribute Selectors (`[attr]`, `^=`, `$=`, `*=`)."
       },
       {
         "line": "input[type=\"email\"] { border: 1px solid #2451e6; padding: 6px; }",
-        "explanation": "Executes or declares `input[type=\"email\"] { border: 1px solid #2451e6; pad` as part of `Attribute Selectors (`[attr]`, `^=`, `$=`, `*=`)`."
+        "explanation": "Declares or executes line 2 cleanly for Attribute Selectors (`[attr]`, `^=`, `$=`, `*=`)."
       }
     ],
     "whenAndWhere": [
@@ -676,7 +676,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "Attribute selectors match presence `[disabled]`, exact match `[type=\"email\"]`, prefix `[href^=\"https\"]`, suffix `[h"
+        "Attribute selectors match presence `[disabled]`, exact match `[type=\"email\"]`, prefix `[href^=\"https\"]`, suffix `[href$=\".pdf\"]`, or substring `[href*=\"lab\"]`."
       ],
       "correctIndex": 3,
       "explanation": "Correct: Attribute selectors match presence `[disabled]`, exact match `[type=\"email\"]`, prefix `[href^=\"https\"]`, suffix `[href$=\".pdf\"]`, or substring `[href*=\"lab\"]`. (Automatically badge external HTTPS links or downloadable PDFs cleanly via attribute selectors.)"
@@ -721,15 +721,15 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".nav-btn { background: #2451e6; color: #fff; padding: 8px 14px; border-radius: 6px; display: inline-block; }",
-        "explanation": "Executes or declares `.nav-btn { background: #2451e6; color: #fff; padding` as part of `Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)`."
+        "explanation": "Declares or executes line 1 cleanly for Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)."
       },
       {
         "line": ".nav-btn:hover { background: #1c41bf; }",
-        "explanation": "Executes or declares `.nav-btn:hover { background: #1c41bf; }` as part of `Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)`."
+        "explanation": "Declares or executes line 2 cleanly for Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)."
       },
       {
         "line": ".nav-btn:focus-visible { outline: 3px solid #141413; outline-offset: 3px; }",
-        "explanation": "Executes or declares `.nav-btn:focus-visible { outline: 3px solid #141413;` as part of `Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)`."
+        "explanation": "Declares or executes line 3 cleanly for Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)."
       }
     ],
     "whenAndWhere": [
@@ -905,7 +905,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Interactive Pseudo-Classes (`:hover`, `:active`, `:focus-visible`)`?",
       "options": [
-        "`:hover`, `:focus`, `:focus-visible` (keyboard-only focus outline), and `:active` reflect live user interaction sta",
+        "`:hover`, `:focus`, `:focus-visible` (keyboard-only focus outline), and `:active` reflect live user interaction states; declare links in Link, Visited, Focus, Hover, Active order.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -953,11 +953,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "label:has(input:checked) { font-weight: 700; color: #15803d; }",
-        "explanation": "Executes or declares `label:has(input:checked) { font-weight: 700; color: ` as part of `Form State Pseudo-Classes (`:checked`, `:disabled`, `:valid`)`."
+        "explanation": "Declares or executes line 1 cleanly for Form State Pseudo-Classes (`:checked`, `:disabled`, `:valid`)."
       },
       {
         "line": "input:disabled { opacity: 0.5; cursor: not-allowed; }",
-        "explanation": "Executes or declares `input:disabled { opacity: 0.5; cursor: not-allowed; ` as part of `Form State Pseudo-Classes (`:checked`, `:disabled`, `:valid`)`."
+        "explanation": "Declares or executes line 2 cleanly for Form State Pseudo-Classes (`:checked`, `:disabled`, `:valid`)."
       }
     ],
     "whenAndWhere": [
@@ -1133,7 +1133,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `Form State Pseudo-Classes (`:checked`, `:disabled`, `:valid`)`?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "Form state pseudo-classes (`:checked`, `:disabled`, `:required`, `:read-only`, `:user-valid`, `:user-invalid`) resp",
+        "Form state pseudo-classes (`:checked`, `:disabled`, `:required`, `:read-only`, `:user-valid`, `:user-invalid`) respond live to native input validity and user selection.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -1180,11 +1180,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": "li:nth-child(odd) { background: #f1f5f9; }",
-        "explanation": "Executes or declares `li:nth-child(odd) { background: #f1f5f9; }` as part of `Structural Pseudo-Classes (`:first-child`, `:last-child`, `:nth-child`)`."
+        "explanation": "Declares or executes line 1 cleanly for Structural Pseudo-Classes (`:first-child`, `:last-child`, `:nth-child`)."
       },
       {
         "line": "li:last-child { border-bottom: 0; font-weight: 600; }",
-        "explanation": "Executes or declares `li:last-child { border-bottom: 0; font-weight: 600; ` as part of `Structural Pseudo-Classes (`:first-child`, `:last-child`, `:nth-child`)`."
+        "explanation": "Declares or executes line 2 cleanly for Structural Pseudo-Classes (`:first-child`, `:last-child`, `:nth-child`)."
       }
     ],
     "whenAndWhere": [
@@ -1361,7 +1361,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`:first-child`, `:last-child`, and `:nth-child(odd | even | an+b)` match elements by index among siblings (note: `:",
+        "`:first-child`, `:last-child`, and `:nth-child(odd | even | an+b)` match elements by index among siblings (note: `:nth-of-type` filters only siblings of that element tag).",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
@@ -1407,7 +1407,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".tag-new::after { content: \" NEW\"; font-size: 0.7rem; background: #15803d; color: #fff; padding: 2px 6px; border-radius: 99px; margin-left: 6px; }",
-        "explanation": "Executes or declares `.tag-new::after { content: \" NEW\"; font-size: 0.7rem` as part of `Pseudo-Elements (`::before`, `::after`, `::marker`, `::selection`)`."
+        "explanation": "Declares or executes line 1 cleanly for Pseudo-Elements (`::before`, `::after`, `::marker`, `::selection`)."
       }
     ],
     "whenAndWhere": [
@@ -1584,7 +1584,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "`::before` and `::after` generate virtual inline children (requiring a `content` property); `::marker` styles list "
+        "`::before` and `::after` generate virtual inline children (requiring a `content` property); `::marker` styles list bullets, and `::placeholder`/`::selection` theme hint/highlight text."
       ],
       "correctIndex": 3,
       "explanation": "Correct: `::before` and `::after` generate virtual inline children (requiring a `content` property); `::marker` styles list bullets, and `::placeholder`/`::selection` theme hint/highlight text. (Important: never place vital screen-reader text exclusively in `::before` `content`, and note void elements (`<img>`, `<input>`) cannot host `::before`/`::after`.)"
@@ -1629,11 +1629,11 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ":where(article) :is(h2, h3) { color: #2451e6; margin-bottom: 4px; }",
-        "explanation": "Executes or declares `:where(article) :is(h2, h3) { color: #2451e6; margin` as part of `Logical Combinators: `:not()`, `:is()` & Zero-Specificity `:where()``."
+        "explanation": "Declares or executes line 1 cleanly for Logical Combinators: `:not()`, `:is()` & Zero-Specificity `:where()`."
       },
       {
         "line": ".item:not(:last-child) { border-bottom: 1px dashed #cbd5e1; padding: 6px 0; }",
-        "explanation": "Executes or declares `.item:not(:last-child) { border-bottom: 1px dashed #` as part of `Logical Combinators: `:not()`, `:is()` & Zero-Specificity `:where()``."
+        "explanation": "Declares or executes line 2 cleanly for Logical Combinators: `:not()`, `:is()` & Zero-Specificity `:where()`."
       }
     ],
     "whenAndWhere": [
@@ -1808,7 +1808,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "masteryCheck": {
       "question": "Which statement accurately describes `Logical Combinators: `:not()`, `:is()` & Zero-Specificity `:where()``?",
       "options": [
-        "`:not(sel)` excludes matches; `:is(a, b)` matches any argument taking the **highest** argument specificity; `:where",
+        "`:not(sel)` excludes matches; `:is(a, b)` matches any argument taking the **highest** argument specificity; `:where(a, b)` behaves identically with **zero `(0,0,0)` specificity**.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers."
@@ -1856,7 +1856,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".card:has(.badge) { border: 2px solid #2451e6; background: #ebf0fe; padding: 12px; border-radius: 8px; }",
-        "explanation": "Executes or declares `.card:has(.badge) { border: 2px solid #2451e6; backg` as part of `The Relational Parent Selector `:has()``."
+        "explanation": "Declares or executes line 1 cleanly for The Relational Parent Selector `:has()`."
       }
     ],
     "whenAndWhere": [
@@ -2031,7 +2031,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "question": "Which statement accurately describes `The Relational Parent Selector `:has()``?",
       "options": [
         "It can only be used inside Node.js and never in browsers.",
-        "The `:has(relative-selector)` pseudo-class matches a parent (or earlier sibling via `+`) whenever a descendant or s",
+        "The `:has(relative-selector)` pseudo-class matches a parent (or earlier sibling via `+`) whenever a descendant or sibling condition is satisfied.",
         "It is an obsolete presentational hack that works only in Quirks Mode.",
         "It bypasses browser parsing and server validation automatically."
       ],
@@ -2078,27 +2078,27 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "lineByLine": [
       {
         "line": ".pill-box {",
-        "explanation": "Executes or declares `.pill-box {` as part of `Native CSS Nesting & Selector Performance`."
+        "explanation": "Declares or executes line 1 cleanly for Native CSS Nesting & Selector Performance."
       },
       {
         "line": "border: 1px solid #cbd5e1;",
-        "explanation": "Executes or declares `border: 1px solid #cbd5e1;` as part of `Native CSS Nesting & Selector Performance`."
+        "explanation": "Declares or executes line 2 cleanly for Native CSS Nesting & Selector Performance."
       },
       {
         "line": "padding: 10px;",
-        "explanation": "Executes or declares `padding: 10px;` as part of `Native CSS Nesting & Selector Performance`."
+        "explanation": "Declares or executes line 3 cleanly for Native CSS Nesting & Selector Performance."
       },
       {
         "line": "& .pill-title { color: #2451e6; font-weight: 700; }",
-        "explanation": "Executes or declares `& .pill-title { color: #2451e6; font-weight: 700; }` as part of `Native CSS Nesting & Selector Performance`."
+        "explanation": "Declares or executes line 4 cleanly for Native CSS Nesting & Selector Performance."
       },
       {
         "line": "&:hover { border-color: #2451e6; }",
-        "explanation": "Executes or declares `&:hover { border-color: #2451e6; }` as part of `Native CSS Nesting & Selector Performance`."
+        "explanation": "Declares or executes line 5 cleanly for Native CSS Nesting & Selector Performance."
       },
       {
         "line": "}",
-        "explanation": "Executes or declares `}` as part of `Native CSS Nesting & Selector Performance`."
+        "explanation": "Declares or executes line 6 cleanly for Native CSS Nesting & Selector Performance."
       }
     ],
     "whenAndWhere": [
@@ -2276,7 +2276,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "options": [
         "It bypasses browser parsing and server validation automatically.",
         "It can only be used inside Node.js and never in browsers.",
-        "CSS Nesting nests sub-selectors inside a parent block (using `&` for compound states like `&:hover` or parent refer",
+        "CSS Nesting nests sub-selectors inside a parent block (using `&` for compound states like `&:hover` or parent references) while browsers evaluate selectors **right-to-left**.",
         "It is an obsolete presentational hack that works only in Quirks Mode."
       ],
       "correctIndex": 2,
