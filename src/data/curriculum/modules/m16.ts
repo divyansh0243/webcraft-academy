@@ -2146,7 +2146,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "As shown in Ch 20.9 & Ch 28.2, compromised CDN stylesheets can trigger attribute-selector data exfiltration.",
     "syntax": {
       "code": "<!-- Safe external CSS link pattern (pinned version + SRI) -->\n<link rel=\"stylesheet\" href=\"https://cdn.example/ui@1.2.0/core.css\" integrity=\"sha384-EXAMPLEHASH\" crossorigin=\"anonymous\">",
-      "language": "css",
+      "language": "sql",
       "highlights": [
         "CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)"
       ]
@@ -2180,7 +2180,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     },
     "liveExample": {
       "html": "<p>Self-host CSS tokens or enforce SRI + strict CSP <code>style-src 'self'</code>.</p>",
-      "css": "<!-- Safe external CSS link pattern (pinned version + SRI) -->\n<link rel=\"stylesheet\" href=\"https://cdn.example/ui@1.2.0/core.css\" integrity=\"sha384-EXAMPLEHASH\" crossorigin=\"anonymous\">",
+      "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": "",
       "description": "Modify the code tabs to observe how `CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)` renders and logs inside the isolated preview."
     },
@@ -2247,7 +2247,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for CSS Supply-Chain Security, Self-Hosting & Framework Trade-Offs (Ch 57)."
           },
-          "solutionSnippet": "<!-- Safe external CSS link pattern (pinned version + SRI) -->\n<link rel=\"stylesheet\" href=\"https://cdn.example/ui@1.2.0/core.css\" integrity=\"sha384-EXAMPLEHASH\" crossorigin=\"anonymous\">"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -2272,7 +2272,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "sampleSolution": {
         "html": "<p>Self-host CSS tokens or enforce SRI + strict CSP <code>style-src 'self'</code>.</p>",
-        "css": "<!-- Safe external CSS link pattern (pinned version + SRI) -->\n<link rel=\"stylesheet\" href=\"https://cdn.example/ui@1.2.0/core.css\" integrity=\"sha384-EXAMPLEHASH\" crossorigin=\"anonymous\">",
+        "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
         "js": ""
       }
     },

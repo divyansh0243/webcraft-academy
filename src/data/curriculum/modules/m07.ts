@@ -266,7 +266,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "A strict CSP (`style-src 'self'`) blocks `<style>` and `style=\"\"` tags to defeat CSS injection attacks.",
     "syntax": {
       "code": "<link rel=\"stylesheet\" href=\"style.css\">\n<p class=\"lead\">Prefer external stylesheets for caching and strict CSP safety.</p>",
-      "language": "css",
+      "language": "html",
       "highlights": [
         "Inline, Internal `<style>` & External `<link>` CSS"
       ]
@@ -299,7 +299,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ]
     },
     "liveExample": {
-      "html": "<div class=\"demo\">\n  <h2>Inline, Internal `<style>` & External `<link>` CSS</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
+      "html": "<link rel=\"stylesheet\" href=\"style.css\">\n<p class=\"lead\">Prefer external stylesheets for caching and strict CSP safety.</p>",
       "css": ".lead { border-left: 3px solid #2451e6; padding-left: 10px; }",
       "js": "",
       "description": "Modify the code tabs to observe how `Inline, Internal `<style>` & External `<link>` CSS` renders and logs inside the isolated preview."
@@ -360,14 +360,14 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "Inspect whether required attributes, CSS rules, or JS return behavior match the goal.",
             "Avoid inline hacks when clean semantic markup or stylesheet declarations work.",
             "Compare your code line-by-line with the Live Example above.",
-            "Reference working code:\n<div class=\"demo\">\n  <h2>Inline, Internal `<style>` & External `<link>` CSS</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>"
+            "Reference working code:\n<link rel=\"stylesheet\" href=\"style.css\">\n<p class=\"lead\">Prefer external stylesheets for caching and strict CSP safety.</p>"
           ],
           "assertion": {
             "kind": "dom-exists",
             "selector": ".lead",
             "description": "Structure or style constraint verified for Inline, Internal `<style>` & External `<link>` CSS."
           },
-          "solutionSnippet": ".lead { border-left: 3px solid #2451e6; padding-left: 10px; }"
+          "solutionSnippet": "<link rel=\"stylesheet\" href=\"style.css\">\n<p class=\"lead\">Prefer external stylesheets for caching and strict CSP safety.</p>"
         }
       ]
     },
@@ -391,7 +391,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         }
       ],
       "sampleSolution": {
-        "html": "<div class=\"demo\">\n  <h2>Inline, Internal `<style>` & External `<link>` CSS</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
+        "html": "<link rel=\"stylesheet\" href=\"style.css\">\n<p class=\"lead\">Prefer external stylesheets for caching and strict CSP safety.</p>",
         "css": ".lead { border-left: 3px solid #2451e6; padding-left: 10px; }",
         "js": ""
       }

@@ -1390,7 +1390,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Check `caniuse` / `@supports (anchor-name: --x)` before shipping anchor positioning broadly.",
     "syntax": {
       "code": "<button popovertarget=\"pop-demo\">Open Popover (Top Layer)</button>\n<div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">No z-index needed!</div>",
-      "language": "css",
+      "language": "html",
       "highlights": [
         "Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning"
       ]
@@ -1424,7 +1424,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     },
     "liveExample": {
       "html": "<button popovertarget=\"pop-demo\">Open Top-Layer Popover</button><div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">Top-layer element floats cleanly above everything!</div>",
-      "css": "<button popovertarget=\"pop-demo\">Open Popover (Top Layer)</button>\n<div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">No z-index needed!</div>",
+      "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": "",
       "description": "Modify the code tabs to observe how `Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning` renders and logs inside the isolated preview."
     },
@@ -1491,7 +1491,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "[popover]",
             "description": "Structure or style constraint verified for Modern Top Layer (`<dialog>`, `popover`) & Anchor Positioning."
           },
-          "solutionSnippet": "<button popovertarget=\"pop-demo\">Open Popover (Top Layer)</button>\n<div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">No z-index needed!</div>"
+          "solutionSnippet": "<button popovertarget=\"pop-demo\">Open Top-Layer Popover</button><div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">Top-layer element floats cleanly above everything!</div>"
         }
       ]
     },
@@ -1516,7 +1516,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "sampleSolution": {
         "html": "<button popovertarget=\"pop-demo\">Open Top-Layer Popover</button><div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">Top-layer element floats cleanly above everything!</div>",
-        "css": "<button popovertarget=\"pop-demo\">Open Popover (Top Layer)</button>\n<div id=\"pop-demo\" popover style=\"padding:10px;border:1px solid #2451e6\">No z-index needed!</div>",
+        "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
         "js": ""
       }
     },

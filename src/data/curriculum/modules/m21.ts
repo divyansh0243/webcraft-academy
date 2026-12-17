@@ -1449,7 +1449,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "If you ever must build a custom widget, support Arrow keys, Esc, `tabindex`, and ARIA states.",
     "syntax": {
       "code": "<button type=\"button\" id=\"vis\" aria-pressed=\"false\">Show Secret Tip</button>\n<p id=\"tip\" hidden>Native buttons support Space & Enter automatically!</p>",
-      "language": "javascript",
+      "language": "html",
       "highlights": [
         "Accessible Interaction: Native Buttons vs Div Clicks"
       ]
@@ -1482,7 +1482,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ]
     },
     "liveExample": {
-      "html": "<div class=\"demo\">\n  <h2>Accessible Interaction: Native Buttons vs Div Clicks</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
+      "html": "<button type=\"button\" id=\"vis\" aria-pressed=\"false\">Show Secret Tip</button>\n<p id=\"tip\" hidden>Native buttons support Space & Enter automatically!</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": "const b=document.getElementById('vis'); b.addEventListener('click', ()=>{ const on=b.getAttribute('aria-pressed')==='true'; b.setAttribute('aria-pressed', String(!on)); document.getElementById('tip').hidden = on; });",
       "description": "Modify the code tabs to observe how `Accessible Interaction: Native Buttons vs Div Clicks` renders and logs inside the isolated preview."
@@ -1543,14 +1543,14 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "Inspect whether required attributes, CSS rules, or JS return behavior match the goal.",
             "Avoid inline hacks when clean semantic markup or stylesheet declarations work.",
             "Compare your code line-by-line with the Live Example above.",
-            "Reference working code:\n<div class=\"demo\">\n  <h2>Accessible Interaction: Native Buttons vs Div Clicks</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>"
+            "Reference working code:\n<button type=\"button\" id=\"vis\" aria-pressed=\"false\">Show Secret Tip</button>\n<p id=\"tip\" hidden>Native buttons support Space & Enter automatically!</p>"
           ],
           "assertion": {
             "kind": "dom-exists",
             "selector": "button[aria-pressed]",
             "description": "Structure or style constraint verified for Accessible Interaction: Native Buttons vs Div Clicks."
           },
-          "solutionSnippet": "const b=document.getElementById('vis'); b.addEventListener('click', ()=>{ const on=b.getAttribute('aria-pressed')==='true'; b.setAttribute('aria-pressed', String(!on)); document.getElementById('tip').hidden = on; });"
+          "solutionSnippet": "<button type=\"button\" id=\"vis\" aria-pressed=\"false\">Show Secret Tip</button>\n<p id=\"tip\" hidden>Native buttons support Space & Enter automatically!</p>"
         }
       ]
     },
@@ -1574,7 +1574,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         }
       ],
       "sampleSolution": {
-        "html": "<div class=\"demo\">\n  <h2>Accessible Interaction: Native Buttons vs Div Clicks</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
+        "html": "<button type=\"button\" id=\"vis\" aria-pressed=\"false\">Show Secret Tip</button>\n<p id=\"tip\" hidden>Native buttons support Space & Enter automatically!</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
         "js": "const b=document.getElementById('vis'); b.addEventListener('click', ()=>{ const on=b.getAttribute('aria-pressed')==='true'; b.setAttribute('aria-pressed', String(!on)); document.getElementById('tip').hidden = on; });"
       }
@@ -1918,7 +1918,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Direct preparation for Module 21 projects.",
     "syntax": {
       "code": "<label>Pass <input id=\"pw\" type=\"password\" value=\"secret123\"></label>\n<button type=\"button\" id=\"eye\" aria-pressed=\"false\">Show</button>",
-      "language": "javascript",
+      "language": "html",
       "highlights": [
         "Interactive Mini App: Password Toggle & Calculator"
       ]
@@ -1951,7 +1951,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ]
     },
     "liveExample": {
-      "html": "<div class=\"demo\">\n  <h2>Interactive Mini App: Password Toggle & Calculator</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
+      "html": "<label>Pass <input id=\"pw\" type=\"password\" value=\"secret123\"></label>\n<button type=\"button\" id=\"eye\" aria-pressed=\"false\">Show</button>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": "const p=document.getElementById('pw'), e=document.getElementById('eye'); e.addEventListener('click', ()=>{ const show = p.type==='password'; p.type = show ? 'text' : 'password'; e.textContent = show ? 'Hide' : 'Show'; e.setAttribute('aria-pressed', String(show)); });",
       "description": "Modify the code tabs to observe how `Interactive Mini App: Password Toggle & Calculator` renders and logs inside the isolated preview."
@@ -2012,14 +2012,14 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "Inspect whether required attributes, CSS rules, or JS return behavior match the goal.",
             "Avoid inline hacks when clean semantic markup or stylesheet declarations work.",
             "Compare your code line-by-line with the Live Example above.",
-            "Reference working code:\n<div class=\"demo\">\n  <h2>Interactive Mini App: Password Toggle & Calculator</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>"
+            "Reference working code:\n<label>Pass <input id=\"pw\" type=\"password\" value=\"secret123\"></label>\n<button type=\"button\" id=\"eye\" aria-pressed=\"false\">Show</button>"
           ],
           "assertion": {
             "kind": "dom-exists",
             "selector": "#eye[aria-pressed]",
             "description": "Structure or style constraint verified for Interactive Mini App: Password Toggle & Calculator."
           },
-          "solutionSnippet": "const p=document.getElementById('pw'), e=document.getElementById('eye'); e.addEventListener('click', ()=>{ const show = p.type==='password'; p.type = show ? 'text' : 'password'; e.textContent = show ? 'Hide' : 'Show'; e.setAttribute('aria-pressed', String(show)); });"
+          "solutionSnippet": "<label>Pass <input id=\"pw\" type=\"password\" value=\"secret123\"></label>\n<button type=\"button\" id=\"eye\" aria-pressed=\"false\">Show</button>"
         }
       ]
     },
@@ -2043,7 +2043,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         }
       ],
       "sampleSolution": {
-        "html": "<div class=\"demo\">\n  <h2>Interactive Mini App: Password Toggle & Calculator</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
+        "html": "<label>Pass <input id=\"pw\" type=\"password\" value=\"secret123\"></label>\n<button type=\"button\" id=\"eye\" aria-pressed=\"false\">Show</button>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
         "js": "const p=document.getElementById('pw'), e=document.getElementById('eye'); e.addEventListener('click', ()=>{ const show = p.type==='password'; p.type = show ? 'text' : 'password'; e.textContent = show ? 'Hide' : 'Show'; e.setAttribute('aria-pressed', String(show)); });"
       }

@@ -1437,7 +1437,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Developers accidentally leak TODO admin routes, internal API hostnames, or test passwords in unstripped comments.",
     "syntax": {
       "code": "<!-- Primary curriculum container -->\n<main id=\"courses\">\n  <p>HTML Core Track</p>\n</main>",
-      "language": "html",
+      "language": "sql",
       "highlights": [
         "HTML Comments & Production Security Hygiene"
       ]
@@ -1478,7 +1478,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ]
     },
     "liveExample": {
-      "html": "<!-- Primary curriculum container -->\n<main id=\"courses\">\n  <p>HTML Core Track</p>\n</main>",
+      "html": "<div class=\"demo\">\n  <h2>HTML Comments & Production Security Hygiene</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": "",
       "description": "Modify the code tabs to observe how `HTML Comments & Production Security Hygiene` renders and logs inside the isolated preview."
@@ -1539,14 +1539,14 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "Inspect whether required attributes, CSS rules, or JS return behavior match the goal.",
             "Avoid inline hacks when clean semantic markup or stylesheet declarations work.",
             "Compare your code line-by-line with the Live Example above.",
-            "Reference working code:\n<!-- Primary curriculum container -->\n<main id=\"courses\">\n  <p>HTML Core Track</p>\n</main>"
+            "Reference working code:\n<div class=\"demo\">\n  <h2>HTML Comments & Production Security Hygiene</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>"
           ],
           "assertion": {
             "kind": "dom-exists",
             "selector": "main",
             "description": "Structure or style constraint verified for HTML Comments & Production Security Hygiene."
           },
-          "solutionSnippet": "<!-- Primary curriculum container -->\n<main id=\"courses\">\n  <p>HTML Core Track</p>\n</main>"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -1570,7 +1570,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         }
       ],
       "sampleSolution": {
-        "html": "<!-- Primary curriculum container -->\n<main id=\"courses\">\n  <p>HTML Core Track</p>\n</main>",
+        "html": "<div class=\"demo\">\n  <h2>HTML Comments & Production Security Hygiene</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
         "js": ""
       }

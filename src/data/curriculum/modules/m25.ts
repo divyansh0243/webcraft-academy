@@ -32,7 +32,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Unnormalized copies drift out of sync whenever a user updates their email or course title once.",
     "syntax": {
       "code": "CREATE TABLE enrollments (\n  student_id BIGINT REFERENCES students(id) ON DELETE CASCADE,\n  course_id BIGINT REFERENCES courses(id) ON DELETE RESTRICT,\n  PRIMARY KEY (student_id, course_id)\n);",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "Relational Normalization (1NF–3NF) & Foreign Key Constraints"
       ]
@@ -79,7 +79,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Composite <code>PRIMARY KEY (student_id, course_id)</code> enforces uniqueness mathematically inside PostgreSQL.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "CREATE TABLE enrollments (\n  student_id BIGINT REFERENCES students(id) ON DELETE CASCADE,\n  course_id BIGINT REFERENCES courses(id) ON DELETE RESTRICT,\n  PRIMARY KEY (student_id, course_id)\n);",
+      "js": "",
       "description": "Modify the code tabs to observe how `Relational Normalization (1NF–3NF) & Foreign Key Constraints` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -145,7 +145,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Relational Normalization (1NF–3NF) & Foreign Key Constraints."
           },
-          "solutionSnippet": "CREATE TABLE enrollments (\n  student_id BIGINT REFERENCES students(id) ON DELETE CASCADE,\n  course_id BIGINT REFERENCES courses(id) ON DELETE RESTRICT,\n  PRIMARY KEY (student_id, course_id)\n);"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -171,7 +171,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Composite <code>PRIMARY KEY (student_id, course_id)</code> enforces uniqueness mathematically inside PostgreSQL.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "CREATE TABLE enrollments (\n  student_id BIGINT REFERENCES students(id) ON DELETE CASCADE,\n  course_id BIGINT REFERENCES courses(id) ON DELETE RESTRICT,\n  PRIMARY KEY (student_id, course_id)\n);"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -275,7 +275,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Adding indexes blindly slows down every `INSERT`/`UPDATE` because each index tree must be maintained.",
     "syntax": {
       "code": "CREATE INDEX idx_notes_owner_recent ON notes (owner_uid, created_at DESC);\nEXPLAIN ANALYZE SELECT title FROM notes WHERE owner_uid = $1 ORDER BY created_at DESC LIMIT 20;",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "B-Tree Indexes, Composite Order & EXPLAIN ANALYZE"
       ]
@@ -310,7 +310,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>Equality column first (owner_uid) -> Sort column second (created_at DESC)</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "CREATE INDEX idx_notes_owner_recent ON notes (owner_uid, created_at DESC);\nEXPLAIN ANALYZE SELECT title FROM notes WHERE owner_uid = $1 ORDER BY created_at DESC LIMIT 20;",
+      "js": "",
       "description": "Modify the code tabs to observe how `B-Tree Indexes, Composite Order & EXPLAIN ANALYZE` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -376,7 +376,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for B-Tree Indexes, Composite Order & EXPLAIN ANALYZE."
           },
-          "solutionSnippet": "CREATE INDEX idx_notes_owner_recent ON notes (owner_uid, created_at DESC);\nEXPLAIN ANALYZE SELECT title FROM notes WHERE owner_uid = $1 ORDER BY created_at DESC LIMIT 20;"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -402,7 +402,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>Equality column first (owner_uid) -> Sort column second (created_at DESC)</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "CREATE INDEX idx_notes_owner_recent ON notes (owner_uid, created_at DESC);\nEXPLAIN ANALYZE SELECT title FROM notes WHERE owner_uid = $1 ORDER BY created_at DESC LIMIT 20;"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -504,7 +504,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Direct `ALTER TABLE RENAME COLUMN` causes instant HTTP 500 crashes during rolling updates.",
     "syntax": {
       "code": "-- Safe Expand migration step:\nALTER TABLE users ADD COLUMN IF NOT EXISTS handle TEXT;\nCREATE INDEX CONCURRENTLY IF NOT EXISTS idx_users_handle ON users(handle);",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "Zero-Downtime Schema Migrations & Expand-Contract Pattern"
       ]
@@ -543,7 +543,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Always run <code>CREATE INDEX CONCURRENTLY</code> in production so live table writes aren't locked.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "-- Safe Expand migration step:\nALTER TABLE users ADD COLUMN IF NOT EXISTS handle TEXT;\nCREATE INDEX CONCURRENTLY IF NOT EXISTS idx_users_handle ON users(handle);",
+      "js": "",
       "description": "Modify the code tabs to observe how `Zero-Downtime Schema Migrations & Expand-Contract Pattern` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -609,7 +609,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Zero-Downtime Schema Migrations & Expand-Contract Pattern."
           },
-          "solutionSnippet": "-- Safe Expand migration step:\nALTER TABLE users ADD COLUMN IF NOT EXISTS handle TEXT;\nCREATE INDEX CONCURRENTLY IF NOT EXISTS idx_users_handle ON users(handle);"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -635,7 +635,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Always run <code>CREATE INDEX CONCURRENTLY</code> in production so live table writes aren't locked.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "-- Safe Expand migration step:\nALTER TABLE users ADD COLUMN IF NOT EXISTS handle TEXT;\nCREATE INDEX CONCURRENTLY IF NOT EXISTS idx_users_handle ON users(handle);"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -773,7 +773,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Bound pool `max` connections + `connectionTimeoutMillis` so degraded DBs fail fast instead of hanging.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "import pg from 'pg';\nexport const pool = new pg.Pool({ max: 15, idleTimeoutMillis: 30000, connectionTimeoutMillis: 3000 });",
+      "js": "console.log(\"Reviewed Connection Pooling & Prepared Statements server/module contract.\");",
       "description": "Modify the code tabs to observe how `Connection Pooling & Prepared Statements` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -839,7 +839,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Connection Pooling & Prepared Statements."
           },
-          "solutionSnippet": "import pg from 'pg';\nexport const pool = new pg.Pool({ max: 15, idleTimeoutMillis: 30000, connectionTimeoutMillis: 3000 });"
+          "solutionSnippet": "console.log(\"Reviewed Connection Pooling & Prepared Statements server/module contract.\");"
         }
       ]
     },
@@ -865,7 +865,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Bound pool `max` connections + `connectionTimeoutMillis` so degraded DBs fail fast instead of hanging.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "import pg from 'pg';\nexport const pool = new pg.Pool({ max: 15, idleTimeoutMillis: 30000, connectionTimeoutMillis: 3000 });"
+        "js": "console.log(\"Reviewed Connection Pooling & Prepared Statements server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -967,7 +967,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Latency scales linearly with row count when issuing inside-loop queries.",
     "syntax": {
       "code": "-- Batch 50 owners in ONE query instead of 50 round trips:\nSELECT id, display_name FROM users WHERE id = ANY($1::bigint[]);",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "N+1 Query Elimination, Dataloaders & Join Projections"
       ]
@@ -1002,7 +1002,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>1 query (N+1 fixed) = 4ms | 51 sequential loop queries = 240ms+</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "-- Batch 50 owners in ONE query instead of 50 round trips:\nSELECT id, display_name FROM users WHERE id = ANY($1::bigint[]);",
+      "js": "",
       "description": "Modify the code tabs to observe how `N+1 Query Elimination, Dataloaders & Join Projections` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1068,7 +1068,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for N+1 Query Elimination, Dataloaders & Join Projections."
           },
-          "solutionSnippet": "-- Batch 50 owners in ONE query instead of 50 round trips:\nSELECT id, display_name FROM users WHERE id = ANY($1::bigint[]);"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -1094,7 +1094,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>1 query (N+1 fixed) = 4ms | 51 sequential loop queries = 240ms+</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "-- Batch 50 owners in ONE query instead of 50 round trips:\nSELECT id, display_name FROM users WHERE id = ANY($1::bigint[]);"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -1431,7 +1431,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Ensures concurrent saves never silently clobber newer data cleanly.",
     "syntax": {
       "code": "UPDATE projects SET files = $1, version = version + 1 WHERE id = $2 AND version = $3 RETURNING version;",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "Optimistic Locking (Version Numbers) vs Pessimistic Row Locks"
       ]
@@ -1462,7 +1462,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>If <code>rowCount === 0</code> on versioned UPDATE, reject with HTTP <code>409 Conflict</code> cleanly.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "UPDATE projects SET files = $1, version = version + 1 WHERE id = $2 AND version = $3 RETURNING version;",
+      "js": "",
       "description": "Modify the code tabs to observe how `Optimistic Locking (Version Numbers) vs Pessimistic Row Locks` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1528,7 +1528,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Optimistic Locking (Version Numbers) vs Pessimistic Row Locks."
           },
-          "solutionSnippet": "UPDATE projects SET files = $1, version = version + 1 WHERE id = $2 AND version = $3 RETURNING version;"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -1554,7 +1554,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>If <code>rowCount === 0</code> on versioned UPDATE, reject with HTTP <code>409 Conflict</code> cleanly.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "UPDATE projects SET files = $1, version = version + 1 WHERE id = $2 AND version = $3 RETURNING version;"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -1695,7 +1695,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Explicit DTO mappers guarantee internal DB columns like <code>password_hash</code> never reach HTTP responses.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "export function toPublicUser(row: DbUser) {\n  return { uid: row.uid, displayName: row.display_name, learningMode: row.learning_mode };\n}",
+      "js": "console.log(\"Reviewed Type-Safe Data Repositories & Prisma / Drizzle Boundaries server/module contract.\");",
       "description": "Modify the code tabs to observe how `Type-Safe Data Repositories & Prisma / Drizzle Boundaries` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1761,7 +1761,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Type-Safe Data Repositories & Prisma / Drizzle Boundaries."
           },
-          "solutionSnippet": "export function toPublicUser(row: DbUser) {\n  return { uid: row.uid, displayName: row.display_name, learningMode: row.learning_mode };\n}"
+          "solutionSnippet": "console.log(\"Reviewed Type-Safe Data Repositories & Prisma / Drizzle Boundaries server/module contract.\");"
         }
       ]
     },
@@ -1787,7 +1787,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Explicit DTO mappers guarantee internal DB columns like <code>password_hash</code> never reach HTTP responses.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "export function toPublicUser(row: DbUser) {\n  return { uid: row.uid, displayName: row.display_name, learningMode: row.learning_mode };\n}"
+        "js": "console.log(\"Reviewed Type-Safe Data Repositories & Prisma / Drizzle Boundaries server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1890,7 +1890,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Unbounded `?limit=100000` lets a single API call exhaust DB memory—enforce strict server `Math.min(limit, 100)` caps.",
     "syntax": {
       "code": "SELECT id, title, created_at FROM posts WHERE (created_at, id) < ($1, $2) ORDER BY created_at DESC, id DESC LIMIT 25;",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "Cursor Pagination vs Offset Pagination at Scale"
       ]
@@ -1921,7 +1921,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Cursor pagination keeps query cost fast from Page 1 through Page 10,000.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "SELECT id, title, created_at FROM posts WHERE (created_at, id) < ($1, $2) ORDER BY created_at DESC, id DESC LIMIT 25;",
+      "js": "",
       "description": "Modify the code tabs to observe how `Cursor Pagination vs Offset Pagination at Scale` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1987,7 +1987,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Cursor Pagination vs Offset Pagination at Scale."
           },
-          "solutionSnippet": "SELECT id, title, created_at FROM posts WHERE (created_at, id) < ($1, $2) ORDER BY created_at DESC, id DESC LIMIT 25;"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -2013,7 +2013,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Cursor pagination keeps query cost fast from Page 1 through Page 10,000.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "SELECT id, title, created_at FROM posts WHERE (created_at, id) < ($1, $2) ORDER BY created_at DESC, id DESC LIMIT 25;"
+        "js": ""
       }
     },
     "examQuestions": {

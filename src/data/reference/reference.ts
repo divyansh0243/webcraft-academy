@@ -3320,7 +3320,7 @@ export const REFERENCE_ENTRIES: ReferenceEntry[] = [
       "HTML Comments & Production Security Hygiene"
     ],
     "exampleCode": {
-      "html": "<!-- Primary curriculum container -->\n<main id=\"courses\">\n  <p>HTML Core Track</p>\n</main>",
+      "html": "<div class=\"demo\">\n  <h2>HTML Comments & Production Security Hygiene</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": ""
     },

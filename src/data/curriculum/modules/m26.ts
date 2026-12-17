@@ -69,7 +69,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Unidirectional stream -> SSE (<code>EventSource</code>). Bidirectional low-latency chat -> WebSockets.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });\nres.write(`id: 1\\ndata: ${JSON.stringify({ progress: 80 })}\\n\\n`);",
+      "js": "console.log(\"Reviewed Real-Time Architecture: Short Polling, SSE & WebSockets server/module contract.\");",
       "description": "Modify the code tabs to observe how `Real-Time Architecture: Short Polling, SSE & WebSockets` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -135,7 +135,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Real-Time Architecture: Short Polling, SSE & WebSockets."
           },
-          "solutionSnippet": "res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });\nres.write(`id: 1\\ndata: ${JSON.stringify({ progress: 80 })}\\n\\n`);"
+          "solutionSnippet": "console.log(\"Reviewed Real-Time Architecture: Short Polling, SSE & WebSockets server/module contract.\");"
         }
       ]
     },
@@ -161,7 +161,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Unidirectional stream -> SSE (<code>EventSource</code>). Bidirectional low-latency chat -> WebSockets.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });\nres.write(`id: 1\\ndata: ${JSON.stringify({ progress: 80 })}\\n\\n`);"
+        "js": "console.log(\"Reviewed Real-Time Architecture: Short Polling, SSE & WebSockets server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -296,7 +296,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>POST /api/export -> Enqueue durable job -> HTTP 202 Accepted -> Worker finishes async</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "// Return 202 Accepted quickly after pushing durable job payload:\nreturn res.status(202).json({ jobId: job.id, status: 'queued' });",
+      "js": "console.log(\"Reviewed Background Job Queues, Retries & Dead-Letter Queues server/module contract.\");",
       "description": "Modify the code tabs to observe how `Background Job Queues, Retries & Dead-Letter Queues` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -362,7 +362,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for Background Job Queues, Retries & Dead-Letter Queues."
           },
-          "solutionSnippet": "// Return 202 Accepted quickly after pushing durable job payload:\nreturn res.status(202).json({ jobId: job.id, status: 'queued' });"
+          "solutionSnippet": "console.log(\"Reviewed Background Job Queues, Retries & Dead-Letter Queues server/module contract.\");"
         }
       ]
     },
@@ -388,7 +388,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>POST /api/export -> Enqueue durable job -> HTTP 202 Accepted -> Worker finishes async</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "// Return 202 Accepted quickly after pushing durable job payload:\nreturn res.status(202).json({ jobId: job.id, status: 'queued' });"
+        "js": "console.log(\"Reviewed Background Job Queues, Retries & Dead-Letter Queues server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -528,7 +528,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Always configure Redis-backed sliding limits + clear <code>429 Retry-After</code> responses.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "res.setHeader('Retry-After', '60');\nreturn res.status(429).json({ error: 'Rate limit exceeded. Try again in 60 seconds.' });",
+      "js": "console.log(\"Reviewed Rate Limiting, Sliding Windows & Brute-Force Protection server/module contract.\");",
       "description": "Modify the code tabs to observe how `Rate Limiting, Sliding Windows & Brute-Force Protection` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -594,7 +594,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Rate Limiting, Sliding Windows & Brute-Force Protection."
           },
-          "solutionSnippet": "res.setHeader('Retry-After', '60');\nreturn res.status(429).json({ error: 'Rate limit exceeded. Try again in 60 seconds.' });"
+          "solutionSnippet": "console.log(\"Reviewed Rate Limiting, Sliding Windows & Brute-Force Protection server/module contract.\");"
         }
       ]
     },
@@ -620,7 +620,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Always configure Redis-backed sliding limits + clear <code>429 Retry-After</code> responses.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "res.setHeader('Retry-After', '60');\nreturn res.status(429).json({ error: 'Rate limit exceeded. Try again in 60 seconds.' });"
+        "js": "console.log(\"Reviewed Rate Limiting, Sliding Windows & Brute-Force Protection server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -986,7 +986,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Validate schema on client for UX AND re-validate on server for security.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "// Reject unknown keys and coerce/trim strings consistently at API boundary:\nconst title = String(body?.title ?? '').trim();\nif (title.length < 2 || title.length > 120) return res.status(400).json({ error: 'Bad title' });",
+      "js": "console.log(\"Reviewed Full-Stack Contract Validation (Shared Schemas End-to-End) server/module contract.\");",
       "description": "Modify the code tabs to observe how `Full-Stack Contract Validation (Shared Schemas End-to-End)` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1052,7 +1052,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Full-Stack Contract Validation (Shared Schemas End-to-End)."
           },
-          "solutionSnippet": "// Reject unknown keys and coerce/trim strings consistently at API boundary:\nconst title = String(body?.title ?? '').trim();\nif (title.length < 2 || title.length > 120) return res.status(400).json({ error: 'Bad title' });"
+          "solutionSnippet": "console.log(\"Reviewed Full-Stack Contract Validation (Shared Schemas End-to-End) server/module contract.\");"
         }
       ]
     },
@@ -1078,7 +1078,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Validate schema on client for UX AND re-validate on server for security.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "// Reject unknown keys and coerce/trim strings consistently at API boundary:\nconst title = String(body?.title ?? '').trim();\nif (title.length < 2 || title.length > 120) return res.status(400).json({ error: 'Bad title' });"
+        "js": "console.log(\"Reviewed Full-Stack Contract Validation (Shared Schemas End-to-End) server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1227,7 +1227,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Negative authorization tests prove access controls fail closed (`403` / `401`).</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "test('denies Student B reading Student A note', async () => {\n  const res = await fetch(`${baseUrl}/api/notes/n1`, { headers: { Authorization: tokenB } });\n  assert.equal(res.status, 403);\n});",
+      "js": "console.log(\"Reviewed Testing Pyramid: Unit, API Integration & Playwright E2E server/module contract.\");",
       "description": "Modify the code tabs to observe how `Testing Pyramid: Unit, API Integration & Playwright E2E` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1293,7 +1293,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Testing Pyramid: Unit, API Integration & Playwright E2E."
           },
-          "solutionSnippet": "test('denies Student B reading Student A note', async () => {\n  const res = await fetch(`${baseUrl}/api/notes/n1`, { headers: { Authorization: tokenB } });\n  assert.equal(res.status, 403);\n});"
+          "solutionSnippet": "console.log(\"Reviewed Testing Pyramid: Unit, API Integration & Playwright E2E server/module contract.\");"
         }
       ]
     },
@@ -1319,7 +1319,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Negative authorization tests prove access controls fail closed (`403` / `401`).</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "test('denies Student B reading Student A note', async () => {\n  const res = await fetch(`${baseUrl}/api/notes/n1`, { headers: { Authorization: tokenB } });\n  assert.equal(res.status, 403);\n});"
+        "js": "console.log(\"Reviewed Testing Pyramid: Unit, API Integration & Playwright E2E server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1653,7 +1653,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Running containers as root inside Linux pods turns application RCE bugs into full host escape risks.",
     "syntax": {
       "code": "FROM node:22-alpine AS prod\nWORKDIR /app\nCOPY --from=build /app/dist ./dist\nUSER node\nCMD [\"node\", \"dist/server.js\"]",
-      "language": "javascript",
+      "language": "bash",
       "highlights": [
         "Multi-Stage Docker Builds, Non-Root Users & Healthchecks"
       ]
@@ -1700,7 +1700,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Minimal non-root production containers cut image size by 75% and limit exploit blast radius.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "FROM node:22-alpine AS prod\nWORKDIR /app\nCOPY --from=build /app/dist ./dist\nUSER node\nCMD [\"node\", \"dist/server.js\"]",
+      "js": "",
       "description": "Modify the code tabs to observe how `Multi-Stage Docker Builds, Non-Root Users & Healthchecks` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1766,7 +1766,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Multi-Stage Docker Builds, Non-Root Users & Healthchecks."
           },
-          "solutionSnippet": "FROM node:22-alpine AS prod\nWORKDIR /app\nCOPY --from=build /app/dist ./dist\nUSER node\nCMD [\"node\", \"dist/server.js\"]"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -1792,7 +1792,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Minimal non-root production containers cut image size by 75% and limit exploit blast radius.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "FROM node:22-alpine AS prod\nWORKDIR /app\nCOPY --from=build /app/dist ./dist\nUSER node\nCMD [\"node\", \"dist/server.js\"]"
+        "js": ""
       }
     },
     "examQuestions": {

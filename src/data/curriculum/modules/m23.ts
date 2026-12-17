@@ -77,7 +77,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>JS / V8 -> Node bindings -> libuv event loop -> OS I/O & worker pool</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "// runtime.mjs (Node 22+)\nimport os from 'node:os';\nconsole.log('CPU count:', os.cpus().length, 'Platform:', os.platform());",
+      "js": "console.log(\"Reviewed Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O) server/module contract.\");",
       "description": "Modify the code tabs to observe how `Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -143,7 +143,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O)."
           },
-          "solutionSnippet": "// runtime.mjs (Node 22+)\nimport os from 'node:os';\nconsole.log('CPU count:', os.cpus().length, 'Platform:', os.platform());"
+          "solutionSnippet": "console.log(\"Reviewed Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O) server/module contract.\");"
         }
       ]
     },
@@ -169,7 +169,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>JS / V8 -> Node bindings -> libuv event loop -> OS I/O & worker pool</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "// runtime.mjs (Node 22+)\nimport os from 'node:os';\nconsole.log('CPU count:', os.cpus().length, 'Platform:', os.platform());"
+        "js": "console.log(\"Reviewed Node.js Runtime Architecture (V8, libuv & Non-Blocking I/O) server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -330,7 +330,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Use <code>npm ci</code> in CI and keep <code>node_modules/</code> in <code>.gitignore</code>.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "{\n  \"name\": \"webcraft-api\",\n  \"type\": \"module\",\n  \"scripts\": { \"start\": \"node src/server.mjs\", \"test\": \"node --test\" }\n}",
+      "js": "console.log(\"Reviewed NPM, `package.json`, `package-lock.json` & Reproducible Builds server/module contract.\");",
       "description": "Modify the code tabs to observe how `NPM, `package.json`, `package-lock.json` & Reproducible Builds` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -396,7 +396,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for NPM, `package.json`, `package-lock.json` & Reproducible Builds."
           },
-          "solutionSnippet": "{\n  \"name\": \"webcraft-api\",\n  \"type\": \"module\",\n  \"scripts\": { \"start\": \"node src/server.mjs\", \"test\": \"node --test\" }\n}"
+          "solutionSnippet": "console.log(\"Reviewed NPM, `package.json`, `package-lock.json` & Reproducible Builds server/module contract.\");"
         }
       ]
     },
@@ -422,7 +422,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Use <code>npm ci</code> in CI and keep <code>node_modules/</code> in <code>.gitignore</code>.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "{\n  \"name\": \"webcraft-api\",\n  \"type\": \"module\",\n  \"scripts\": { \"start\": \"node src/server.mjs\", \"test\": \"node --test\" }\n}"
+        "js": "console.log(\"Reviewed NPM, `package.json`, `package-lock.json` & Reproducible Builds server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -574,7 +574,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>ESM: <code>import { readFile } from 'node:fs/promises'</code> (explicit standard).</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "import process from 'node:process';\nconst port = Number(process.env.PORT ?? 3000);\nconsole.log('Validated port:', port);",
+      "js": "console.log(\"Reviewed ES Modules (`import`/`export`) vs CommonJS (`require`) server/module contract.\");",
       "description": "Modify the code tabs to observe how `ES Modules (`import`/`export`) vs CommonJS (`require`)` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -640,7 +640,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for ES Modules (`import`/`export`) vs CommonJS (`require`)."
           },
-          "solutionSnippet": "import process from 'node:process';\nconst port = Number(process.env.PORT ?? 3000);\nconsole.log('Validated port:', port);"
+          "solutionSnippet": "console.log(\"Reviewed ES Modules (`import`/`export`) vs CommonJS (`require`) server/module contract.\");"
         }
       ]
     },
@@ -666,7 +666,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>ESM: <code>import { readFile } from 'node:fs/promises'</code> (explicit standard).</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "import process from 'node:process';\nconst port = Number(process.env.PORT ?? 3000);\nconsole.log('Validated port:', port);"
+        "js": "console.log(\"Reviewed ES Modules (`import`/`export`) vs CommonJS (`require`) server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -810,7 +810,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Never pass unsanitized URL filenames directly to <code>readFile()</code>.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "import { readFile } from 'node:fs/promises';\n// Map allowlisted file IDs server-side rather than trusting req.query.file",
+      "js": "console.log(\"Reviewed Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention server/module contract.\");",
       "description": "Modify the code tabs to observe how `Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -876,7 +876,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention."
           },
-          "solutionSnippet": "import { readFile } from 'node:fs/promises';\n// Map allowlisted file IDs server-side rather than trusting req.query.file"
+          "solutionSnippet": "console.log(\"Reviewed Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention server/module contract.\");"
         }
       ]
     },
@@ -902,7 +902,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Never pass unsanitized URL filenames directly to <code>readFile()</code>.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "import { readFile } from 'node:fs/promises';\n// Map allowlisted file IDs server-side rather than trusting req.query.file"
+        "js": "console.log(\"Reviewed Filesystem (`node:fs/promises`), Paths & Path-Traversal Prevention server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1053,7 +1053,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Graceful shutdown stops new requests, finishes inflight writes, and closes DB pools.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "import { EventEmitter } from 'node:events';\nconst bus = new EventEmitter();\nbus.on('error', e => console.error(e.message));",
+      "js": "console.log(\"Reviewed Processes, `EventEmitter` & Graceful Shutdown server/module contract.\");",
       "description": "Modify the code tabs to observe how `Processes, `EventEmitter` & Graceful Shutdown` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1119,7 +1119,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Processes, `EventEmitter` & Graceful Shutdown."
           },
-          "solutionSnippet": "import { EventEmitter } from 'node:events';\nconst bus = new EventEmitter();\nbus.on('error', e => console.error(e.message));"
+          "solutionSnippet": "console.log(\"Reviewed Processes, `EventEmitter` & Graceful Shutdown server/module contract.\");"
         }
       ]
     },
@@ -1145,7 +1145,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Graceful shutdown stops new requests, finishes inflight writes, and closes DB pools.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "import { EventEmitter } from 'node:events';\nconst bus = new EventEmitter();\nbus.on('error', e => console.error(e.message));"
+        "js": "console.log(\"Reviewed Processes, `EventEmitter` & Graceful Shutdown server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1289,7 +1289,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>Readable source -> Transform -> Writable sink (backpressure pauses fast upstream)</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "import { pipeline } from 'node:stream/promises';\n// await pipeline(reqStream, transformStream, resStream);",
+      "js": "console.log(\"Reviewed Buffers, Streams, Backpressure & `pipeline()` server/module contract.\");",
       "description": "Modify the code tabs to observe how `Buffers, Streams, Backpressure & `pipeline()`` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1355,7 +1355,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for Buffers, Streams, Backpressure & `pipeline()`."
           },
-          "solutionSnippet": "import { pipeline } from 'node:stream/promises';\n// await pipeline(reqStream, transformStream, resStream);"
+          "solutionSnippet": "console.log(\"Reviewed Buffers, Streams, Backpressure & `pipeline()` server/module contract.\");"
         }
       ]
     },
@@ -1381,7 +1381,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>Readable source -> Transform -> Writable sink (backpressure pauses fast upstream)</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "import { pipeline } from 'node:stream/promises';\n// await pipeline(reqStream, transformStream, resStream);"
+        "js": "console.log(\"Reviewed Buffers, Streams, Backpressure & `pipeline()` server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1541,7 +1541,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Run native tests fast with zero third-party deps: <code>node --test server.test.mjs</code>.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "import { createServer } from 'node:http';\nexport const buildServer = () => createServer((req, res) => {\n  res.writeHead(200, { 'Content-Type': 'application/json' });\n  res.end(JSON.stringify({ ok: true }));\n});",
+      "js": "console.log(\"Reviewed Native `node:http` Servers & Automated `node:test` Suites server/module contract.\");",
       "description": "Modify the code tabs to observe how `Native `node:http` Servers & Automated `node:test` Suites` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1607,7 +1607,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for Native `node:http` Servers & Automated `node:test` Suites."
           },
-          "solutionSnippet": "import { createServer } from 'node:http';\nexport const buildServer = () => createServer((req, res) => {\n  res.writeHead(200, { 'Content-Type': 'application/json' });\n  res.end(JSON.stringify({ ok: true }));\n});"
+          "solutionSnippet": "console.log(\"Reviewed Native `node:http` Servers & Automated `node:test` Suites server/module contract.\");"
         }
       ]
     },
@@ -1633,7 +1633,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Run native tests fast with zero third-party deps: <code>node --test server.test.mjs</code>.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "import { createServer } from 'node:http';\nexport const buildServer = () => createServer((req, res) => {\n  res.writeHead(200, { 'Content-Type': 'application/json' });\n  res.end(JSON.stringify({ ok: true }));\n});"
+        "js": "console.log(\"Reviewed Native `node:http` Servers & Automated `node:test` Suites server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -1797,7 +1797,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>Request -> express.json({limit:'8kb'}) -> Auth -> Route Handler -> Error Boundary</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "app.use(express.json({ limit: '8kb' }));\napp.post('/api/courses', (req, res) => {\n  const name = req.body?.name;\n  if (typeof name !== 'string' || !name.trim()) return res.status(400).json({ error: 'Invalid' });\n  return res.status(201).json({ name: name.trim() });\n});",
+      "js": "console.log(\"Reviewed Express.js 5 Routing, Ordered Middleware & Error Boundaries server/module contract.\");",
       "description": "Modify the code tabs to observe how `Express.js 5 Routing, Ordered Middleware & Error Boundaries` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -1863,7 +1863,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for Express.js 5 Routing, Ordered Middleware & Error Boundaries."
           },
-          "solutionSnippet": "app.use(express.json({ limit: '8kb' }));\napp.post('/api/courses', (req, res) => {\n  const name = req.body?.name;\n  if (typeof name !== 'string' || !name.trim()) return res.status(400).json({ error: 'Invalid' });\n  return res.status(201).json({ name: name.trim() });\n});"
+          "solutionSnippet": "console.log(\"Reviewed Express.js 5 Routing, Ordered Middleware & Error Boundaries server/module contract.\");"
         }
       ]
     },
@@ -1889,7 +1889,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>Request -> express.json({limit:'8kb'}) -> Auth -> Route Handler -> Error Boundary</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "app.use(express.json({ limit: '8kb' }));\napp.post('/api/courses', (req, res) => {\n  const name = req.body?.name;\n  if (typeof name !== 'string' || !name.trim()) return res.status(400).json({ error: 'Invalid' });\n  return res.status(201).json({ name: name.trim() });\n});"
+        "js": "console.log(\"Reviewed Express.js 5 Routing, Ordered Middleware & Error Boundaries server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -2003,7 +2003,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Client filters (`?owner=me`) or unguessable UUIDs never replace server-side permission checks.",
     "syntax": {
       "code": "GET /api/courses        -> 200 OK\nPOST /api/courses       -> 201 Created + Location\nPATCH /api/courses/17   -> 200 / 204\nDELETE /api/courses/17  -> 204 No Content",
-      "language": "javascript",
+      "language": "http",
       "highlights": [
         "REST Contracts, Pagination, HTTP Semantics & Status Codes"
       ]
@@ -2046,7 +2046,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>REST endpoints enforce per-object authorization and bounded page sizes (<=100).</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "GET /api/courses        -> 200 OK\nPOST /api/courses       -> 201 Created + Location\nPATCH /api/courses/17   -> 200 / 204\nDELETE /api/courses/17  -> 204 No Content",
+      "js": "",
       "description": "Modify the code tabs to observe how `REST Contracts, Pagination, HTTP Semantics & Status Codes` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -2112,7 +2112,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for REST Contracts, Pagination, HTTP Semantics & Status Codes."
           },
-          "solutionSnippet": "GET /api/courses        -> 200 OK\nPOST /api/courses       -> 201 Created + Location\nPATCH /api/courses/17   -> 200 / 204\nDELETE /api/courses/17  -> 204 No Content"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -2138,7 +2138,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>REST endpoints enforce per-object authorization and bounded page sizes (<=100).</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "GET /api/courses        -> 200 OK\nPOST /api/courses       -> 201 Created + Location\nPATCH /api/courses/17   -> 200 / 204\nDELETE /api/courses/17  -> 204 No Content"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -2252,7 +2252,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Parameterized values separate SQL grammar from data completely (note dynamic `ORDER BY` columns require an explicit allowlist!).",
     "syntax": {
       "code": "SELECT c.name, a.title FROM course c JOIN assignment a ON a.course_id = c.id WHERE c.id = $1;",
-      "language": "javascript",
+      "language": "sql",
       "highlights": [
         "SQL, Relational Design (PostgreSQL), Constraints & Transactions"
       ]
@@ -2283,7 +2283,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>Always parameterize values (<code>$1</code>) and use <code>IS NULL</code> rather than <code>= NULL</code>.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "SELECT c.name, a.title FROM course c JOIN assignment a ON a.course_id = c.id WHERE c.id = $1;",
+      "js": "",
       "description": "Modify the code tabs to observe how `SQL, Relational Design (PostgreSQL), Constraints & Transactions` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -2349,7 +2349,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for SQL, Relational Design (PostgreSQL), Constraints & Transactions."
           },
-          "solutionSnippet": "SELECT c.name, a.title FROM course c JOIN assignment a ON a.course_id = c.id WHERE c.id = $1;"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -2375,7 +2375,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>Always parameterize values (<code>$1</code>) and use <code>IS NULL</code> rather than <code>= NULL</code>.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "SELECT c.name, a.title FROM course c JOIN assignment a ON a.course_id = c.id WHERE c.id = $1;"
+        "js": ""
       }
     },
     "examQuestions": {
@@ -2774,7 +2774,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<p>TypeScript guarantees compile-time contracts; runtime validators verify network boundaries.</p>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "type Result = { ok: true; score: number } | { ok: false; error: string };\nfunction parse(raw: unknown): Result {\n  if (typeof raw !== 'number' || !Number.isFinite(raw)) return { ok: false, error: 'Bad' };\n  return { ok: true, score: raw };\n}",
+      "js": "console.log(\"Reviewed TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier) server/module contract.\");",
       "description": "Modify the code tabs to observe how `TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -2840,7 +2840,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "p",
             "description": "Structure or style constraint verified for TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier)."
           },
-          "solutionSnippet": "type Result = { ok: true; score: number } | { ok: false; error: string };\nfunction parse(raw: unknown): Result {\n  if (typeof raw !== 'number' || !Number.isFinite(raw)) return { ok: false, error: 'Bad' };\n  return { ok: true, score: raw };\n}"
+          "solutionSnippet": "console.log(\"Reviewed TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier) server/module contract.\");"
         }
       ]
     },
@@ -2866,7 +2866,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<p>TypeScript guarantees compile-time contracts; runtime validators verify network boundaries.</p>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "type Result = { ok: true; score: number } | { ok: false; error: string };\nfunction parse(raw: unknown): Result {\n  if (typeof raw !== 'number' || !Number.isFinite(raw)) return { ok: false, error: 'Bad' };\n  return { ok: true, score: raw };\n}"
+        "js": "console.log(\"Reviewed TypeScript Types, Narrowing & Toolchain (Vite, ESLint, Prettier) server/module contract.\");"
       }
     },
     "examQuestions": {
@@ -3453,7 +3453,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "WebCraft Academy itself ships via GitHub Actions -> Vitest + `tsc` + Content Audit -> Firebase Hosting!",
     "syntax": {
       "code": "FROM node:22-bookworm-slim\nWORKDIR /app\nUSER node\nCMD [\"node\", \"server.mjs\"]",
-      "language": "javascript",
+      "language": "bash",
       "highlights": [
         "Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)"
       ]
@@ -3496,7 +3496,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "liveExample": {
       "html": "<pre>Commit -> CI (typecheck + lint + test + build) -> Deploy Live Hosting</pre>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-      "js": "FROM node:22-bookworm-slim\nWORKDIR /app\nUSER node\nCMD [\"node\", \"server.mjs\"]",
+      "js": "",
       "description": "Modify the code tabs to observe how `Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)` renders and logs inside the isolated preview."
     },
     "comparison": {
@@ -3562,7 +3562,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "selector": "pre",
             "description": "Structure or style constraint verified for Deployment, Docker Containers, CI Pipelines & Monitoring (Ch 59)."
           },
-          "solutionSnippet": "FROM node:22-bookworm-slim\nWORKDIR /app\nUSER node\nCMD [\"node\", \"server.mjs\"]"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -3588,7 +3588,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       "sampleSolution": {
         "html": "<pre>Commit -> CI (typecheck + lint + test + build) -> Deploy Live Hosting</pre>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
-        "js": "FROM node:22-bookworm-slim\nWORKDIR /app\nUSER node\nCMD [\"node\", \"server.mjs\"]"
+        "js": ""
       }
     },
     "examQuestions": {

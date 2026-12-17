@@ -2645,7 +2645,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
     "whyItExists": "Serving `.xhtml` as `text/html` parses it via HTML rules, making `<div />` fail cleanly as a reminder of parser differences.",
     "syntax": {
       "code": "<!-- Valid HTML5 Document with Explicit Close Tags -->\n<!doctype html>\n<html lang=\"en\">\n  <head><meta charset=\"utf-8\"><title>Strict Check</title></head>\n  <body><main><p>Explicitly closed tags parse identically in every browser.</p></main></body>\n</html>",
-      "language": "html",
+      "language": "sql",
       "highlights": [
         "XML, XHTML & Strict Conformance Boundaries (Ch 35.3)"
       ]
@@ -2694,7 +2694,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ]
     },
     "liveExample": {
-      "html": "<!-- Valid HTML5 Document with Explicit Close Tags -->\n<!doctype html>\n<html lang=\"en\">\n  <head><meta charset=\"utf-8\"><title>Strict Check</title></head>\n  <body><main><p>Explicitly closed tags parse identically in every browser.</p></main></body>\n</html>",
+      "html": "<div class=\"demo\">\n  <h2>XML, XHTML & Strict Conformance Boundaries (Ch 35.3)</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
       "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
       "js": "",
       "description": "Modify the code tabs to observe how `XML, XHTML & Strict Conformance Boundaries (Ch 35.3)` renders and logs inside the isolated preview."
@@ -2755,14 +2755,14 @@ export const MODULE_LESSONS: LessonDetail[] = [
             "Inspect whether required attributes, CSS rules, or JS return behavior match the goal.",
             "Avoid inline hacks when clean semantic markup or stylesheet declarations work.",
             "Compare your code line-by-line with the Live Example above.",
-            "Reference working code:\n<!-- Valid HTML5 Document with Explicit Close Tags -->\n<!doctype html>\n<html lang=\"en\">\n  <head><meta charset=\"utf-8\"><title>Strict Check</title></head>\n  <body><main><p>Explicitly closed tags parse identically in every browser.</p></main></body>\n</html>"
+            "Reference working code:\n<div class=\"demo\">\n  <h2>XML, XHTML & Strict Conformance Boundaries (Ch 35.3)</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>"
           ],
           "assertion": {
             "kind": "dom-exists",
             "selector": "main p",
             "description": "Structure or style constraint verified for XML, XHTML & Strict Conformance Boundaries (Ch 35.3)."
           },
-          "solutionSnippet": "<!-- Valid HTML5 Document with Explicit Close Tags -->\n<!doctype html>\n<html lang=\"en\">\n  <head><meta charset=\"utf-8\"><title>Strict Check</title></head>\n  <body><main><p>Explicitly closed tags parse identically in every browser.</p></main></body>\n</html>"
+          "solutionSnippet": ""
         }
       ]
     },
@@ -2786,7 +2786,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
         }
       ],
       "sampleSolution": {
-        "html": "<!-- Valid HTML5 Document with Explicit Close Tags -->\n<!doctype html>\n<html lang=\"en\">\n  <head><meta charset=\"utf-8\"><title>Strict Check</title></head>\n  <body><main><p>Explicitly closed tags parse identically in every browser.</p></main></body>\n</html>",
+        "html": "<div class=\"demo\">\n  <h2>XML, XHTML & Strict Conformance Boundaries (Ch 35.3)</h2>\n  <p id=\"out\">Live demonstration container</p>\n</div>",
         "css": ".demo { font-family: system-ui; padding: 12px; border: 1px solid #d4d4d8; border-radius: 8px; }",
         "js": ""
       }
