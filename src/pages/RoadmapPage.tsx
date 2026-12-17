@@ -39,16 +39,16 @@ export function RoadmapPage() {
   return (
     <div style={{ display: "grid", gap: "1.5rem" }}>
       <div style={{ display: "grid", gap: "0.5rem" }}>
-        <h1 style={{ fontSize: "var(--text-xl)" }}>Curriculum Roadmap (Tracks A–E &bull; 24 Modules &bull; 276 Lessons)</h1>
+        <h1 style={{ fontSize: "var(--text-xl)" }}>Complete Full-Stack &amp; Web Design Curriculum (26 Modules &bull; 296 Lessons)</h1>
         <p style={{ color: "var(--text-secondary)", fontSize: "var(--text-sm)" }}>
-          Modular progressive engineering curriculum across Core Web Design, Modern Frontend, Full-Stack Systems, Optional Security, and Exam Preparation.
+          Master Frontend Web Design (HTML5, CSS3, JavaScript, DOM), complete Backend &amp; Databases (Node.js, Express 5, REST APIs, PostgreSQL, Redis, WebSockets, Docker CI), Optional Defensive Security, and Exam Preparation.
         </p>
       </div>
 
       <div className="wc-card" style={{ display: "grid", gap: "0.85rem" }}>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
           <button type="button" className={`wc-btn wc-btn--sm ${trackFilter === "all" ? "wc-btn--primary" : ""}`} onClick={() => setTrack("all")}>
-            All Tracks (24 Modules)
+            All Tracks (26 Modules)
           </button>
           {LEARNING_TRACKS.map((t) => (
             <button

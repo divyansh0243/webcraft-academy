@@ -29,11 +29,11 @@ export const LEARNING_TRACKS: TrackDefinition[] = [
     id: "track-c",
     code: "C",
     title: "Backend & Full-Stack Development",
-    subtitle: "Node.js, Express 5, REST Contracts, PostgreSQL, MongoDB & DevOps",
+    subtitle: "Node.js, Express 5, REST Contracts, PostgreSQL, Caching, Queues & Cloud DevOps",
     description:
-      "Optional full-stack engineering pathway covering Node streams, HTTP servers, Express middleware pipelines, SQL transactions, document databases, authentication, and Docker CI.",
+      "Complete Full-Stack engineering pathway covering Node streams & backpressure, Express middleware, REST API contracts, PostgreSQL normalization/indexing/ACID transactions, Redis caching, SSE/WebSockets, Auth/JWT, and Docker CI/CD.",
     priority: "Extension",
-    moduleIds: ["m23"],
+    moduleIds: ["m23", "m25", "m26"],
   },
   {
     id: "track-d",

@@ -17,8 +17,8 @@ function parseExportedArray(filePath) {
 
 const modulesDir = path.join(ROOT, "src/data/curriculum/modules");
 const modFiles = fs.readdirSync(modulesDir).filter((f) => f.endsWith(".ts")).sort();
-if (modFiles.length !== 24) {
-  throw new Error(`Expected 24 modules, found ${modFiles.length}`);
+if (modFiles.length !== 26) {
+  throw new Error(`Expected 26 modules, found ${modFiles.length}`);
 }
 
 const allLessons = [];

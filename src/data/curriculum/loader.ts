@@ -25,6 +25,8 @@ const MODULE_IMPORTERS: Record<string, () => Promise<LessonDetail[]>> = {
   m22: () => import("./modules/m22").then((mod) => mod.MODULE_LESSONS),
   m23: () => import("./modules/m23").then((mod) => mod.MODULE_LESSONS),
   m24: () => import("./modules/m24").then((mod) => mod.MODULE_LESSONS),
+  m25: () => import("./modules/m25").then((mod) => mod.MODULE_LESSONS),
+  m26: () => import("./modules/m26").then((mod) => mod.MODULE_LESSONS),
 };
 
 const moduleCache = new Map<string, LessonDetail[]>();

@@ -5,6 +5,7 @@ import { ALL_LESSON_METAS, ALL_MODULES, LEARNING_TRACKS } from "../data/curricul
 import { useAuth } from "../hooks/useAuth";
 import { CodeBlock } from "../components/ui/CodeBlock";
 import { buildSandboxedSrcDoc } from "../lib/engines/evaluator";
+import { FsdRequestTraceLab } from "../labs/FullStackBackendLabs";
 
 interface LiveWebsiteDemo {
   id: string;
@@ -180,32 +181,32 @@ export function LandingPage() {
       <section className="wc-card wc-hero-grid" style={{ padding: "clamp(1.25rem, 2.8vw, 2.25rem)", borderTop: "3px solid var(--accent-primary)" }}>
         <div style={{ display: "grid", gap: "1.1rem" }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
-            <span className="wc-badge wc-subj-html">HTML5</span>
+            <span className="wc-badge wc-subj-html">HTML5 &amp; UI</span>
             <span className="wc-badge wc-subj-css">CSS3 Layout</span>
             <span className="wc-badge wc-subj-javascript">JavaScript</span>
-            <span className="wc-badge wc-subj-browser">Browser DOM</span>
-            <span className="wc-badge wc-subj-security">Web Security</span>
+            <span className="wc-badge wc-subj-fullstack">Node &amp; Databases</span>
+            <span className="wc-badge wc-subj-security">Security &amp; DevOps</span>
           </div>
 
           <h1 style={{ fontSize: "var(--text-display)", lineHeight: 1.12 }}>
-            Master Web Engineering &amp; Security Inside a Live Interactive Studio
+            Complete Full-Stack Web Engineering &amp; Design Studio
           </h1>
 
           <p style={{ color: "var(--text-secondary)", fontSize: "var(--text-md)" }}>
-            Write multi-file HTML, CSS, and JavaScript inside an isolated live browser sandbox, manipulate 34 engine simulators, build 30 guided projects, and train with 1,132 exam-grade drills.
+            Go from first HTML tags to production Full-Stack architecture: write real multi-file Frontend code, animate Backend request/database pipelines across 42 interactive simulators, build 30 guided projects, and master 1,212 drills.
           </p>
 
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem" }}>
-            <Link to={user ? "/dashboard" : "/auth"} className="wc-btn wc-btn--primary" style={{ minHeight: "42px" }}>
-              <Sparkles size={16} />
-              {user ? "Open Dashboard" : "Create Free Student Account"}
-              <ArrowRight size={16} />
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+            <Link to={user ? "/dashboard" : "/auth"} className="wc-btn wc-btn--primary" style={{ minHeight: "38px" }}>
+              <Sparkles size={15} />
+              {user ? "Open Dashboard" : "Create Free Account"}
+              <ArrowRight size={15} />
             </Link>
-            <Link to="/learn/m01-l01" className="wc-btn" style={{ minHeight: "42px" }}>
-              <Play size={15} /> Start Lesson 1
+            <Link to="/learn/m01-l01" className="wc-btn" style={{ minHeight: "38px" }}>
+              <Play size={14} /> Lesson 1
             </Link>
-            <Link to="/playground" className="wc-btn" style={{ minHeight: "42px", borderColor: "var(--border-strong)" }}>
-              <Code2 size={15} /> Full Coding Studio
+            <Link to="/playground" className="wc-btn" style={{ minHeight: "38px", borderColor: "var(--border-strong)" }}>
+              <Code2 size={14} /> Coding Studio
             </Link>
           </div>
         </div>
@@ -281,9 +282,24 @@ export function LandingPage() {
         />
       </section>
 
+      {/* Interactive End-to-End Backend & Full-Stack Request Pipeline */}
+      <section className="wc-card" style={{ display: "grid", gap: "0.85rem", borderTop: "3px solid var(--track-fullstack)" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+          <div>
+            <span className="wc-badge wc-subj-fullstack">Interactive Backend &amp; Full-Stack Lab</span>
+            <h2 style={{ fontSize: "var(--text-xl)", marginTop: "0.3rem" }}>Step Through a Complete Full-Stack API &amp; Database Trace</h2>
+            <p style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>
+              Click next hop below to animate Browser Form &rarr; Edge TLS Proxy &rarr; Express Middleware &rarr; PostgreSQL ACID Commit &rarr; UI Update, or simulate a 401 failure.
+            </p>
+          </div>
+          <Link to="/labs?lab=lab-sql-transactions" className="wc-btn wc-btn--sm">Explore All 8 Backend Simulators &rarr;</Link>
+        </div>
+        <FsdRequestTraceLab />
+      </section>
+
       {/* 4-Column Symmetric Capabilities Grid */}
       <section style={{ display: "grid", gap: "1rem" }}>
-        <h2 style={{ fontSize: "var(--text-xl)" }}>Built Like an Industry Engineering Studio</h2>
+        <h2 style={{ fontSize: "var(--text-xl)" }}>Complete Web Design + Full-Stack Platform</h2>
         <div className="wc-caps-grid">
           <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-html)" }}>
             <Code2 size={20} style={{ color: "var(--track-html)" }} />
@@ -294,23 +310,23 @@ export function LandingPage() {
           </div>
           <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-css)" }}>
             <FlaskConical size={20} style={{ color: "var(--track-css)" }} />
-            <h3 style={{ fontSize: "var(--text-md)" }}>34 Engine Simulators</h3>
+            <h3 style={{ fontSize: "var(--text-md)" }}>42 Animated Simulators</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              Manipulate Specificity tuples, Box Model layers, Flexbox/Grid tracks, Event Loop queues, Closure scopes, WCAG Contrast, and CSP policies.
+              Visualize Box Model, Flexbox/Grid, Event Loop, Express Middleware, Node Streams/Backpressure, SQL ACID Locks, JWTs, and Docker CI/CD.
             </p>
           </div>
           <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-exam)" }}>
             <GraduationCap size={20} style={{ color: "var(--track-exam)" }} />
-            <h3 style={{ fontSize: "var(--text-md)" }}>Mock Exams &amp; Viva</h3>
+            <h3 style={{ fontSize: "var(--text-md)" }}>1,212 Drills &amp; Timed Exams</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              1,132 representative questions across 20 exam formats, timed 30/50/70-mark mock assessments, viva prompts, and spaced flashcards.
+              Practice 20 exam formats, timed 30/50/70-mark mock assessments, viva prompts, and spaced-repetition flashcards.
             </p>
           </div>
           <div className="wc-card" style={{ display: "grid", gap: "0.5rem", borderTop: "3px solid var(--track-security)" }}>
             <ShieldCheck size={20} style={{ color: "var(--track-security)" }} />
-            <h3 style={{ fontSize: "var(--text-md)" }}>Isolated Safe Security</h3>
+            <h3 style={{ fontSize: "var(--text-md)" }}>Databases, Auth &amp; Security</h3>
             <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-              Complete Core University Web Design seamlessly without backend prerequisites; optional Track D security labs run strictly in synthetic isolation.
+              Deep PostgreSQL indexing, Redis caching, SSE/WebSockets, XSS/CSRF/CSP labs, plus isolated optional security exercises.
             </p>
           </div>
         </div>

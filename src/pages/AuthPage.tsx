@@ -154,21 +154,21 @@ export function AuthPage() {
             <div className="card" style={{ display: "flex", gap: "0.75rem", alignItems: "flex-start", padding: "0.75rem" }}>
               <Code2 size={18} style={{ color: "var(--track-html)", flexShrink: 0, marginTop: 2 }} />
               <div>
-                <strong style={{ fontSize: "var(--text-sm)" }}>276 Hands-On Interactive Lessons</strong>
-                <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>Step-checked HTML/CSS/JS workspaces with progressive hints and live sandboxes.</div>
+                <strong style={{ fontSize: "var(--text-sm)" }}>296 Hands-On Full-Stack &amp; Web Lessons</strong>
+                <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>HTML5, CSS3, JavaScript, Node.js, Databases, DevOps, and Security.</div>
               </div>
             </div>
             <div className="card" style={{ display: "flex", gap: "0.75rem", alignItems: "flex-start", padding: "0.75rem" }}>
               <FlaskConical size={18} style={{ color: "var(--track-css)", flexShrink: 0, marginTop: 2 }} />
               <div>
-                <strong style={{ fontSize: "var(--text-sm)" }}>34 Visual Engine Simulators</strong>
-                <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>Experiment interactively with Box Model, Grid, Specificity, Event Loop, and CSP.</div>
+                <strong style={{ fontSize: "var(--text-sm)" }}>42 Animated Visual Simulators</strong>
+                <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>Explore Event Loop, Flexbox, Express Middleware, SQL Transactions &amp; Docker CI.</div>
               </div>
             </div>
             <div className="card" style={{ display: "flex", gap: "0.75rem", alignItems: "flex-start", padding: "0.75rem" }}>
               <GraduationCap size={18} style={{ color: "var(--track-exam)", flexShrink: 0, marginTop: 2 }} />
               <div>
-                <strong style={{ fontSize: "var(--text-sm)" }}>1,132 Drills &amp; Timed Exam Center</strong>
+                <strong style={{ fontSize: "var(--text-sm)" }}>1,212 Drills &amp; Timed Exam Center</strong>
                 <div style={{ fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>Practice 20 exam formats, automated flashcards, and 30 multi-file capstones.</div>
               </div>
             </div>

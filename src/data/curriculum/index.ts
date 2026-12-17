@@ -7376,7 +7376,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-fsd-request-trace"
       },
       {
         "id": "m23-l02",
@@ -7571,7 +7572,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-node-streams"
       },
       {
         "id": "m23-l07",
@@ -7649,7 +7651,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-express-middleware"
       },
       {
         "id": "m23-l09",
@@ -7688,7 +7691,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-rest-contract"
       },
       {
         "id": "m23-l10",
@@ -7727,7 +7731,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-sql-transactions"
       },
       {
         "id": "m23-l11",
@@ -7766,7 +7771,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-nosql-modeling"
       },
       {
         "id": "m23-l12",
@@ -7883,7 +7889,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-auth-jwt-session"
       },
       {
         "id": "m23-l15",
@@ -7922,7 +7929,8 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "modes": [
           "complete",
           "advanced"
-        ]
+        ],
+        "labId": "lab-docker-cicd"
       }
     ]
   },
@@ -8549,6 +8557,655 @@ export const ALL_MODULES: ModuleDefinition[] = [
         "tags": [
           "security",
           "web"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m25",
+    "number": 25,
+    "title": "Backend Databases, Caching & ORM Architecture",
+    "track": "track-c",
+    "subject": "fullstack",
+    "bookChapters": [
+      54,
+      55,
+      63
+    ],
+    "bookPages": "352-358, 383-385",
+    "summary": "Relational normalization, PostgreSQL B-Tree/GIN indexing, EXPLAIN ANALYZE query tuning, zero-downtime schema migrations, connection pooling, Prisma/Drizzle ORMs vs raw parameterized SQL, N+1 query elimination, Redis cache-aside & TTL strategies, optimistic concurrency versioning, and multi-tenant data isolation.",
+    "estimatedHours": 6.5,
+    "prerequisites": [
+      "m23"
+    ],
+    "lessons": [
+      {
+        "id": "m25-l01",
+        "moduleId": "m25",
+        "order": 1,
+        "title": "Relational Normalization (1NF–3NF) & Foreign Key Constraints",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "relational"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-sql-transactions"
+      },
+      {
+        "id": "m25-l02",
+        "moduleId": "m25",
+        "order": 2,
+        "title": "B-Tree Indexes, Composite Order & EXPLAIN ANALYZE",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l01"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "b-tree"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m25-l03",
+        "moduleId": "m25",
+        "order": 3,
+        "title": "Zero-Downtime Schema Migrations & Expand-Contract Pattern",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l02"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "zero-downtime"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m25-l04",
+        "moduleId": "m25",
+        "order": 4,
+        "title": "Connection Pooling & Prepared Statements",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l03"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "connection"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m25-l05",
+        "moduleId": "m25",
+        "order": 5,
+        "title": "N+1 Query Elimination, Dataloaders & Join Projections",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l04"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "n+1"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-nosql-modeling"
+      },
+      {
+        "id": "m25-l06",
+        "moduleId": "m25",
+        "order": 6,
+        "title": "Redis Cache-Aside Pattern & TTL Stampede Protection",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l05"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "redis"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m25-l07",
+        "moduleId": "m25",
+        "order": 7,
+        "title": "Optimistic Locking (Version Numbers) vs Pessimistic Row Locks",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l06"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "optimistic"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-sql-transactions"
+      },
+      {
+        "id": "m25-l08",
+        "moduleId": "m25",
+        "order": 8,
+        "title": "Type-Safe Data Repositories & Prisma / Drizzle Boundaries",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l07"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "type-safe"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m25-l09",
+        "moduleId": "m25",
+        "order": 9,
+        "title": "Cursor Pagination vs Offset Pagination at Scale",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l08"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "cursor"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m25-l10",
+        "moduleId": "m25",
+        "order": 10,
+        "title": "Idempotency Keys for Payments & State Mutations",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m25-l09"
+        ],
+        "bookRef": {
+          "chapters": [
+            54,
+            55,
+            63
+          ],
+          "pages": "352-358, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "idempotency"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-rest-contract"
+      }
+    ]
+  },
+  {
+    "id": "m26",
+    "number": 26,
+    "title": "Full-Stack Real-Time Systems, Queues, Testing & DevOps",
+    "track": "track-c",
+    "subject": "fullstack",
+    "bookChapters": [
+      56,
+      57,
+      58,
+      59,
+      63
+    ],
+    "bookPages": "359-372, 383-385",
+    "summary": "Real-time communication models (HTTP Polling vs Server-Sent Events vs WebSockets), background job queues & dead-letter retries, rate limiting & brute-force defenses, structured JSON logging & OpenTelemetry correlation IDs, Full-Stack Integration Testing, CORS credential rules, Docker multi-stage hardening, healthchecks, and production checklists.",
+    "estimatedHours": 6.5,
+    "prerequisites": [
+      "m25"
+    ],
+    "lessons": [
+      {
+        "id": "m26-l01",
+        "moduleId": "m26",
+        "order": 1,
+        "title": "Real-Time Architecture: Short Polling, SSE & WebSockets",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "real-time"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m26-l02",
+        "moduleId": "m26",
+        "order": 2,
+        "title": "Background Job Queues, Retries & Dead-Letter Queues",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l01"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "background"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-fsd-request-trace"
+      },
+      {
+        "id": "m26-l03",
+        "moduleId": "m26",
+        "order": 3,
+        "title": "Rate Limiting, Sliding Windows & Brute-Force Protection",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l02"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "rate"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-express-middleware"
+      },
+      {
+        "id": "m26-l04",
+        "moduleId": "m26",
+        "order": 4,
+        "title": "Structured JSON Logging, Request IDs & Redaction",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l03"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "structured"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ]
+      },
+      {
+        "id": "m26-l05",
+        "moduleId": "m26",
+        "order": 5,
+        "title": "Full-Stack Contract Validation (Shared Schemas End-to-End)",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l04"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "full-stack"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-rest-contract"
+      },
+      {
+        "id": "m26-l06",
+        "moduleId": "m26",
+        "order": 6,
+        "title": "Testing Pyramid: Unit, API Integration & Playwright E2E",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l05"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "testing"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-docker-cicd"
+      },
+      {
+        "id": "m26-l07",
+        "moduleId": "m26",
+        "order": 7,
+        "title": "Cross-Origin Frontend + Backend Architecture (CORS & BFF)",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l06"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "cross-origin"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-auth-jwt-session"
+      },
+      {
+        "id": "m26-l08",
+        "moduleId": "m26",
+        "order": 8,
+        "title": "Multi-Stage Docker Builds, Non-Root Users & Healthchecks",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l07"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "multi-stage"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-docker-cicd"
+      },
+      {
+        "id": "m26-l09",
+        "moduleId": "m26",
+        "order": 9,
+        "title": "Frontend–Backend State Sync, Optimistic UI & Offline Resilience",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l08"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "frontend–backend"
+        ],
+        "modes": [
+          "complete",
+          "advanced"
+        ],
+        "labId": "lab-fsd-request-trace"
+      },
+      {
+        "id": "m26-l10",
+        "moduleId": "m26",
+        "order": 10,
+        "title": "Full-Stack Developer Production Readiness Checklist",
+        "subject": "fullstack",
+        "track": "track-c",
+        "estimatedMinutes": 12,
+        "priority": "Enrichment",
+        "prerequisites": [
+          "m26-l09"
+        ],
+        "bookRef": {
+          "chapters": [
+            56,
+            57,
+            58,
+            59,
+            63
+          ],
+          "pages": "359-372, 383-385"
+        },
+        "tags": [
+          "fullstack",
+          "full-stack"
         ],
         "modes": [
           "complete",

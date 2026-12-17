@@ -96,7 +96,7 @@ export function GlobalSearchModal({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search 276 lessons, 34 labs, 175 reference entries, or 30 projects..."
+            placeholder="Search 296 FSD lessons, 42 labs, 175 reference entries, or 30 projects..."
             style={{
               flex: 1,
               border: 0,

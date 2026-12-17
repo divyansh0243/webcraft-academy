@@ -237,7 +237,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 1,
       "explanation": "Correct: Node is a JS server runtime—single-threaded for normal JS callbacks while offloading disk/network I/O to libuv and OS facilities; CPU-heavy JS still blocks the loop unless moved to `worker_threads`. (Understanding event-loop starvation explains why synchronous loops inside request handlers freeze all connected students.)"
-    }
+    },
+    "labId": "lab-fsd-request-trace"
   },
   {
     "id": "m23-l02",
@@ -1447,7 +1448,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 2,
       "explanation": "Correct: `Buffer` wraps raw binary bytes; Readable/Writable/Transform streams chunk data; `stream/promises` `pipeline(src, tx, dst)` propagates errors cleanly and slows fast producers (`write() === false` -> `'drain'`). (Prevent unbounded request body buffering by capping byte limits explicitly.)"
-    }
+    },
+    "labId": "lab-node-streams"
   },
   {
     "id": "m23-l07",
@@ -1955,7 +1957,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 0,
       "explanation": "Correct: Middleware inspects/transforms `req`/`res` and invokes `next()`; Express 5 forwards rejected async handler promises automatically to `(err, req, res, next)` without hiding stack traces to clients. (Placing routes BEFORE `express.json()` leaves `req.body` `undefined`!)"
-    }
+    },
+    "labId": "lab-express-middleware"
   },
   {
     "id": "m23-l09",
@@ -2203,7 +2206,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 1,
       "explanation": "Correct: Use offset or cursor pagination (with unique tie-breakers and bounded `limit`), ETag/`If-Match` conditional checks (412 Precondition Failed), and strict server ownership authorization on every object. (Client filters (`?owner=me`) or unguessable UUIDs never replace server-side permission checks.)"
-    }
+    },
+    "labId": "lab-rest-contract"
   },
   {
     "id": "m23-l10",
@@ -2437,7 +2441,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 2,
       "explanation": "Correct: Primary keys uniquely identify rows; foreign keys enforce referential integrity; ACID transactions group dependent mutations cleanly (`BEGIN`/`COMMIT`/`ROLLBACK`); `$1` bound parameters make SQL injection impossible. (Parameterized values separate SQL grammar from data completely (note dynamic `ORDER BY` columns require an explicit allowlist!).)"
-    }
+    },
+    "labId": "lab-sql-transactions"
   },
   {
     "id": "m23-l11",
@@ -2676,7 +2681,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 3,
       "explanation": "Correct: Cloud Firestore (used in WebCraft Academy!) pairs isolated user subcollections (`users/{uid}/notes`) with declarative security rules and compound indexes; avoid N+1 query loops and unbounded arrays. (Flexible schemas never mean skipping validation—enforce strict field allowlists (`hasOnly`) in rules/repositories.)"
-    }
+    },
+    "labId": "lab-nosql-modeling"
   },
   {
     "id": "m23-l12",
@@ -3401,7 +3407,8 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 2,
       "explanation": "Correct: Compare server Sessions (opaque `Secure; HttpOnly; SameSite` cookie, instant revocation + CSRF tokens), JWTs (signed Base64URL claims—readable by anyone, never put secrets inside!), and OAuth 2.0 + OIDC (PKCE). (Remember: hash user passwords strictly with slow salted `Argon2id` or `bcrypt`, never plain `SHA-256`.)"
-    }
+    },
+    "labId": "lab-auth-jwt-session"
   },
   {
     "id": "m23-l15",
@@ -3649,6 +3656,7 @@ export const MODULE_LESSONS: LessonDetail[] = [
       ],
       "correctIndex": 3,
       "explanation": "Correct: Use slim non-root Docker images (`USER node`), reverse proxies/CDNs terminating TLS, GitHub Actions CI pipelines gating `main`, liveness/readiness probes, and tested backup restores. (WebCraft Academy itself ships via GitHub Actions -> Vitest + `tsc` + Content Audit -> Firebase Hosting!)"
-    }
+    },
+    "labId": "lab-docker-cicd"
   }
 ];

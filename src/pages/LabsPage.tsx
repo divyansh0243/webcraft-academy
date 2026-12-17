@@ -10,6 +10,7 @@ const CATEGORIES: ("All" | LabMeta["category"])[] = [
   "CSS Layout & Motion",
   "JS Engine",
   "Browser & Security",
+  "Backend & Full-Stack",
 ];
 
 export function LabsPage() {
@@ -34,9 +35,9 @@ export function LabsPage() {
   return (
     <div style={{ display: "grid", gap: "1.5rem" }}>
       <div>
-        <h1 style={{ fontSize: "var(--text-xl)" }}>Interactive Visual Laboratories (34 Simulators)</h1>
+        <h1 style={{ fontSize: "var(--text-xl)" }}>Interactive Visual Laboratories (42 Simulators)</h1>
         <p style={{ fontSize: "var(--text-sm)", color: "var(--text-secondary)" }}>
-          Directly manipulate CSS Specificity, Box Model, Flexbox, Grid, JS Event Loop queues, Closures, and XSS/CSP rules interactively.
+          Step interactively through CSS Specificity, Box Model, Flexbox, Grid, JS Event Loop, Express Middleware, SQL ACID Transactions, Auth/JWT, and Docker CI/CD.
         </p>
       </div>
 

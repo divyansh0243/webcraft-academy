@@ -266,8 +266,8 @@ export function AppShell({
               lineHeight: 1.45,
             }}
           >
-            <div>Tracks A–E &bull; 24 Modules</div>
-            <div>Live Sandbox &amp; Simulators</div>
+            <div>Tracks A–E &bull; 26 FSD Modules</div>
+            <div>42 Simulators &amp; Live Studio</div>
             <div className="mono" style={{ marginTop: "4px" }}>
               Route: {location.pathname}
             </div>

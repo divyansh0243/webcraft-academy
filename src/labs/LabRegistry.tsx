@@ -13,11 +13,14 @@ import {
 import {
   EventBubblingLab, FetchLifecycleLab, BrowserStorageLab, DomMutationLab, XssContextsLab, CspHeadersLab,
 } from "./BrowserSecurityLabs";
+import {
+  FsdRequestTraceLab, NodeStreamsLab, ExpressMiddlewareLab, RestContractLab, SqlTransactionsLab, NoSqlModelingLab, AuthJwtSessionLab, DockerCicdLab,
+} from "./FullStackBackendLabs";
 
 export interface LabMeta {
   id: string;
   title: string;
-  category: "Web & HTML" | "CSS Core" | "CSS Layout & Motion" | "JS Engine" | "Browser & Security";
+  category: "Web & HTML" | "CSS Core" | "CSS Layout & Motion" | "JS Engine" | "Browser & Security" | "Backend & Full-Stack";
   summary: string;
   bookRef: string;
 }
@@ -59,8 +62,17 @@ export const ALL_LABS: LabMeta[] = [
   { id: "lab-fetch-lifecycle", title: "Fetch Response & AbortController Lab", category: "Browser & Security", summary: "Observe HTTP 404/500 resolution behavior and signal cancellation.", bookRef: "Ch 45" },
   { id: "lab-browser-storage", title: "localStorage vs sessionStorage vs HttpOnly Cookie", category: "Browser & Security", summary: "Compare lifetime, script exposure, and security rules across storage APIs.", bookRef: "Ch 29 & 46" },
   { id: "lab-dom-mutation", title: "Safe DOM Manipulation Node List", category: "Browser & Security", summary: "Append/remove textContent-safe nodes without parser injection.", bookRef: "Ch 39" },
-  { id: "lab-xss-contexts", title: "XSS Sanitization & Sink Comparator", category: "Browser & Security", summary: "Inspect safely how textContent neutralizes markup vs innerHTML risks.", bookRef: "Ch 25 & 60" },
-  { id: "lab-csp-headers", title: "Content-Security-Policy Audit Analyzer", category: "Browser & Security", summary: "Evaluate CSP header strings for unsafe-inline, wildcards, and clickjacking gaps.", bookRef: "Ch 27 & 60" },
+  { id: "lab-xss-contexts", title: "XSS Sanitization & Sink Comparator", category: "Browser & Security", summary: "Inspect safely how textContent neutralizes markup vs innerHTML risks.", bookRef: "Web Security" },
+  { id: "lab-csp-headers", title: "Content-Security-Policy Audit Analyzer", category: "Browser & Security", summary: "Evaluate CSP header strings for unsafe-inline, wildcards, and clickjacking gaps.", bookRef: "Web Security" },
+
+  { id: "lab-fsd-request-trace", title: "End-to-End Full-Stack Request Tracer", category: "Backend & Full-Stack", summary: "Step packet flow from Browser Form -> TLS Proxy -> Express Auth -> SQL Transaction -> React UI.", bookRef: "Full-Stack" },
+  { id: "lab-node-streams", title: "Node.js Streams & Backpressure Simulator", category: "Backend & Full-Stack", summary: "Push 64KB chunks and drain slow consumers to observe highWaterMark pause/resume.", bookRef: "Node.js" },
+  { id: "lab-express-middleware", title: "Express 5 Middleware Onion Tracer", category: "Backend & Full-Stack", summary: "Toggle CORS, rate limiting, JWT auth, and Zod schema guards to watch short-circuiting.", bookRef: "APIs" },
+  { id: "lab-rest-contract", title: "REST Verb & HTTP Status Simulator", category: "Backend & Full-Stack", summary: "Test GET/POST/PUT/DELETE with auth and validation to inspect 200/201/204/401/404/422 responses.", bookRef: "REST API" },
+  { id: "lab-sql-transactions", title: "SQL ACID Transaction & Lock Stepper", category: "Backend & Full-Stack", summary: "Compare concurrent double-booking race bugs vs serialized BEGIN...FOR UPDATE...COMMIT locks.", bookRef: "PostgreSQL" },
+  { id: "lab-nosql-modeling", title: "SQL Joins vs Document Modeling Lab", category: "Backend & Full-Stack", summary: "Compare embedding, relational ACID, and subcollection sharding by workload.", bookRef: "Databases" },
+  { id: "lab-auth-jwt-session", title: "Session Cookie vs Signed JWT Animator", category: "Backend & Full-Stack", summary: "Walk step-by-step through Argon2id verification, HttpOnly cookies, JWT claims, and rotation.", bookRef: "Backend Auth" },
+  { id: "lab-docker-cicd", title: "Docker Multi-Stage & CI/CD Rollout", category: "Backend & Full-Stack", summary: "Step through test gates, non-root Alpine builds, and zero-downtime /healthz rollouts.", bookRef: "DevOps" },
 ];
 
 export function LabRenderer({ labId }: { labId: string }) {
@@ -103,6 +115,15 @@ export function LabRenderer({ labId }: { labId: string }) {
     case "lab-dom-mutation": return <DomMutationLab />;
     case "lab-xss-contexts": return <XssContextsLab />;
     case "lab-csp-headers": return <CspHeadersLab />;
+
+    case "lab-fsd-request-trace": return <FsdRequestTraceLab />;
+    case "lab-node-streams": return <NodeStreamsLab />;
+    case "lab-express-middleware": return <ExpressMiddlewareLab />;
+    case "lab-rest-contract": return <RestContractLab />;
+    case "lab-sql-transactions": return <SqlTransactionsLab />;
+    case "lab-nosql-modeling": return <NoSqlModelingLab />;
+    case "lab-auth-jwt-session": return <AuthJwtSessionLab />;
+    case "lab-docker-cicd": return <DockerCicdLab />;
     default: return <p className="muted-note">Unknown laboratory ID: {labId}</p>;
   }
 }
